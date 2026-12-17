@@ -165,6 +165,7 @@ O roteiro da pesquisa supõe o agente aberto dentro do repositório dela. Aqui e
 
 - Use caminhos completos e entre aspas em todo comando. `<produto>` é curto, minúsculo, sem espaço e sem acento.
 - Crie as subpastas antes (`videos`, `transcricoes`, `voz-cliente/brutos`, `prints`): o `transcrever.py` falha se a pasta de `--saida` não existir.
+- No Windows, rode pelo Bash os comandos com `*` (ex.: `brutos/*.jsonl` no `contar.py`): o PowerShell não expande o `*`.
 - Dados da pesquisa ficam em `~/pesquisas/`, nunca na pasta desta skill, que é um repositório público. O `.env` é ignorado pelo Git.
 
 **Trabalhadores.** Os papéis (`varredor-meta`, `coletor-voz-cliente` e os outros) estão em `<skill>/pesquisa/.claude/agents/<nome>.md`. Fora do repositório eles não existem como subagentes com nome: abra um subagente comum para cada um e mande no prompt o caminho do arquivo do papel, o de `references/regras.md`, a tabela acima já com os caminhos completos e a pasta de saída. Se não puder usar subagentes, faça os papéis você mesmo, em sequência.

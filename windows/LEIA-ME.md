@@ -15,7 +15,8 @@ A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`, incluída em `pesquisa/`
 | Atalhos `sysctl` e `gcloud` | `atalhos/` (pacote `pesquisa-windows-atalhos`, via pip) | `transcrever.py` chama `sysctl -n hw.physicalcpu`; `subir_drive.py` chama `gcloud` sem shell e o Windows só acha `.exe` |
 | Google Chrome + variável de usuário `CHROME` | winget | `varrer_meta.mjs` e `prints_biblioteca.mjs` procuram o Chrome no caminho do Mac se `CHROME` não vier |
 | Google Cloud SDK | winget | Subir planilha e vídeos no Drive |
-| MCP `playwright-pesquisa` (escopo do usuário, vale em qualquer pasta) | `claude mcp add-json -s user` | Navegador logado com perfil fixo `%USERPROFILE%\.playwright-pesquisa`. No Windows o `npx` precisa de `cmd /c` |
+| MCP `playwright-pesquisa` (escopo do usuário, vale em qualquer pasta) | `claude mcp add-json -s user` | Navegador logado com perfil fixo `%USERPROFILE%\.playwright-pesquisa` (`--user-data-dir`). Arquivos temporários vão para `%USERPROFILE%\pesquisas\.navegador` (`--output-dir`), não para a pasta aberta. Roda o `cli.js` de `npm install -g @playwright/mcp` com `node`: abre em menos de 1 s, enquanto `npx ...@latest` consulta a internet a cada abertura e pode estourar o tempo |
+| `%APPDATA%\yt-dlp\config.txt` com `--ignore-no-formats-error` e `--js-runtimes node` | arquivo de configuração do yt-dlp | O YouTube às vezes pede login no player ("Sign in to confirm you're not a bot") e o yt-dlp desistia do vídeo inteiro. Com a primeira opção ele lê os comentários assim mesmo. Baixar o vídeo ainda pode falhar nesses casos |
 
 ## Reinstalar os atalhos
 
