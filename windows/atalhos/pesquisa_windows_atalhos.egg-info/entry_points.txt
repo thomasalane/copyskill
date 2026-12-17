@@ -1,0 +1,3 @@
+[console_scripts]
+gcloud = pesquisa_atalhos:gcloud
+sysctl = pesquisa_atalhos:sysctl

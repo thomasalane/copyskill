@@ -11,7 +11,7 @@ Fora do escopo: advertorial e VSL completa.
 
 ## Repositório de pesquisa
 
-A skill de pesquisa vive no repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa` (outro caminho: variável `ARQUITETO_PESQUISA`). A pesquisa roda com o Claude Code aberto dentro dessa pasta e grava planilha e brief em `pesquisas/<produto>/`. Procure as entradas lá quando o Thom não as colar no pedido.
+A skill de pesquisa vive no repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa` (outro caminho: variável `ARQUITETO_PESQUISA`). A pesquisa roda com o Claude Code aberto dentro dessa pasta e grava planilha e brief em `pesquisas/<produto>/`. Procure as entradas lá quando o Thom não as colar no pedido. No Windows, o que foi adaptado para a pesquisa rodar está em `windows/LEIA-ME.md`.
 
 ## Entradas
 

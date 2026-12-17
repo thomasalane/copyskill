@@ -1,0 +1,7 @@
+pesquisa_atalhos.py
+pyproject.toml
+pesquisa_windows_atalhos.egg-info/PKG-INFO
+pesquisa_windows_atalhos.egg-info/SOURCES.txt
+pesquisa_windows_atalhos.egg-info/dependency_links.txt
+pesquisa_windows_atalhos.egg-info/entry_points.txt
+pesquisa_windows_atalhos.egg-info/top_level.txt

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pesquisa-windows-atalhos"
+version = "1.0.0"
+description = "Atalhos sysctl e gcloud para rodar a skill de pesquisa (arquiteto-de-pesquisa) no Windows"
+requires-python = ">=3.9"
+
+[project.scripts]
+sysctl = "pesquisa_atalhos:sysctl"
+gcloud = "pesquisa_atalhos:gcloud"
+
+[tool.setuptools]
+py-modules = ["pesquisa_atalhos"]
