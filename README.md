@@ -1,32 +1,63 @@
-# escrita-copy
+# Pesquisa e Copy
 
-Skill para o Claude Code que vai do produto ao anúncio: pesquisa, brief e copy de resposta direta.
+Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o produto; ela pesquisa o mercado, monta o brief e escreve a copy de resposta direta.
 
-1. **Pesquisa:** anúncios da Biblioteca da Meta, concorrentes, transcrições e voz do cliente (YouTube, TikTok, Reddit), entregues numa planilha.
-2. **Brief:** montado com a pesquisa e com as escolhas do autor.
-3. **Escrita:** hook, body, CTA e revisão.
+| Etapa | O que ela faz | O que você recebe |
+|---|---|---|
+| 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
+| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio, em inglês |
+| 3. Copy | Escreve hook, body e CTA, e revisa | Anúncio pronto para revisar, com 5 a 6 aberturas |
 
-## Instalar
-
-```sh
-git clone https://github.com/thomasalane/escrita-copy.git ~/.claude/skills/escrita-copy
-```
-
-A pesquisa precisa de algumas ferramentas e logins. Veja [pesquisa/README.md](pesquisa/README.md) e, no Windows, [windows/LEIA-ME.md](windows/LEIA-ME.md).
+Entre a pesquisa e o brief ela para: **conceito, formato e produção são escolha sua**. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.
 
 ## Usar
 
-Em qualquer pasta, no Claude Code: `/escrita-copy` e o produto (nome, link, país, idioma, dor e modelo de venda).
+Abra o Claude Code na pasta em que você quer receber os arquivos e mande:
+
+```
+/escrita-copy Pesquisa o produto [nome exato] ([link da página oficial]).
+País: [país]
+Idioma dos anúncios: [idioma]
+Dor ou desejo principal: [dor]
+Modelo de venda: [loja própria da marca / infoproduto / afiliado]
+Entrega: só nesta pasta, não envie para o Drive
+```
+
+Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/escrita-copy Escreve o anúncio a partir do brief [nome]`.
+
+## Instalar
+
+O repositório se chama `pesquisa-e-copy`, mas a pasta e o comando da skill são `escrita-copy`:
+
+```sh
+git clone https://github.com/thomasalane/pesquisa-e-copy.git ~/.claude/skills/escrita-copy
+```
+
+A escrita funciona só com isso. A pesquisa precisa também de:
+
+- **Ferramentas:** Git, Python 3, Node 22 ou mais novo, Google Chrome, `ffmpeg`, `yt-dlp` e, para transcrever, `whisper.cpp`.
+- **Navegador da pesquisa:** Playwright MCP com o nome `playwright-pesquisa` e um perfil só dele, logado no Facebook, no Reddit e no TikTok com as suas contas.
+- **Opcional:** `gcloud`, só para enviar a planilha ao Google Drive.
+
+Passo a passo: [pesquisa/README.md](pesquisa/README.md) e, no Windows, [windows/LEIA-ME.md](windows/LEIA-ME.md). Se preferir, peça ao próprio Claude Code para ler esses arquivos e instalar com você.
+
+## Atualização da pesquisa
+
+Toda vez que a skill roda, ela confere se o [repositório original da pesquisa](https://github.com/Oseias623/arquiteto-de-pesquisa) tem versão nova, junta as mudanças em `pesquisa/` e avisa se alguma afeta a escrita.
+
+## Seus dados
+
+Tudo roda no seu computador. Vídeos, transcrições e dados coletados ficam em `~/pesquisas/<produto>/`, fora deste repositório. No navegador, a pesquisa só lê: não curte, não segue e não comenta.
 
 ## O que tem aqui
 
 | Pasta | Conteúdo |
 |---|---|
-| `SKILL.md`, `references/` | Roteiro e fórmulas da escrita, e a ponte com a pesquisa |
-| `pesquisa/` | Skill de pesquisa de [Oseias623](https://github.com/Oseias623/arquiteto-de-pesquisa), licença MIT ([LICENSE](pesquisa/LICENSE)) |
-| `scripts/` | Atualiza `pesquisa/` a partir do original e avisa o que mudou |
+| `SKILL.md`, `references/` | Roteiro, fórmulas da escrita e a ponte com a pesquisa |
+| `pesquisa/` | Skill de pesquisa, copiada do original sem alterações |
+| `scripts/` | Atualiza `pesquisa/` e avisa o que mudou |
 | `windows/` | Adaptações para rodar a pesquisa no Windows |
 
 ## Créditos
 
-Tudo em `pesquisa/` é de Oseias623, copiado do repositório original sem alterações, sob a licença MIT.
+Tudo em `pesquisa/` é de [Oseias623](https://github.com/Oseias623/arquiteto-de-pesquisa), sob a [licença MIT](pesquisa/LICENSE).
