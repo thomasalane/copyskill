@@ -1,8 +1,8 @@
 # Ponte com a skill de pesquisa (spy)
 
-> Contrato de entrada entre a skill `pesquisa-produto-automatica` (repositório `arquiteto-de-pesquisa`) e esta skill. A pesquisa entrega a planilha (etapa 1) e o brief (etapa 2); esta skill escreve o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Esta skill nunca altera o repositório de pesquisa.
+> Contrato de entrada entre a skill `pesquisa-produto-automatica` (repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa`) e esta skill. A pesquisa entrega a planilha (etapa 1) e o brief (etapa 2); esta skill escreve o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Esta skill não edita arquivos do repositório de pesquisa: só o atualiza com `git pull --ff-only` (seção 6).
 
-**Versão auditada:** `b02aa4d`
+**Versão auditada:** `41b289c`
 
 (Esta linha é a única referência de versão. O script de auditoria lê o commit daqui.)
 
@@ -122,15 +122,19 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 
 ---
 
-## 6. Auditoria a cada atualização da skill de pesquisa
+## 6. Atualização e auditoria da skill de pesquisa
 
-Depois de `git pull` no repositório `arquiteto-de-pesquisa`, rode na pasta desta skill:
+Em toda execução, antes do passo 0, rode na pasta desta skill (`python3` fora do Windows):
 
 ```
-python3 scripts/auditar_spy.py CAMINHO/DO/arquiteto-de-pesquisa
+python scripts/atualizar_pesquisa.py [CAMINHO/DO/arquiteto-de-pesquisa]
 ```
 
-O script só lê: compara a versão auditada (acima) com o `HEAD`, lista arquivos alterados, novos, removidos e renomeados na skill de pesquisa e nos agentes dela, e aponta a seção desta ponte afetada. Não faz `git pull`, não altera nada e não aprova nada. Se der erro, isso **não** significa "sem mudanças".
+Sem caminho, ele usa a variável `ARQUITETO_PESQUISA` ou `~/arquiteto-de-pesquisa`. O script faz `git fetch`; se o repositório estiver atrás do remoto, sem commit local e sem alteração em arquivo versionado, faz `git pull --ff-only`. Em qualquer outro caso não puxa nada e sai com erro. Depois chama a auditoria.
+
+A auditoria (`scripts/auditar_spy.py`, que também roda sozinha com o caminho do repositório) só lê: compara a versão auditada (acima) com o `HEAD`, lista arquivos alterados, novos, removidos e renomeados na skill de pesquisa e nos agentes dela, e aponta a seção desta ponte afetada. Não altera nada e não aprova nada.
+
+Saídas: 0 = em dia e sem mudanças a revisar; 1 = há mudanças a revisar; 2 = erro. Erro **não** significa "sem mudanças".
 
 Sem o script, o comando equivalente é:
 

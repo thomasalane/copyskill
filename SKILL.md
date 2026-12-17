@@ -1,6 +1,6 @@
 ---
 name: escrita-copy
-description: Escreve copy de resposta direta (anúncios DTC em vídeo ou texto) a partir do brief e da planilha da skill de pesquisa, passando por hook, body, CTA e revisão. Use na etapa 3, de escrita, quando a pesquisa e o brief já estiverem prontos.
+description: Escreve copy de resposta direta (anúncios DTC em vídeo ou texto) a partir do brief e da planilha da skill de pesquisa, passando por hook, body, CTA e revisão. Use na etapa 3, de escrita, quando a pesquisa e o brief já estiverem prontos. Antes de escrever, sempre checa se o repositório da skill de pesquisa tem atualização, faz git pull e audita a integração.
 ---
 
 # Escrita de Copy
@@ -8,6 +8,10 @@ description: Escreve copy de resposta direta (anúncios DTC em vídeo ou texto) 
 Esta skill atua na etapa 3: **escrever o anúncio**. A pesquisa (etapa 1, planilha) e o brief (etapa 2) chegam prontos da skill de pesquisa `pesquisa-produto-automatica`. A skill não refaz pesquisa; ela transforma a pesquisa em texto e entrega para revisão manual.
 
 Fora do escopo: advertorial e VSL completa.
+
+## Repositório de pesquisa
+
+A skill de pesquisa vive no repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa` (outro caminho: variável `ARQUITETO_PESQUISA`). A pesquisa roda com o Claude Code aberto dentro dessa pasta e grava planilha e brief em `pesquisas/<produto>/`. Procure as entradas lá quando o Thom não as colar no pedido.
 
 ## Entradas
 
@@ -25,6 +29,12 @@ Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[
 A copy sai no idioma do anúncio: o que o Thom pedir; senão, o definido na pesquisa; na dúvida, pergunte. Mapa da copy, pendências e decisões saem em português.
 
 ## Processo (ordem fixa)
+
+Antes do passo 0, em toda execução, **atualize a pesquisa**: rode `python scripts/atualizar_pesquisa.py` a partir da pasta desta skill (`python3` fora do Windows). O script faz `git fetch`, traz as mudanças com `git pull --ff-only` quando o repositório está atrás e sem alteração local, e roda a auditoria da ponte. Pela saída:
+
+- **0**: siga. Se a auditoria disser que a versão auditada pode subir, troque a linha **Versão auditada** de `references/ponte-spy.md` pelo hash indicado e faça commit e push no repositório desta skill.
+- **1**: a pesquisa mudou em arquivos que a ponte usa. Leia as mudanças, ajuste a ponte conforme a seção 6 de `references/ponte-spy.md` e só então troque a versão auditada (commit e push). Se o ajuste não couber agora, avise o Thom em uma linha antes de escrever.
+- **2**: não deu para checar ou atualizar (sem rede, repositório ausente, alteração local, histórico divergente). Avise o Thom em uma linha, siga com a versão local e registre em **Decisões**.
 
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big Idea, Big Promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
@@ -96,4 +106,4 @@ Depois da copy, separado:
 
 ## Manutenção
 
-A skill de pesquisa é de terceiros e muda com frequência. Depois de cada `git pull` nela, rode `python3 scripts/auditar_spy.py CAMINHO/DO/arquiteto-de-pesquisa` e siga a seção 6 de `references/ponte-spy.md`.
+A skill de pesquisa é de terceiros e muda com frequência. A atualização e a auditoria rodam no início de toda execução (ver Processo). Para rodar só a auditoria, sem `git pull`: `python scripts/auditar_spy.py CAMINHO/DO/arquiteto-de-pesquisa`. Detalhes na seção 6 de `references/ponte-spy.md`.

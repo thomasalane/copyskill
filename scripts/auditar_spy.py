@@ -51,7 +51,7 @@ def main():
     # Console Windows (cp1252) não pode derrubar a auditoria por causa de um caractere.
     for s in (sys.stdout, sys.stderr):
         try:
-            s.reconfigure(errors="replace")
+            s.reconfigure(encoding="utf-8", errors="replace")
         except (AttributeError, ValueError):
             pass
     if len(sys.argv) != 2:
@@ -74,6 +74,9 @@ def main():
     linhas = [l.split("\t") for l in diff.splitlines() if l.strip()]
     print(f"Versão auditada: {base}  ->  HEAD: {head}")
     if not linhas:
+        if git(repo, "rev-parse", base + "^{commit}") == git(repo, "rev-parse", "HEAD"):
+            print("A versão auditada já é o HEAD. Nada a revisar.")
+            return 0
         print("Sem mudanças na skill de pesquisa nem nos agentes. Pode atualizar a versão auditada para", head)
         return 0
     print(f"{len(linhas)} arquivo(s) mudaram:\n")
