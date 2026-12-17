@@ -1,5 +1,5 @@
 ---
-name: escrita-copy
+name: copyskill
 description: Do produto ao anúncio num fluxo só. Pesquisa o produto (Biblioteca de Anúncios da Meta, concorrentes, voz do cliente no TikTok, Reddit e YouTube), monta o brief e escreve a copy de resposta direta (hook, body, CTA e revisão) para anúncios em vídeo ou texto. Use quando o usuário trouxer um produto para pesquisar ou anunciar, pedir "pesquisa esse produto", "espiona o nicho de X", um brief, ou pedir copy, anúncio, hook ou CTA, com ou sem pesquisa pronta.
 ---
 

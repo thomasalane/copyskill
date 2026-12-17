@@ -21,7 +21,7 @@ A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`, incluída em `pesquisa/`
 ## Reinstalar os atalhos
 
 ```bat
-python -m pip install "%USERPROFILE%\.claude\skills\escrita-copy\windows\atalhos"
+python -m pip install "%USERPROFILE%\.claude\skills\copyskill\windows\atalhos"
 ```
 
 ## Manual (só o Thom faz)

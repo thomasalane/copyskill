@@ -15,7 +15,7 @@ Entre a pesquisa e o brief ela para: **conceito, formato e produção são escol
 Abra o Claude Code na pasta em que você quer receber os arquivos e mande:
 
 ```
-/escrita-copy Pesquisa o produto [nome exato] ([link da página oficial]).
+/copyskill Pesquisa o produto [nome exato] ([link da página oficial]).
 País: [país]
 Idioma dos anúncios: [idioma]
 Dor ou desejo principal: [dor]
@@ -23,14 +23,14 @@ Modelo de venda: [loja própria da marca / infoproduto / afiliado]
 Entrega: só nesta pasta, não envie para o Drive
 ```
 
-Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/escrita-copy Escreve o anúncio a partir do brief [nome]`.
+Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/copyskill Escreve o anúncio a partir do brief [nome]`.
 
 ## Instalar
 
-O repositório se chama `copyskill`, mas a pasta e o comando da skill são `escrita-copy`:
+Baixe na pasta de skills do Claude Code:
 
 ```sh
-git clone https://github.com/thomasalane/copyskill.git ~/.claude/skills/escrita-copy
+git clone https://github.com/thomasalane/copyskill.git ~/.claude/skills/copyskill
 ```
 
 A escrita funciona só com isso. A pesquisa precisa também de:
