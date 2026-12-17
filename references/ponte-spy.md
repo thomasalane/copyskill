@@ -1,6 +1,6 @@
 # Ponte com a skill de pesquisa (spy)
 
-> Contrato de entrada entre a skill `pesquisa-produto-automatica` (repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa`) e esta skill. A pesquisa entrega a planilha (etapa 1) e o brief (etapa 2); esta skill escreve o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Esta skill não edita arquivos do repositório de pesquisa: só o atualiza com `git pull --ff-only` (seção 6).
+> Contrato entre a skill `pesquisa-produto-automatica`, incluída em `pesquisa/` (cópia de `Oseias623/arquiteto-de-pesquisa`), e a escrita. A pesquisa entrega a planilha (etapa 1) e o brief (etapa 2); a escrita faz o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Não edite nada em `pesquisa/`: as mudanças vêm do repositório original (seção 6).
 
 **Versão auditada:** `41b289c`
 
@@ -124,23 +124,17 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 
 ## 6. Atualização e auditoria da skill de pesquisa
 
-Em toda execução, antes do passo 0, rode na pasta desta skill (`python3` fora do Windows):
+Em toda execução, antes de qualquer etapa, rode na pasta desta skill (`python3` fora do Windows):
 
 ```
-python scripts/atualizar_pesquisa.py [CAMINHO/DO/arquiteto-de-pesquisa]
+python scripts/atualizar_pesquisa.py
 ```
 
-Sem caminho, ele usa a variável `ARQUITETO_PESQUISA` ou `~/arquiteto-de-pesquisa`. O script faz `git fetch`; se o repositório estiver atrás do remoto, sem commit local e sem alteração em arquivo versionado, faz `git pull --ff-only`. Em qualquer outro caso não puxa nada e sai com erro. Depois chama a auditoria.
+`pesquisa/` é um `git subtree` do repositório original. O script busca a versão atual dele; se houver novidade e este repositório não tiver alteração pendente, junta as mudanças em `pesquisa/` com um commit local. Com alteração pendente ou conflito, não muda nada e sai com erro. Depois chama a auditoria. Ele não faz `git push`.
 
-A auditoria (`scripts/auditar_spy.py`, que também roda sozinha com o caminho do repositório) só lê: compara a versão auditada (acima) com o `HEAD`, lista arquivos alterados, novos, removidos e renomeados na skill de pesquisa e nos agentes dela, e aponta a seção desta ponte afetada. Não altera nada e não aprova nada.
+A auditoria (`scripts/auditar_spy.py`, que também roda sozinha) só lê: compara a versão auditada (acima) com a que está em `pesquisa/`, lista arquivos alterados, novos, removidos e renomeados na skill de pesquisa e nos papéis dela, e aponta a seção desta ponte afetada. Não altera nada e não aprova nada.
 
 Saídas: 0 = em dia e sem mudanças a revisar; 1 = há mudanças a revisar; 2 = erro. Erro **não** significa "sem mudanças".
-
-Sem o script, o comando equivalente é:
-
-```
-git diff --name-status -M <versão auditada> HEAD -- .claude/skills/pesquisa-produto-automatica/ .claude/agents/
-```
 
 | Arquivo que mudou | O que conferir | Seção daqui |
 |---|---|---|
@@ -151,7 +145,30 @@ git diff --name-status -M <versão auditada> HEAD -- .claude/skills/pesquisa-pro
 | `scripts/research_observations.py` | Classificação das observações | 1, 3 |
 | `scripts/ganchos_falados.py`, `scripts/banco_ganchos.py`, `scripts/transcrever.py` | Origem e confiabilidade dos ganchos | 3 |
 | `.claude/agents/*.md` (sintetizador, transcritor, classificador) | O que cada aba passa a conter | 3 |
-| `SKILL.md` da pesquisa | O que ela espera da etapa 3 (hoje: "5–6 ganchos + 1 body"); se passou a escrever hook, body ou CTA | SKILL.md desta skill |
+| `SKILL.md` da pesquisa | Caminhos, papéis, uso do navegador e o que ela espera da etapa 3 (hoje: "5–6 ganchos + 1 body"); se passou a escrever hook, body ou CTA | 7 e SKILL.md desta skill |
 | Qualquer outro | Ler e decidir se afeta a integração | — |
 
 Só troque a **Versão auditada** depois de conferir as mudanças relevantes.
+
+---
+
+## 7. Rodar a pesquisa a partir de qualquer pasta
+
+O roteiro da pesquisa supõe o agente aberto dentro do repositório dela. Aqui ele roda de qualquer pasta, com estas trocas. `<skill>` é a pasta desta skill.
+
+| No roteiro aparece | Use |
+|---|---|
+| `scripts/...` e `references/...` | `<skill>/pesquisa/.claude/skills/pesquisa-produto-automatica/...` |
+| `.claude/...` | `<skill>/pesquisa/.claude/...` |
+| `scripts/verificar_ambiente.sh`, `scripts/sincronizar.sh`, `AGENTS.md`, `.env`, "raiz do repositório" | `<skill>/pesquisa/...` |
+| `pesquisas/[produto]/` | `~/pesquisas/<produto>/` |
+
+- Use caminhos completos e entre aspas em todo comando. `<produto>` é curto, minúsculo, sem espaço e sem acento.
+- Crie as subpastas antes (`videos`, `transcricoes`, `voz-cliente/brutos`, `prints`): o `transcrever.py` falha se a pasta de `--saida` não existir.
+- Dados da pesquisa ficam em `~/pesquisas/`, nunca na pasta desta skill, que é um repositório público. O `.env` é ignorado pelo Git.
+
+**Trabalhadores.** Os papéis (`varredor-meta`, `coletor-voz-cliente` e os outros) estão em `<skill>/pesquisa/.claude/agents/<nome>.md`. Fora do repositório eles não existem como subagentes com nome: abra um subagente comum para cada um e mande no prompt o caminho do arquivo do papel, o de `references/regras.md`, a tabela acima já com os caminhos completos e a pasta de saída. Se não puder usar subagentes, faça os papéis você mesmo, em sequência.
+
+**Navegador.** Use o MCP `playwright-pesquisa` (ferramentas `mcp__playwright-pesquisa__*`), cujo perfil tem Facebook, Reddit e TikTok logados. Não use outro Playwright: o perfil é diferente e está sem login. O perfil abre uma vez só, então Reddit, TikTok e páginas de oferta rodam em série, no mesmo trabalhador. Ignore `overclock_browser_act`, `pane_spawn` e `handoff_submit`, que são do Overclock. Se o perfil estiver em uso ou deslogado, avise o Thom.
+
+**Entrega.** Além do Drive, quando ele indicar uma pasta, copie para a pasta aberta na conversa, em `<produto>/`, a planilha final, o brief e a copy. Vídeos, áudios e prints ficam só em `~/pesquisas/<produto>/`.

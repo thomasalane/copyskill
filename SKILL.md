@@ -1,17 +1,45 @@
 ---
 name: escrita-copy
-description: Escreve copy de resposta direta (anúncios DTC em vídeo ou texto) a partir do brief e da planilha da skill de pesquisa, passando por hook, body, CTA e revisão. Use na etapa 3, de escrita, quando a pesquisa e o brief já estiverem prontos. Antes de escrever, sempre checa se o repositório da skill de pesquisa tem atualização, faz git pull e audita a integração.
+description: Do produto ao anúncio num fluxo só. Pesquisa o produto (Biblioteca de Anúncios da Meta, concorrentes, voz do cliente no TikTok, Reddit e YouTube), monta o brief e escreve a copy de resposta direta (hook, body, CTA e revisão) para anúncios em vídeo ou texto. Use quando o usuário trouxer um produto para pesquisar ou anunciar, pedir "pesquisa esse produto", "espiona o nicho de X", um brief, ou pedir copy, anúncio, hook ou CTA, com ou sem pesquisa pronta.
 ---
 
-# Escrita de Copy
+# Pesquisa e Escrita de Copy
 
-Esta skill atua na etapa 3: **escrever o anúncio**. A pesquisa (etapa 1, planilha) e o brief (etapa 2) chegam prontos da skill de pesquisa `pesquisa-produto-automatica`. A skill não refaz pesquisa; ela transforma a pesquisa em texto e entrega para revisão manual.
+Esta skill vai do produto ao anúncio em três etapas, na mesma conversa e a partir de qualquer pasta:
 
-Fora do escopo: advertorial e VSL completa.
+| Etapa | O que sai | Roteiro |
+|---|---|---|
+| 1. Pesquisa | Planilha | `pesquisa/.claude/skills/pesquisa-produto-automatica/SKILL.md` |
+| 2. Brief | Brief em inglês | `pesquisa/.claude/skills/pesquisa-produto-automatica/references/brief.md` |
+| 3. Escrita | Anúncio | Este arquivo, a partir de **Entradas** |
 
-## Repositório de pesquisa
+As etapas 1 e 2 são da skill de pesquisa de Oseias623 (`arquiteto-de-pesquisa`, licença MIT), incluída inteira em `pesquisa/`. Não edite nada lá dentro: as atualizações vêm do repositório original. Antes da etapa 1 ou 2, leia a seção 7 de `references/ponte-spy.md`, que diz como rodar aquele roteiro fora da pasta dele.
 
-A skill de pesquisa vive no repositório `Oseias623/arquiteto-de-pesquisa`, clonado em `~/arquiteto-de-pesquisa` (outro caminho: variável `ARQUITETO_PESQUISA`). A pesquisa roda com o Claude Code aberto dentro dessa pasta e grava planilha e brief em `pesquisas/<produto>/`. Procure as entradas lá quando o Thom não as colar no pedido. No Windows, o que foi adaptado para a pesquisa rodar está em `windows/LEIA-ME.md`.
+Fora do escopo: VSL completa. Advertorial só pela etapa 2b da pesquisa, quando o Thom pedir.
+
+## Antes de tudo: atualizar a pesquisa
+
+Em toda execução, antes de qualquer etapa, rode `python scripts/atualizar_pesquisa.py` desta pasta (`python3` fora do Windows). Ele busca a versão atual do repositório original, junta em `pesquisa/` o que for novo e roda a auditoria da ponte. Pela saída:
+
+- **0**: siga. Se a auditoria disser que a versão auditada pode subir, troque a linha **Versão auditada** de `references/ponte-spy.md` pelo hash indicado e faça commit.
+- **1**: a pesquisa mudou em arquivos que a ponte usa. Leia as mudanças, ajuste a ponte conforme a seção 6 de `references/ponte-spy.md`, troque a versão auditada e faça commit. Se o ajuste não couber agora, avise o Thom em uma linha e siga.
+- **2**: não deu para checar ou atualizar (sem rede, alteração pendente, conflito). Avise o Thom em uma linha, siga com a versão local e registre em **Decisões**.
+
+Se houve commit novo, faça `git push` no repositório desta skill, para o GitHub ficar igual.
+
+## Por onde começar
+
+| O Thom trouxe | Comece por |
+|---|---|
+| Um produto, sem pesquisa | Etapa 1 |
+| Planilha pronta, sem brief | Etapa 2 |
+| Brief e planilha | Etapa 3 |
+| Pedido de uma etapa só | Só ela |
+| Pedido de copy, e ele não quer pesquisar agora | Etapa 3, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
+
+Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta.
+
+**Parada obrigatória entre a etapa 1 e a 2:** mostre as 3 rotas da pesquisa e pergunte conceito, formato e produção. Essa escolha é do autor; não escolha por ele. Com a resposta, faça o brief e siga para a escrita sem pedir nova confirmação, salvo se ele pediu só uma etapa.
 
 ## Entradas
 
@@ -29,12 +57,6 @@ Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[
 A copy sai no idioma do anúncio: o que o Thom pedir; senão, o definido na pesquisa; na dúvida, pergunte. Mapa da copy, pendências e decisões saem em português.
 
 ## Processo (ordem fixa)
-
-Antes do passo 0, em toda execução, **atualize a pesquisa**: rode `python scripts/atualizar_pesquisa.py` a partir da pasta desta skill (`python3` fora do Windows). O script faz `git fetch`, traz as mudanças com `git pull --ff-only` quando o repositório está atrás e sem alteração local, e roda a auditoria da ponte. Pela saída:
-
-- **0**: siga. Se a auditoria disser que a versão auditada pode subir, troque a linha **Versão auditada** de `references/ponte-spy.md` pelo hash indicado e faça commit e push no repositório desta skill.
-- **1**: a pesquisa mudou em arquivos que a ponte usa. Leia as mudanças, ajuste a ponte conforme a seção 6 de `references/ponte-spy.md` e só então troque a versão auditada (commit e push). Se o ajuste não couber agora, avise o Thom em uma linha antes de escrever.
-- **2**: não deu para checar ou atualizar (sem rede, repositório ausente, alteração local, histórico divergente). Avise o Thom em uma linha, siga com a versão local e registre em **Decisões**.
 
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big Idea, Big Promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
@@ -106,4 +128,4 @@ Depois da copy, separado:
 
 ## Manutenção
 
-A skill de pesquisa é de terceiros e muda com frequência. A atualização e a auditoria rodam no início de toda execução (ver Processo). Para rodar só a auditoria, sem `git pull`: `python scripts/auditar_spy.py CAMINHO/DO/arquiteto-de-pesquisa`. Detalhes na seção 6 de `references/ponte-spy.md`.
+A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`.

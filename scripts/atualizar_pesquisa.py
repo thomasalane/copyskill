@@ -1,88 +1,65 @@
 #!/usr/bin/env python3
-"""Atualiza o repositório da skill de pesquisa (arquiteto-de-pesquisa) e roda a auditoria.
+"""Atualiza a skill de pesquisa incluída em pesquisa/ e roda a auditoria da ponte.
 
-Uso: python3 scripts/atualizar_pesquisa.py [CAMINHO/DO/arquiteto-de-pesquisa]
-     (no Windows: python)
+Uso: python3 scripts/atualizar_pesquisa.py
 
-Caminho do repositório, nesta ordem: argumento, variável ARQUITETO_PESQUISA,
-~/arquiteto-de-pesquisa.
-
-Faz git fetch. Se o repositório estiver atrás do remoto, sem commit local e sem
-alteração em arquivo versionado, faz git pull --ff-only; em qualquer outro caso
-não puxa nada. Depois roda scripts/auditar_spy.py contra a versão auditada em
-references/ponte-spy.md. Além do git pull, não altera nada.
+pesquisa/ é uma cópia (git subtree) de Oseias623/arquiteto-de-pesquisa. O script
+busca a versão atual do repositório original. Se houver novidade e este
+repositório não tiver alteração pendente, junta as mudanças em pesquisa/ com um
+commit local. Depois roda scripts/auditar_spy.py contra a versão auditada em
+references/ponte-spy.md. Não faz git push.
 
 Saída: 0 = em dia e sem mudanças para revisar; 1 = há mudanças para revisar na
 ponte; 2 = erro (não significa "sem mudanças").
 """
-import os
-import pathlib
 import subprocess
 import sys
 
-AUDITORIA = pathlib.Path(__file__).resolve().parent / "auditar_spy.py"
-PADRAO = pathlib.Path.home() / "arquiteto-de-pesquisa"
-CLONE = "https://github.com/Oseias623/arquiteto-de-pesquisa.git"
+from auditar_spy import PREFIXO, RAIZ, auditar, git, saida_utf8, versao_incorporada
+
+ORIGEM = "https://github.com/Oseias623/arquiteto-de-pesquisa.git"
+REF = "refs/pesquisa/main"  # guarda o histórico original, que a auditoria compara
 
 
-def git(repo, *args):
-    r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True,
-                       encoding="utf-8", errors="replace")
-    if r.returncode != 0:
-        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()}")
-    return r.stdout.strip()
-
-
-def falha(msg):
-    print(f"ERRO: {msg}")
-    print("A atualização não foi concluída. Isso não significa que não houve mudanças.")
-    return 2
-
-
-def atualizar(repo):
-    """Traz o remoto por fast-forward. Retorna None se deu certo, ou o motivo de não ter puxado."""
-    remoto = git(repo, "rev-parse", "--abbrev-ref", "--symbolic-full-name", "@{u}")
-    git(repo, "fetch", "--quiet")
-    local, atras = map(int, git(repo, "rev-list", "--left-right", "--count", "HEAD...@{u}").split())
-    antes = git(repo, "rev-parse", "--short", "HEAD")
-    if atras == 0:
-        print(f"Pesquisa em dia com {remoto} ({antes}).")
-        return None
-    if local:
-        return (f"o repositório tem {local} commit(s) local(is) e está {atras} atrás de {remoto}; "
-                "git pull não foi feito. Resolva à mão.")
-    sujos = git(repo, "status", "--porcelain", "--untracked-files=no")
-    if sujos:
-        return f"há alteração local em arquivo versionado; git pull não foi feito:\n{sujos}"
-    git(repo, "pull", "--ff-only", "--quiet")
-    depois = git(repo, "rev-parse", "--short", "HEAD")
-    print(f"Pesquisa atualizada: {antes} -> {depois} ({atras} commit(s) de {remoto}).")
-    return None
+def atualizar():
+    """Junta a versão atual do original em pesquisa/. Lança RuntimeError se não der."""
+    atual = versao_incorporada(RAIZ)
+    git(RAIZ, "fetch", "--quiet", "--no-tags", ORIGEM, "+refs/heads/main:" + REF)
+    nova = git(RAIZ, "rev-parse", REF)
+    if nova == atual:
+        print(f"Pesquisa em dia com o original ({atual[:7]}).")
+        return
+    if subprocess.run(["git", "-C", str(RAIZ), "merge-base", "--is-ancestor", atual, nova]).returncode != 0:
+        raise RuntimeError(f"o histórico do original foi reescrito ({atual[:7]} não está em {nova[:7]}). Resolva à mão.")
+    pendentes = git(RAIZ, "status", "--porcelain", "--untracked-files=no")
+    if pendentes:
+        raise RuntimeError(f"há versão nova ({nova[:7]}), mas este repositório tem alteração pendente:\n{pendentes}")
+    antes = git(RAIZ, "rev-parse", "HEAD")
+    try:
+        git(RAIZ, "subtree", "merge", "--prefix=" + PREFIXO, "--squash",
+            "-m", f"chore: atualiza pesquisa/ para {nova[:7]}", REF)
+    except RuntimeError as e:
+        # Sem alteração pendente (conferido acima), desfazer o merge volta exatamente a `antes`.
+        subprocess.run(["git", "-C", str(RAIZ), "merge", "--abort"], capture_output=True)
+        if git(RAIZ, "rev-parse", "HEAD") != antes or git(RAIZ, "status", "--porcelain", "--untracked-files=no"):
+            raise RuntimeError(f"a junção falhou e o repositório ficou no meio do caminho. Resolva à mão.\n{e}")
+        raise RuntimeError(f"conflito ao juntar {nova[:7]}; nada foi alterado.\n{e}")
+    print(f"Pesquisa atualizada: {atual[:7]} -> {nova[:7]} (commit local feito, falta git push).")
 
 
 def main():
-    # Console Windows (cp1252) não pode derrubar a atualização por causa de um caractere.
-    for s in (sys.stdout, sys.stderr):
-        try:
-            s.reconfigure(encoding="utf-8", errors="replace")
-        except (AttributeError, ValueError):
-            pass
-    if len(sys.argv) > 2 or sys.argv[1:] in (["-h"], ["--help"]):
+    saida_utf8()
+    if len(sys.argv) != 1:
         print(__doc__)
         return 2
-    alvo = sys.argv[1] if len(sys.argv) == 2 else os.environ.get("ARQUITETO_PESQUISA") or PADRAO
-    repo = pathlib.Path(alvo).expanduser()
-    if not (repo / ".git").exists():
-        return falha(f"repositório de pesquisa não encontrado em {repo}. Clone com: git clone {CLONE} \"{repo}\"")
     try:
-        motivo = atualizar(repo)
+        atualizar()
     except Exception as e:  # erro nunca vira "sem mudanças"
-        return falha(e)
-    if motivo:
-        return falha(motivo)
-    print(flush=True)
-    return subprocess.run([sys.executable, str(AUDITORIA), str(repo)],
-                          env={**os.environ, "PYTHONIOENCODING": "utf-8"}).returncode
+        print(f"ERRO: {e}")
+        print("A atualização não foi concluída. Isso não significa que não houve mudanças.")
+        return 2
+    print()
+    return auditar()
 
 
 if __name__ == "__main__":

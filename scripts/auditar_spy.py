@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Auditoria somente leitura da skill de pesquisa (arquiteto-de-pesquisa).
+"""Auditoria somente leitura da skill de pesquisa incluída em pesquisa/.
 
-Uso: python3 scripts/auditar_spy.py CAMINHO/DO/arquiteto-de-pesquisa
+Uso: python3 scripts/auditar_spy.py
 
-Lê a versão auditada em references/ponte-spy.md, compara com o HEAD do
-repositório de pesquisa e lista o que mudou, com a seção da ponte a revisar.
-Não faz git pull, não altera arquivos e não aprova versões.
+Lê a versão auditada em references/ponte-spy.md, compara com a versão do
+repositório original (Oseias623/arquiteto-de-pesquisa) que está em pesquisa/ e
+lista o que mudou, com a seção da ponte a revisar. Não atualiza, não altera
+arquivos e não aprova versões. Num clone novo, rode antes o
+scripts/atualizar_pesquisa.py, que baixa o histórico do original.
 
 Saída: 0 = sem mudanças; 1 = há mudanças para revisar; 2 = erro (não
 significa "sem mudanças").
@@ -15,7 +17,9 @@ import re
 import subprocess
 import sys
 
-PONTE = pathlib.Path(__file__).resolve().parent.parent / "references" / "ponte-spy.md"
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+PREFIXO = "pesquisa"
+PONTE = RAIZ / "references" / "ponte-spy.md"
 PASTAS = [".claude/skills/pesquisa-produto-automatica/", ".claude/agents/"]
 
 # (padrão no caminho, o que conferir, seção da ponte). O primeiro que casar vale.
@@ -34,50 +38,60 @@ MAPA = [
     ("scripts/ganchos_falados.py", "origem dos ganchos", "3"),
     ("scripts/banco_ganchos.py", "origem dos ganchos", "3"),
     ("scripts/transcrever.py", "origem dos ganchos e transcrições", "3"),
-    (".claude/agents/", "conteúdo das abas", "3"),
-    ("pesquisa-produto-automatica/SKILL.md", "expectativa da etapa 3 e fronteira entre as skills", "SKILL.md da escrita"),
+    (".claude/agents/", "conteúdo das abas e nomes dos papéis", "3, 7"),
+    ("pesquisa-produto-automatica/SKILL.md", "caminhos, papéis, navegador e fronteira entre as etapas", "7 e SKILL.md da escrita"),
 ]
 STATUS = {"A": "novo", "M": "alterado", "D": "removido", "R": "renomeado", "C": "copiado", "T": "tipo alterado"}
 
 
 def git(repo, *args):
-    r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True)
+    r = subprocess.run(["git", "-C", str(repo), *args], capture_output=True, text=True,
+                       encoding="utf-8", errors="replace")
     if r.returncode != 0:
-        raise RuntimeError(f"git {' '.join(args)}: {r.stderr.strip()}")
-    return r.stdout
+        raise RuntimeError(f"git {args[0]}: {(r.stderr.strip() or r.stdout.strip())}")
+    return r.stdout.strip()
 
 
-def main():
-    # Console Windows (cp1252) não pode derrubar a auditoria por causa de um caractere.
+def saida_utf8():
+    # Console Windows (cp1252) não pode derrubar o script por causa de um caractere.
     for s in (sys.stdout, sys.stderr):
         try:
             s.reconfigure(encoding="utf-8", errors="replace")
         except (AttributeError, ValueError):
             pass
-    if len(sys.argv) != 2:
-        print(__doc__)
-        return 2
-    repo = pathlib.Path(sys.argv[1])
+
+
+def versao_incorporada(repo):
+    """Commit do repositório original que está em pesquisa/ (registrado pelo git subtree)."""
+    msg = git(repo, "log", "-1", "--format=%B", "--grep=^git-subtree-dir: " + PREFIXO + "/*$")
+    m = re.search(r"^git-subtree-split: ([0-9a-f]{40})$", msg, re.M)
+    if not m:
+        raise RuntimeError("não achei no histórico do Git qual versão da pesquisa está em pesquisa/")
+    return m.group(1)
+
+
+def auditar():
     try:
         m = re.search(r"\*\*Versão auditada:\*\*\s*`([0-9a-f]{7,40})`", PONTE.read_text(encoding="utf-8"))
         if not m:
             raise RuntimeError(f"versão auditada não encontrada em {PONTE}")
         base = m.group(1)
-        git(repo, "cat-file", "-e", base + "^{commit}")
-        head = git(repo, "rev-parse", "--short", "HEAD").strip()
-        diff = git(repo, "diff", "--name-status", "-M", base, "HEAD", "--", *[":(top)" + p for p in PASTAS])
+        atual = versao_incorporada(RAIZ)
+        git(RAIZ, "cat-file", "-e", base + "^{commit}")
+        diff = git(RAIZ, "diff", "--name-status", "-M", base, atual, "--", *[":(top)" + p for p in PASTAS])
+        igual = git(RAIZ, "rev-parse", base + "^{commit}") == atual
     except Exception as e:  # erro nunca vira "sem mudanças"
         print(f"ERRO: {e}")
         print("A auditoria não foi concluída. Isso não significa que não houve mudanças.")
         return 2
 
     linhas = [l.split("\t") for l in diff.splitlines() if l.strip()]
-    print(f"Versão auditada: {base}  ->  HEAD: {head}")
+    print(f"Versão auditada: {base}  ->  versão em pesquisa/: {atual[:7]}")
     if not linhas:
-        if git(repo, "rev-parse", base + "^{commit}") == git(repo, "rev-parse", "HEAD"):
-            print("A versão auditada já é o HEAD. Nada a revisar.")
-            return 0
-        print("Sem mudanças na skill de pesquisa nem nos agentes. Pode atualizar a versão auditada para", head)
+        if igual:
+            print("A versão auditada já é a atual. Nada a revisar.")
+        else:
+            print("Sem mudanças na skill de pesquisa nem nos papéis. Pode atualizar a versão auditada para", atual[:7])
         return 0
     print(f"{len(linhas)} arquivo(s) mudaram:\n")
     for partes in linhas:
@@ -90,6 +104,14 @@ def main():
         print(f"- [{tipo}] {nome}\n    conferir: {alvo[0]} | seção da ponte: {alvo[1]}")
     print("\nRevise as seções indicadas. Só troque a versão auditada depois de conferir.")
     return 1
+
+
+def main():
+    saida_utf8()
+    if len(sys.argv) != 1:
+        print(__doc__)
+        return 2
+    return auditar()
 
 
 if __name__ == "__main__":

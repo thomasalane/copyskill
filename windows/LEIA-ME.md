@@ -1,6 +1,6 @@
 # Pesquisa no Windows
 
-A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`) foi escrita para Mac. Esta pasta guarda o que faz ela rodar no Windows **sem editar o repositório dela**, para o `git pull` continuar limpo.
+A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`, incluída em `pesquisa/`) foi escrita para Mac. Esta pasta guarda o que faz ela rodar no Windows **sem editar os arquivos dela**, para as atualizações do original entrarem sem conflito.
 
 ## O que foi preparado (notebook do Thom, 2026-12-17)
 
@@ -15,8 +15,7 @@ A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`) foi escrita para Mac. Es
 | Atalhos `sysctl` e `gcloud` | `atalhos/` (pacote `pesquisa-windows-atalhos`, via pip) | `transcrever.py` chama `sysctl -n hw.physicalcpu`; `subir_drive.py` chama `gcloud` sem shell e o Windows só acha `.exe` |
 | Google Chrome + variável de usuário `CHROME` | winget | `varrer_meta.mjs` e `prints_biblioteca.mjs` procuram o Chrome no caminho do Mac se `CHROME` não vier |
 | Google Cloud SDK | winget | Subir planilha e vídeos no Drive |
-| MCP `playwright-pesquisa` (escopo local do repositório) | `claude mcp add-json -s local` | Navegador logado com perfil fixo `%USERPROFILE%\.playwright-pesquisa`. No Windows o `npx` precisa de `cmd /c` |
-| `.claude/settings.local.json` e `CLAUDE.local.md` no repositório de pesquisa | fora do Git | Desligam o plugin `playwright` só ali (outro perfil, sem login) e avisam o agente que a máquina é Windows |
+| MCP `playwright-pesquisa` (escopo do usuário, vale em qualquer pasta) | `claude mcp add-json -s user` | Navegador logado com perfil fixo `%USERPROFILE%\.playwright-pesquisa`. No Windows o `npx` precisa de `cmd /c` |
 
 ## Reinstalar os atalhos
 
@@ -28,4 +27,4 @@ python -m pip install "%USERPROFILE%\.claude\skills\escrita-copy\windows\atalhos
 
 - Login no Facebook, no Reddit e no TikTok no perfil do navegador da pesquisa: feche o Chrome e abra com `chrome.exe --user-data-dir=%USERPROFILE%\.playwright-pesquisa`.
 - `gcloud auth login --enable-gdrive-access` com a conta editora da pasta do Drive.
-- Opcional: app do Reddit para coletar por API. Os valores vão no `.env` do repositório de pesquisa, nunca no chat.
+- Opcional: app do Reddit para coletar por API. Copie `pesquisa/.env.example` para `pesquisa/.env` e preencha lá. O Git ignora esse arquivo; nunca cole os valores no chat.
