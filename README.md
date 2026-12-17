@@ -1,4 +1,4 @@
-# Pesquisa e Copy
+# copyskill
 
 Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o produto; ela pesquisa o mercado, monta o brief e escreve a copy de resposta direta.
 
@@ -27,10 +27,10 @@ Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/escri
 
 ## Instalar
 
-O repositório se chama `pesquisa-e-copy`, mas a pasta e o comando da skill são `escrita-copy`:
+O repositório se chama `copyskill`, mas a pasta e o comando da skill são `escrita-copy`:
 
 ```sh
-git clone https://github.com/thomasalane/pesquisa-e-copy.git ~/.claude/skills/escrita-copy
+git clone https://github.com/thomasalane/copyskill.git ~/.claude/skills/escrita-copy
 ```
 
 A escrita funciona só com isso. A pesquisa precisa também de:
