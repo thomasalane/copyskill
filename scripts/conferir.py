@@ -147,9 +147,33 @@ def acha(it, rotulo):
     return None
 
 
+MAX_FRASES, MAX_PALAVRAS = 2, 20
+FALANTE = re.compile(r"^[A-ZÀ-Ý0-9 ]{2,24}:\s*")
+ALT = re.compile(r"^-\s*H\d+\s*:\s*[\"“]([^\"“”]+)[\"”]")
+
+
+def tamanho_hook(nome, texto, traducao):
+    texto = re.sub(r"\[[^\]]*\]|\([^)]*\)", " ", FALANTE.sub("", texto.strip())).strip()
+    frases = [f for f in re.split(r"(?<=[.!?…])\s+", texto) if f.strip()]
+    palavras = len(texto.split())
+    erros = []
+    if len(frases) > MAX_FRASES:
+        erros.append(f"{nome}: {len(frases)} frases; o hook tem no máximo {MAX_FRASES} linhas. "
+                     "O resto é ponte e vai para o corpo")
+    if not traducao and palavras > MAX_PALAVRAS:
+        erros.append(f"{nome}: {palavras} palavras; o hook tem no máximo {MAX_PALAVRAS}")
+    return erros
+
+
 def confere_copy(copy, checagens):
     erros = []
+    traducao = "traducao para leitura" in norm(copy[:400])
     sec_copy = {norm(t): l for t, l in secoes(copy)}
+    h1 = " ".join(paragrafos(sec_copy.get("h1", [])))
+    if not h1:
+        erros.append("a copy não tem a seção '## H1'")
+    else:
+        erros += tamanho_hook("H1", h1, traducao)
     corpo = paragrafos(sec_copy.get("corpo", []))
     if not corpo:
         erros.append("a copy não tem a seção '## Corpo'")
@@ -158,9 +182,16 @@ def confere_copy(copy, checagens):
         erros.append("a copy não tem a seção '## Hooks alternativos'")
         n_alt = 0
     else:
-        n_alt = len([l for l in alt if l.strip().startswith("- ")])
+        linhas_alt = [l.strip() for l in alt if l.strip().startswith("- ")]
+        n_alt = len(linhas_alt)
         if n_alt == 0:
             erros.append("os hooks alternativos têm de vir um por linha, começando com '- '")
+        for linha in linhas_alt:
+            m = ALT.match(linha)
+            if not m:
+                erros.append(f"hook alternativo fora do formato '- H2: \"<hook>\" ...': {linha[:50]}")
+            else:
+                erros += tamanho_hook(linha.split(":")[0][2:].strip(), m.group(1), traducao)
 
     chk = secoes(checagens)
     if not chk:
@@ -179,6 +210,9 @@ def confere_copy(copy, checagens):
             erros += confere_item(titulo, r, valor, exige_aspas=True)
             if valor is not None and veredito(valor)[0] == "sim":
                 sims += 1
+            elif r in ("chamar atencao", "curiosidade") and valor is not None:
+                erros.append(f"{titulo}: '{r}' tem de ser sim; todo hook prende rápido e abre curiosidade. "
+                             "Reescreva o hook")
         res = re.search(r"resultado:\s*(\d)\s*de\s*5", norm("\n".join(linhas)))
         if not res:
             erros.append(f"{titulo}: falta a linha 'Resultado: N de 5'")

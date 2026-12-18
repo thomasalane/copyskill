@@ -180,6 +180,7 @@ Nas seções com `/`, cada nome vira uma linha `- Nome: ...`. Regras de cada lin
 - no hook e nos parágrafos, todo "sim" cita o trecho da copy entre aspas;
 - nada de "ok", "atende" ou "cumpre" sozinho;
 - hook com menos de 3 elementos é reescrito antes de seguir, porque todo hook que escalou tem 3 ou mais (`formula-hook.md`);
+- "Chamar atenção" e "Curiosidade" têm de ser "sim" em todo hook, e todo hook cabe em 2 linhas (até 2 frases e 20 palavras). Se não couber, reescreva: o gerador recusa;
 - quando a checagem achar problema, corrija a copy e registre em "O que a revisão mudou".
 
 Confira sozinho a qualquer momento: `python scripts/conferir.py copy "<copy>.txt" "<checagens>.txt"`.
@@ -232,7 +233,7 @@ Copy de vídeo, na fonte:
 
 ## H1
 
-[hook]
+[hook: até 2 linhas, até 20 palavras; a ponte vai para o corpo]
 
 ## Corpo
 
@@ -259,7 +260,7 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 
 Depois da copy, no mesmo arquivo, uma seção para cada item:
 
-- **Hooks alternativos** (título `## Hooks alternativos`, um hook por linha começando com `- `): 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
+- **Hooks alternativos** (título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>" <ponte, fecho e risco>`, sem aspas duplas dentro do hook; cada um com até 2 linhas e 20 palavras, como o H1): 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
   - Se a variável do teste no brief é o gancho: conceito, argumento, body, oferta e CTA ficam iguais. Hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
   - Se a variável é outra: entregue os hooks como banco de alternativas, separados, e lembre que o gancho fica constante no teste.
 - **Mapa da copy**: o resumo do passo 0
