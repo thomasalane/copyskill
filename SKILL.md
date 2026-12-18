@@ -54,7 +54,7 @@ A cada resposta, antes da próxima pergunta, opine e faça um brainstorm curto s
 
 - o que a pesquisa sustenta nela (com número ou link da planilha);
 - o que pode dar errado ou derrubar a ideia;
-- promessas que ficam bloqueadas ou dependem de prova;
+- o risco de essa escolha ser reprovada na plataforma (`references/reprovacao.md`) e o que depende de prova real;
 - se combina com as decisões já tomadas;
 - 2 ou 3 variações ou ajustes concretos.
 
@@ -64,7 +64,7 @@ Com as quatro confirmadas, faça o brief.
 
 ## Parada depois do brief
 
-Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas liberadas e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
+Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
 
 A copy só começa quando ele aprovar o brief de forma explícita ("aprovado", "pode escrever"). Se ele pedir ajuste, refaça o brief nas duas versões e pare de novo.
 
@@ -78,6 +78,15 @@ Como cada campo do brief e cada aba da planilha entram na escrita, e o que é de
 **Pré-condição:** brief aprovado pelo Thom, quando a copy vem de um brief. Conceito, formato e produção precisam ser escolha do autor, registrada no pedido atual, no brief ou na planilha. Se algum estiver pendente, ou se o anúncio tiver alguém falando e não estiver definido quem, pergunte ao Thom só o que falta. Onde procurar e o que conta como pendente: seção 1 de `references/ponte-spy.md`.
 
 Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[PROVA: ...]` e liste na entrega. **Nunca invente** prova, número, depoimento, resultado, nome de pessoa ou especialista, prazo ou oferta. A regra completa de sustentação está em `references/estrutura-body.md`.
+
+## Promessa e risco de reprovação
+
+A força da promessa é decisão do Thom. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
+
+Dois cuidados ficam sempre:
+
+- **Não inventar prova** (a regra acima). Promessa forte pode; número, estudo, depoimento ou nome que não existem, não.
+- **Risco de reprovação na plataforma:** confira tudo por `references/reprovacao.md`, em cada decisão, no brief e na copy. O texto escolhido não muda; o risco e uma versão mais segura vão em Pendências.
 
 ## Idioma
 
@@ -94,10 +103,11 @@ O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief
 2. **Body** → `references/estrutura-body.md`
 3. **CTA** → `references/formula-cta.md`
 4. **Revisão** → `references/revisao-de-copy.md`, com as notas de leitura abaixo
-5. **Checagem de coerência**:
+5. **Checagem de reprovação** → `references/reprovacao.md`
+6. **Checagem de coerência**:
    - O body cumpre a promessa do hook?
    - O looping aberto no hook fecha no body, ou o destino confirma que entrega a resposta?
-   - Cada afirmação tem sustentação que combina com ela? Algum claim bloqueado, interpretação ou hipótese do brief virou fato?
+   - Algum número, estudo, depoimento ou nome foi inventado? Alguma hipótese da pesquisa virou dado?
    - O CTA usa o mesmo motor (dor, benefício, curiosidade) do hook e do body?
    - As peças entregues (vídeo, legenda, título, botão) apontam para o mesmo destino?
    - A contagem de palavras cabe no tempo de locução?
@@ -107,17 +117,17 @@ O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief
 Ao aplicar `revisao-de-copy.md`:
 
 - **Palavras muleta:** corte sempre que forem dispensáveis. Exceções: fala literal do público vinda da planilha e roteiro falado (UGC, personagem) quando a palavra caracteriza a voz. Nunca acrescente vícios de linguagem para simular espontaneidade.
-- **Qualificadores:** "pode", "ajuda a", "talvez" ficam quando são necessários para a afirmação ser verdadeira. A revisão não transforma possibilidade em certeza.
+- **Qualificadores:** não acrescente "pode", "ajuda a" ou "talvez" para amaciar promessa. Use só se o Thom quiser ou se o tom da fala pedir.
 - **Pergunta extra:** essa frase caberia, sem mudar nada, em anúncio de outro produto ou nicho? Se sim, procure uma versão mais específica.
 
 ## Prioridade em caso de conflito
 
-1. Restrições e claims: claim bloqueado ou pendente e restrição explícita não são liberados por nada
+1. Não inventar prova, e as restrições que o próprio Thom der
 2. Escolhas do autor e fatos do brief e da planilha
 3. Regras da etapa (hook, body, CTA)
 4. A revisão é o filtro final de tudo
 
-A escolha do autor decide o argumento, mas não libera claim. Sugestões da pesquisa (interpretações, hipóteses, rotas) orientam, mas nunca passam por cima dos itens 1 e 2.
+A escolha do autor decide o argumento e a força da promessa. Sugestões da pesquisa (interpretações, hipóteses, rotas) orientam, mas não passam por cima dos itens 1 e 2. O risco de reprovação se aponta sempre e nunca troca o texto sozinho.
 
 ## Entrega
 
@@ -173,11 +183,11 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 
 Depois da copy, no mesmo arquivo, uma seção para cada item:
 
-- **Hooks alternativos**: 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração e respeita as mesmas restrições e claims.
+- **Hooks alternativos**: 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
   - Se a variável do teste no brief é o gancho: conceito, argumento, body, oferta e CTA ficam iguais. Hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
   - Se a variável é outra: entregue os hooks como banco de alternativas, separados, e lembre que o gancho fica constante no teste.
 - **Mapa da copy**: o resumo do passo 0
-- **Pendências**: todos os `[FALTA]` e `[PROVA]`
+- **Pendências**: todos os `[FALTA]` e `[PROVA]`, e a seção "Riscos de reprovação" (`references/reprovacao.md`)
 - **Decisões**: o que a skill assumiu (nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido) e de onde veio cada decisão do autor (pedido, brief ou planilha)
 
 ## Manutenção

@@ -64,19 +64,21 @@ O brief vem em inglês, no modelo Psychology → Production → CTA.
 
 ### Claims (afirmações sobre o produto)
 
-| Estado | Tratamento na escrita |
-|---|---|
-| Sem suporte documental | Não usar, nem moderado |
-| Documento identificado, revisão pendente | Não afirmar como sustentado; listar em pendências |
-| Sustentação revisada e confirmada no brief | Usar, com as condições e limitações que o brief traz |
+A força da promessa é decisão do Thom (seção **Promessa e risco de reprovação** do `SKILL.md`). Os estados que a pesquisa dá aos claims ("blocked", "pending", "gate") viram só informação de origem:
 
-O código da pesquisa nunca aprova um claim sozinho: só a confirmação no brief libera.
+| Origem | Na escrita |
+|---|---|
+| Prova revisada (estudo, laudo, documento) | Pode citar a prova |
+| Só a marca diz (página oficial, rótulo) | Pode prometer; não cite estudo ou número que não existe |
+| Sem fonte | Pode prometer se o Thom quiser; diga isso em Decisões |
+
+No brief (etapa 2), ao responder "Which product claims can we support", liste cada promessa com a origem e o risco de reprovação (`reprovacao.md`). Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
 
 "FACT" pode ser fato **sobre uma declaração**. "FACT: a página afirma que conserva por 8 horas" prova que a marca disse isso, não que conserva. O mesmo vale para frases do público.
 
 ### Restrições
 
-Respeite toda restrição explícita do brief, da planilha e do pedido do Thom, qualquer que seja o nome do campo. Se houver "Do not say", ela vale para a peça inteira: hooks alternativos, título, legenda, texto na tela e CTA. Não contorne uma restrição com sinônimo, pergunta retórica ou insinuação que passe a mesma ideia. A falta da seção "Do not say" não libera claim bloqueado ou pendente.
+Valem as restrições que o Thom der, no pedido ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, texto na tela e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
 
 ---
 
@@ -90,7 +92,7 @@ Respeite toda restrição explícita do brief, da planilha e do pedido do Thom, 
 | `Termos do nicho` | Candidatos a nome chiclete (expressões que o próprio público usa) |
 | `Banco de ganchos`, `Transcrições` (colunas "O que modelar" e "Não transportar"), `A - Anúncios de referência` | Referência de estrutura e ritmo. Adapte a estrutura; nunca copie a frase de outra marca |
 | `Oferta e destino` | Oferta, preço, garantia e destino **do produto anunciado** (a linha 1); as linhas dos concorrentes são só referência |
-| `IA e o que travou` | Limites: se a página do produto não foi lida, promessas sobre o produto ficam bloqueadas |
+| `IA e o que travou` | Limites: se a página do produto não foi lida, avise que as promessas sobre o produto ficam sem fonte da marca |
 | `Fora do nicho e países` | Só se o autor escolheu usar. Transporta estrutura de demonstração, jeito de apresentar prova ou ideia visual; a evidência de outro produto não vale para o produto anunciado |
 | `F - Big ideas + lacuna` | Ler por bloco (seção 1): `author_decisions`, `hypotheses` e `decisoes` têm pesos diferentes |
 
@@ -118,7 +120,7 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 
 - Destino = resposta do brief em "Which advertorial or landing page...".
 - Se o destino for um advertorial da etapa 2b, o CTA promete o que o advertorial entrega (mesma ideia central).
-- Se o brief apontar divulgação obrigatória de afiliado (ex.: FTC nos EUA), inclua na legenda ou marque `[FALTA: divulgação de afiliado]`.
+- Se o modelo de venda for afiliado, lembre em Pendências que pode haver divulgação obrigatória (ex.: FTC nos EUA). Só inclua no texto se o Thom pedir.
 
 ---
 

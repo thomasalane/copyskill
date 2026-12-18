@@ -55,21 +55,18 @@ Nunca invente número, estudo, depoimento, resultado, nome de pessoa ou de espec
 
 - Número de clientes prova adesão, não prova que o produto funciona de certo jeito.
 - Demonstração prova uma característica visível do produto.
-- Um depoimento mostra um caso; não autoriza prometer o mesmo resultado para todos.
 - Frase da pesquisa de público é linguagem do avatar, não depoimento de cliente.
 - Explicação de mecanismo ou de causa do problema também é afirmação: precisa vir do brief ou da planilha.
 - Frase do público usada no texto não pode contradizer a tese da copy. Confira antes de usar.
-- Nada de absoluto ou generalização sobre o mercado e os concorrentes ("todo produto falha", "ninguém fala disso") sem pesquisa comparativa. Fale das soluções que o público diz ter tentado.
 - A prova pode estar na própria demonstração: se a promessa é sobre como o produto funciona, mostrar funcionando já sustenta, sem bloco de depoimento.
 
-**Não amplie o fato ao escrever.** Preserve o alcance, as condições e o grau de certeza da informação original:
+**Fato citado não muda de sentido.** Promessa de benefício é decisão do Thom, mas um fato citado como fato (característica, teste, endosso) não vira outro:
 
 - "resistente à água" não é "impermeável"
 - "encaixa sem parafusos" não é "não fura a gaveta"
 - "testado por especialistas" não é "recomendado por especialistas"
-- um resultado numa condição não vale para todas as condições
 
-Sem sustentação: primeiro modere ou reformule a afirmação. Se ela for indispensável, marque `[PROVA: o que falta]` e liste na entrega.
+Promessa sem prova pode ficar, com a força que o Thom quiser. Marque `[PROVA: o que falta]` só quando o texto cita uma prova que não existe (número, estudo, depoimento, nome) e liste na entrega.
 
 ---
 
@@ -182,7 +179,7 @@ Frase de suspense em todo parágrafo soa fórmula. Evite transições genéricas
 | Solução + prova | No Rota Fluente, você treina responder em voz alta, 15 minutos por dia. (cena: tela do exercício, pessoa respondendo em voz alta) |
 | Transição | Na aula gratuita eu mostro o primeiro exercício. |
 
-"Tradução de bolso" é nome chiclete para um hábito que a pesquisa (fictícia) descreve; o "pode ser" mantém a afirmação dentro do que a pesquisa sustenta. A promessa da solução é sobre como o treino funciona, então a demonstração em cena já sustenta; não precisa de depoimento.
+"Tradução de bolso" é nome chiclete para um hábito que a pesquisa (fictícia) descreve; o "pode ser" é escolha de tom, não obrigação. A promessa da solução é sobre como o treino funciona, então a demonstração em cena já sustenta; não precisa de depoimento.
 
 ---
 
@@ -193,7 +190,7 @@ Frase de suspense em todo parágrafo soa fórmula. Evite transições genéricas
 | Continuidade | O body cumpre o que o hook prometeu? O looping fecha? |
 | Escolha | Os blocos combinam com consciência, formato, provas e duração? |
 | Identificação | O lead se vê no texto? Usei as palavras dele? |
-| Sustentação | Cada afirmação tem prova que combina com ela? |
+| Sustentação | Toda prova citada existe de verdade? |
 | Benefício | O depois está em cena concreta? |
 | Especificidade | Alguma frase caberia, sem mudar nada, em anúncio de outro produto? |
 | Direção | A última frase prepara o CTA? |

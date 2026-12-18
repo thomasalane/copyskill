@@ -21,7 +21,7 @@ Passe por cada parágrafo perguntando se ele é **C**onfuso, **U**nbelievable ou
 
 | Pergunta | Se "sim", o que fazer |
 |---|---|
-| A promessa parece boa demais? | Adicione prova ou modere |
+| A promessa parece boa demais? | Adicione prova real, mecanismo ou demonstração que a torne crível |
 | Falta prova ou especificidade? | Adicione números, depoimentos |
 | O leitor vai duvidar? | Antecipe a objeção |
 | Usei superlativos sem provar? | Substitua por fatos |
