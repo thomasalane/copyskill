@@ -65,6 +65,17 @@ Termine perguntando se ele fecha assim ou quer ajustar. Quando ele confirmar, fa
 
 Com as cinco confirmadas, faça o brief.
 
+## Brief enxuto
+
+Mesmas perguntas, mesma ordem e mesmo jeito de escrever de `brief.md` da pesquisa, só mais enxuto: mire uns dois terços do tamanho que sairia sem esta regra. Não há limite de linhas por pergunta.
+
+- Frases completas, que quem não viu a pesquisa entende. Encurte escolhendo o que entra, nunca tirando palavras de dentro da frase.
+- Não repita a mesma informação em duas perguntas.
+- Deixe de fora só o que não muda nenhuma decisão de quem escreve, grava ou aprova o anúncio. Na dúvida, fica.
+- Sempre ficam: a promessa principal e as outras promessas, cada uma com a origem e o risco de reprovação; os riscos de reprovação com a versão mais segura; o 18+, quando for saúde sexual; anúncio da marca já removido pela plataforma, quando houver; as falas principais do público, com link; o que pode provar que a ideia está errada.
+- Sem anexo: o detalhe continua na planilha.
+- Antes de entregar, confira se cada frase encurtada diz o mesmo que a pesquisa.
+
 ## Parada depois do brief
 
 Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
