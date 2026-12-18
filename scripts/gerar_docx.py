@@ -6,6 +6,7 @@ Formato da entrada (UTF-8):
   # Título           -> título do documento, em negrito
   ## Seção           -> título de seção, em negrito
   - item             -> item de lista (use pouco)
+  ---                -> o que vem depois começa numa página nova (ex.: anexo)
   linha em branco    -> separa parágrafos
   qualquer outra     -> parágrafo normal; linhas seguidas viram um parágrafo só
 
@@ -60,29 +61,41 @@ def documento():
 def gerar(texto, saida):
     d = documento()
     bloco = []
+    nova_pagina = False
+
+    def paragrafo(estilo=None):
+        nonlocal nova_pagina
+        p = d.add_paragraph(style=estilo)
+        if nova_pagina:
+            p.paragraph_format.page_break_before = True
+            nova_pagina = False
+        return p
 
     def fechar():
         if bloco:
-            fonte(d.add_paragraph().add_run(" ".join(bloco)), 11)
+            fonte(paragrafo().add_run(" ".join(bloco)), 11)
             bloco.clear()
 
     for linha in texto.splitlines():
         s = linha.strip()
         if not s:
             fechar()
+        elif s == "---":
+            fechar()
+            nova_pagina = True
         elif s.startswith("## "):
             fechar()
-            p = d.add_paragraph()
+            p = paragrafo()
             p.paragraph_format.space_before, p.paragraph_format.keep_with_next = Pt(12), True
             fonte(p.add_run(s[3:].strip()), 12, negrito=True)
         elif s.startswith("# "):
             fechar()
-            p = d.add_paragraph()
+            p = paragrafo()
             p.paragraph_format.space_after = Pt(12)
             fonte(p.add_run(s[2:].strip()), 16, negrito=True)
         elif s.startswith("- "):
             fechar()
-            p = d.add_paragraph(style="List Bullet")
+            p = paragrafo("List Bullet")
             p.paragraph_format.space_after = Pt(4)
             fonte(p.add_run(s[2:].strip()), 11)
         else:

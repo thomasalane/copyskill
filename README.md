@@ -5,7 +5,7 @@ Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o
 | Etapa | O que ela faz | O que você recebe |
 |---|---|---|
 | 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
-| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio em Word |
+| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio em Word, de 1 a 2 páginas, com o resto da pesquisa num anexo |
 | 3. Copy | Escreve hook, body e CTA, e revisa | Anúncio em Word, pronto para revisar, com 5 a 6 aberturas |
 
 Ela para duas vezes, porque a decisão é sua:
