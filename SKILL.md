@@ -65,27 +65,6 @@ Termine perguntando se ele fecha assim ou quer ajustar. Quando ele confirmar, fa
 
 Com as cinco confirmadas, faça o brief.
 
-## Tamanho do brief
-
-O brief tem de caber em 1 a 2 páginas. As perguntas e a ordem continuam as de `brief.md` da pesquisa; o que muda é o tamanho de cada resposta. O que for cortado vai para um anexo no fim do mesmo Word, e nada se perde.
-
-| Pergunta | No brief |
-|---|---|
-| Público | 3 a 4 linhas, as 2 falas mais fortes com link, contraprova e limites em 1 linha |
-| Consciência | 2 a 3 linhas, sofisticação incluída |
-| Ideia central | 3 a 4 linhas |
-| Evidência | os 3 fatos mais fortes (com link), 1 interpretação, 1 hipótese e 1 linha "o que pode provar que está errada" |
-| Objeção | 1 objeção e 1 fala com link |
-| Promessas | a principal em 3 linhas (a promessa, de onde vem, risco de reprovação) e no máximo 3 outras, uma linha cada |
-| Avatar | a escolha, o porquê e o plano principal; planos alternativos em 1 linha |
-| Formato | 2 a 3 linhas |
-| Referência visual | até 4, uma linha cada: marca, link, dias no ar e o que copiar |
-| Teste | 3 linhas: o que muda, a métrica e o que fazer se ganhar, empatar ou perder |
-| Riscos de reprovação | só os altos, no máximo 3, cada um com a versão mais segura |
-| Destino | 1 a 2 linhas |
-
-Depois do brief, na fonte, uma linha `---` (o Word começa página nova) e a seção **Anexo da pesquisa** ("Research appendix" na versão em inglês), com o que ficou de fora, na ordem das perguntas: as outras falas, as outras promessas com origem e risco, os riscos médios, os planos alternativos, as condições de quem aparece e os limites da amostra. Sem anexo quando não sobrar nada.
-
 ## Parada depois do brief
 
 Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.

@@ -7,7 +7,7 @@ As políticas mudam. Isto é o que mais reprova hoje; na dúvida, vale a página
 ## Quando checar
 
 - **Em cada decisão** (rota, conceito, formato, produção): uma linha sobre o risco daquela escolha, junto da opinião.
-- **No brief**: uma seção "Riscos de reprovação" ("Ad approval risks" na versão em inglês), só com os altos (no máximo 3); os médios vão para o anexo do brief.
+- **No brief**: uma seção "Riscos de reprovação" ("Ad approval risks" na versão em inglês).
 - **Na copy**: H1, corpo, CTA, hooks alternativos, legenda, título, botão, texto na tela e as cenas descritas. A revisão olha o vídeo e a imagem também, não só o texto.
 
 ## O que mais reprova
