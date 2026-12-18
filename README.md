@@ -10,7 +10,7 @@ Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o
 
 Ela para duas vezes, porque a decisão é sua:
 
-- **Depois da pesquisa:** pergunta rota, conceito, formato e produção, uma coisa de cada vez. A cada resposta, opina com base na pesquisa e sugere variações.
+- **Depois da pesquisa:** pergunta rota, conceito, promessa, formato e produção, uma coisa de cada vez. A cada resposta, opina com base na pesquisa e sugere variações.
 - **Depois do brief:** espera você ler e aprovar antes de escrever a copy.
 
 Brief e copy saem no idioma do anúncio. Se não for português, vem também uma tradução em português para você ler. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.

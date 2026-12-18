@@ -45,8 +45,11 @@ Com a planilha pronta e sem brief aprovado, ajude o Thom a decidir. Mostre as 3 
 
 1. **Rota:** de qual rota parte (pode misturar rotas ou trazer uma ideia própria)
 2. **Conceito:** a ideia central, nas palavras dele
-3. **Formato:** tipo de anúncio e duração
-4. **Produção:** como é gravado e quem aparece ou fala
+3. **Promessa:** a promessa principal e a força dela
+4. **Formato:** tipo de anúncio e duração
+5. **Produção:** como é gravado e quem aparece ou fala
+
+Na **Promessa**, mostre a promessa principal que sai do conceito em três forças (forte, média e segura). Para cada uma: de onde vem (tem prova, só a marca diz, sem fonte), o risco de reprovação (`references/reprovacao.md`) e a sua opinião. Ele escolhe uma ou reescreve com as palavras dele. A escolhida é a promessa principal do brief e da copy.
 
 Uma pergunta por mensagem, no chat (nada de formulário), com as opções que a pesquisa sustenta explicadas em linguagem simples. Pule a que ele já respondeu.
 
@@ -60,7 +63,7 @@ A cada resposta, antes da próxima pergunta, opine e faça um brainstorm curto s
 
 Termine perguntando se ele fecha assim ou quer ajustar. Quando ele confirmar, faça a próxima pergunta na mesma mensagem. Você pode recomendar, dito como sugestão; a decisão é dele, e escolher uma rota não aprova o formato nem a produção sugeridos nela. Se ele mandar várias escolhas juntas, opine sobre uma de cada vez, nesta ordem.
 
-Com as quatro confirmadas, faça o brief.
+Com as cinco confirmadas, faça o brief.
 
 ## Parada depois do brief
 
@@ -81,7 +84,7 @@ Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[
 
 ## Promessa e risco de reprovação
 
-A força da promessa é decisão do Thom. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
+A força da promessa é decisão do Thom, tomada na decisão **Promessa**, antes do brief. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
 
 Dois cuidados ficam sempre:
 

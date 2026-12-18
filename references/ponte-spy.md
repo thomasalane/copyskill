@@ -72,7 +72,7 @@ A força da promessa é decisão do Thom (seção **Promessa e risco de reprova�
 | Só a marca diz (página oficial, rótulo) | Pode prometer; não cite estudo ou número que não existe |
 | Sem fonte | Pode prometer se o Thom quiser; diga isso em Decisões |
 
-No brief (etapa 2), ao responder "Which product claims can we support", liste cada promessa com a origem e o risco de reprovação (`reprovacao.md`). Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
+No brief (etapa 2), ao responder "Which product claims can we support", comece pela promessa principal que o Thom escolheu (decisão **Promessa** do `SKILL.md`) e depois as outras possíveis, cada uma com a origem e o risco de reprovação (`reprovacao.md`). Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
 
 "FACT" pode ser fato **sobre uma declaração**. "FACT: a página afirma que conserva por 8 horas" prova que a marca disse isso, não que conserva. O mesmo vale para frases do público.
 
