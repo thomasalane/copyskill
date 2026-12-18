@@ -22,7 +22,7 @@ Uma decisão encontrada em qualquer uma dessas fontes basta; não pergunte de no
 
 Valem como **pendente** (não completam decisão), sem diferença entre maiúsculas e minúsculas: "To be defined", "TBD", "a definir", "pendente", "pending", "unknown", "desconhecido", "n/v", "n/a", "none", "null", vazio.
 
-Se conceito, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta. Pode listar as rotas da aba `0 - Comece aqui` como opções, sem escolher por ele.
+Se conceito, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta, do jeito descrito em **Decisões do autor** no `SKILL.md` desta skill: uma pergunta por vez, com opinião e variações a cada resposta, sem escolher por ele.
 
 ### Quem aparece ou fala
 
@@ -172,4 +172,4 @@ O roteiro da pesquisa supõe o agente aberto dentro do repositório dela. Aqui e
 
 **Navegador.** Use o MCP `playwright-pesquisa` (ferramentas `mcp__playwright-pesquisa__*`), cujo perfil tem Facebook, Reddit e TikTok logados. Não use outro Playwright: o perfil é diferente e está sem login. O perfil abre uma vez só, então Reddit, TikTok e páginas de oferta rodam em série, no mesmo trabalhador. Ignore `overclock_browser_act`, `pane_spawn` e `handoff_submit`, que são do Overclock. Se o perfil estiver em uso ou deslogado, avise o Thom.
 
-**Entrega.** Além do Drive, quando ele indicar uma pasta, copie para a pasta aberta na conversa, em `<produto>/`, a planilha final, o brief e a copy. Vídeos, áudios e prints ficam só em `~/pesquisas/<produto>/`.
+**Entrega.** Na pasta aberta na conversa, em `<produto>/`, ficam a planilha final e os arquivos Word do brief e da copy (seção **Entrega** do `SKILL.md`). O `.md` do brief, as fontes dos Word, vídeos, áudios e prints ficam só em `~/pesquisas/<produto>/`. Drive só quando ele pedir: nesse caso, ignore a etapa de Google Doc do `brief.md` e suba os mesmos arquivos Word.

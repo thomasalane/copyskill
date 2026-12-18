@@ -7,7 +7,7 @@ A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`, incluída em `pesquisa/`
 | Item | Onde | Por quê |
 | --- | --- | --- |
 | `python3.exe` | cópia de `python.exe` em `%LOCALAPPDATA%\Programs\Python\Python312` | Scripts e agentes chamam `python3`; no Windows ele caía no atalho da Microsoft Store |
-| `yt-dlp[default,curl-cffi]`, `openpyxl` | pip (Python 3.12) | Comentários do YouTube e TikTok, vídeos da Meta, planilha |
+| `yt-dlp[default,curl-cffi]`, `openpyxl`, `python-docx` | pip (Python 3.12) | Comentários do YouTube e TikTok, vídeos da Meta, planilha, brief e copy em Word (`scripts/gerar_docx.py`) |
 | Pasta `%APPDATA%\Python\Python312\Scripts` no PATH do usuário | registro | É onde o pip pôs o `yt-dlp.exe` |
 | Variável de usuário `PYTHONUTF8=1` | registro | Sem ela o Python usa cp1252 no Windows: quebra ao imprimir emoji e lê errado arquivo UTF-8 aberto sem `encoding` |
 | whisper.cpp `b5907` (`whisper-bin-x64.zip`, SHA-256 conferido) | `~/.local/whisper.cpp`, no PATH do usuário | Transcrição |

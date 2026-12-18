@@ -32,29 +32,58 @@ Se houve commit novo, faça `git push` no repositório desta skill, para o GitHu
 | O Thom trouxe | Comece por |
 |---|---|
 | Um produto, sem pesquisa | Etapa 1 |
-| Planilha pronta, sem brief | Etapa 2 |
-| Brief e planilha | Etapa 3 |
+| Planilha pronta, sem brief aprovado | Decisões do autor, depois etapa 2 |
+| Brief aprovado por ele e planilha | Etapa 3 |
 | Pedido de uma etapa só | Só ela |
 | Pedido de copy, e ele não quer pesquisar agora | Etapa 3, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
 
-Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta.
+Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta. Arquivos dentro de uma pasta `anterior/` são versões descartadas: não valem como brief, copy nem decisão.
 
-**Parada obrigatória entre a etapa 1 e a 2:** mostre as 3 rotas da pesquisa e pergunte conceito, formato e produção. Essa escolha é do autor; não escolha por ele. Com a resposta, faça o brief e siga para a escrita sem pedir nova confirmação, salvo se ele pediu só uma etapa.
+## Decisões do autor (entre a pesquisa e o brief)
+
+Com a planilha pronta e sem brief aprovado, ajude o Thom a decidir. Mostre as 3 rotas da aba `0 - Comece aqui`, uma linha cada, em linguagem simples, e faça as perguntas nesta ordem:
+
+1. **Rota:** de qual rota parte (pode misturar rotas ou trazer uma ideia própria)
+2. **Conceito:** a ideia central, nas palavras dele
+3. **Formato:** tipo de anúncio e duração
+4. **Produção:** como é gravado e quem aparece ou fala
+
+Uma pergunta por mensagem, no chat (nada de formulário), com as opções que a pesquisa sustenta explicadas em linguagem simples. Pule a que ele já respondeu.
+
+A cada resposta, antes da próxima pergunta, opine e faça um brainstorm curto sobre aquela escolha:
+
+- o que a pesquisa sustenta nela (com número ou link da planilha);
+- o que pode dar errado ou derrubar a ideia;
+- promessas que ficam bloqueadas ou dependem de prova;
+- se combina com as decisões já tomadas;
+- 2 ou 3 variações ou ajustes concretos.
+
+Termine perguntando se ele fecha assim ou quer ajustar. Quando ele confirmar, faça a próxima pergunta na mesma mensagem. Você pode recomendar, dito como sugestão; a decisão é dele, e escolher uma rota não aprova o formato nem a produção sugeridos nela. Se ele mandar várias escolhas juntas, opine sobre uma de cada vez, nesta ordem.
+
+Com as quatro confirmadas, faça o brief.
+
+## Parada depois do brief
+
+Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas liberadas e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
+
+A copy só começa quando ele aprovar o brief de forma explícita ("aprovado", "pode escrever"). Se ele pedir ajuste, refaça o brief nas duas versões e pare de novo.
 
 ## Entradas
 
-- **Brief** (etapa 2, em inglês, Psychology → Production → CTA): público, consciência, ideia central, evidências, objeção, claims sustentados, avatar, formato, referência visual, teste e destino.
+- **Brief** (etapa 2, no idioma do anúncio, Psychology → Production → CTA): público, consciência, ideia central, evidências, objeção, claims sustentados, avatar, formato, referência visual, teste e destino.
 - **Planilha de pesquisa** (etapa 1): produto, voz do cliente, públicos e consciência, termos do nicho, banco de ganchos, transcrições, oferta e destino.
 
 Como cada campo do brief e cada aba da planilha entram na escrita, e o que é decisão, fato ou sugestão: `references/ponte-spy.md`. Leia antes do passo 0.
 
-**Pré-condição:** conceito, formato e produção precisam ser escolha do autor, registrada no pedido atual, no brief ou na planilha. Se algum estiver pendente, ou se o anúncio tiver alguém falando e não estiver definido quem, pergunte ao Thom só o que falta. Onde procurar e o que conta como pendente: seção 1 de `references/ponte-spy.md`.
+**Pré-condição:** brief aprovado pelo Thom, quando a copy vem de um brief. Conceito, formato e produção precisam ser escolha do autor, registrada no pedido atual, no brief ou na planilha. Se algum estiver pendente, ou se o anúncio tiver alguém falando e não estiver definido quem, pergunte ao Thom só o que falta. Onde procurar e o que conta como pendente: seção 1 de `references/ponte-spy.md`.
 
 Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[PROVA: ...]` e liste na entrega. **Nunca invente** prova, número, depoimento, resultado, nome de pessoa ou especialista, prazo ou oferta. A regra completa de sustentação está em `references/estrutura-body.md`.
 
 ## Idioma
 
 A copy sai no idioma do anúncio: o que o Thom pedir; senão, o definido na pesquisa; na dúvida, pergunte. Mapa da copy, pendências e decisões saem em português.
+
+O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief.md` da pesquisa prevê). Quando o anúncio não for em português, brief e copy ganham também uma tradução em português, para ele ler (veja **Entrega**).
 
 ## Processo (ordem fixa)
 
@@ -92,32 +121,57 @@ A escolha do autor decide o argumento, mas não libera claim. Sugestões da pesq
 
 ## Entrega
 
-Texto simples, pronto para colar no Word ou Google Docs (sem negrito, sem emojis), com linha em branco entre blocos. Inclua só as peças que o brief pede.
+Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (`<produto>/`, seção 7 de `references/ponte-spy.md`):
 
-Vídeo:
+| Idioma do anúncio | Arquivos |
+|---|---|
+| Português | `Brief N - <ideia>.docx` e `Copy N - <ideia>.docx` |
+| Outro, ex.: inglês | `Brief N - <ideia> (EN).docx` e `Brief N - <ideia em português> (PT).docx`; o mesmo para a copy |
+
+**Como gerar:** escreva o texto em `~/pesquisas/<produto>/docx_fonte/<nome>.txt` e rode, a partir da pasta desta skill, `python scripts/gerar_docx.py "<fonte>.txt" "<pasta aberta>/<produto>/<nome>.docx"`. O formato da fonte está no topo do script: `#` título, `##` seção, `-` item, linha em branco entre parágrafos. Não use outro jeito de gerar Word.
+
+**O documento tem de parecer escrito por uma pessoa:**
+- parágrafos normais, títulos curtos, poucos tópicos (só onde ajudam a ler);
+- negrito só nos títulos, e o script já faz isso. Nada de `**`, emoji, tabela ou cor: o script recusa;
+- a versão em português é tradução fiel, para leitura. Não reescreve, não melhora e não muda número. Falas do público e textos de anúncio citados ficam no original, com a tradução entre parênteses. A primeira linha avisa: "Tradução para leitura. O anúncio vai ao ar em [idioma]." Contagem de palavras e tempo de locução valem pela versão no idioma do anúncio.
+
+Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto (o H1 e quantas pendências) e os caminhos; o texto inteiro fica nos arquivos. Inclua só as peças que o brief pede.
+
+Copy de vídeo, na fonte:
 
 ```
-H1:
+# Copy N: [ideia]
+
+[uma linha: formato, duração, idioma]
+
+## H1
+
 [hook]
 
-corpo:
-[frase/bloco]
+## Corpo
 
-[frase/bloco]
+[frase ou bloco]
 
-CTA:
+[frase ou bloco]
+
+## CTA
+
 [cta]
 
+## Peças
+
 Legenda: [se pedida]
+
 Título: [se aplicável]
+
 Botão: [se aplicável]
 
-Palavras faladas: [n] | Locução estimada: [s] s
+Palavras faladas: [n]. Locução estimada: [s] s.
 ```
 
-Texto: primeira linha (hook), corpo, CTA, título e botão quando aplicáveis.
+Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mesmos títulos.
 
-Depois da copy, separado:
+Depois da copy, no mesmo arquivo, uma seção para cada item:
 
 - **Hooks alternativos**: 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração e respeita as mesmas restrições e claims.
   - Se a variável do teste no brief é o gancho: conceito, argumento, body, oferta e CTA ficam iguais. Hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
@@ -128,4 +182,4 @@ Depois da copy, separado:
 
 ## Manutenção
 
-A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`.
+A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`. O gerador de Word precisa do pacote `python-docx`.

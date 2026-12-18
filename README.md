@@ -5,10 +5,15 @@ Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o
 | Etapa | O que ela faz | O que você recebe |
 |---|---|---|
 | 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
-| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio, em inglês |
-| 3. Copy | Escreve hook, body e CTA, e revisa | Anúncio pronto para revisar, com 5 a 6 aberturas |
+| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio em Word |
+| 3. Copy | Escreve hook, body e CTA, e revisa | Anúncio em Word, pronto para revisar, com 5 a 6 aberturas |
 
-Entre a pesquisa e o brief ela para: **conceito, formato e produção são escolha sua**. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.
+Ela para duas vezes, porque a decisão é sua:
+
+- **Depois da pesquisa:** pergunta rota, conceito, formato e produção, uma coisa de cada vez. A cada resposta, opina com base na pesquisa e sugere variações.
+- **Depois do brief:** espera você ler e aprovar antes de escrever a copy.
+
+Brief e copy saem no idioma do anúncio. Se não for português, vem também uma tradução em português para você ler. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.
 
 ## Usar
 
@@ -23,7 +28,7 @@ Modelo de venda: [loja própria da marca / infoproduto / afiliado]
 Entrega: só nesta pasta, não envie para o Drive
 ```
 
-Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/copyskill Escreve o anúncio a partir do brief [nome]`.
+Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/copyskill A pesquisa já está pronta, vamos para as escolhas` ou `/copyskill O brief [nome] está aprovado, escreve a copy`.
 
 ## Instalar
 
@@ -33,7 +38,7 @@ Baixe na pasta de skills do Claude Code:
 git clone https://github.com/thomasalane/copyskill.git ~/.claude/skills/copyskill
 ```
 
-A escrita funciona só com isso. A pesquisa precisa também de:
+A escrita precisa só de Python 3 com `python-docx` (`pip install python-docx`), para gerar os arquivos Word. A pesquisa precisa também de:
 
 - **Ferramentas:** Git, Python 3, Node 22 ou mais novo, Google Chrome, `ffmpeg`, `yt-dlp` e, para transcrever, `whisper.cpp`.
 - **Navegador da pesquisa:** Playwright MCP com o nome `playwright-pesquisa` e um perfil só dele, logado no Facebook, no Reddit e no TikTok com as suas contas.
