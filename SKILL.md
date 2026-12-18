@@ -130,7 +130,7 @@ Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1
 
 ## Checagens
 
-Fonte em `~/pesquisas/<produto>/docx_fonte/Checagens N - <ideia>.txt`, em português, sempre sobre a versão no idioma do anúncio. Os títulos e rótulos são estes, nesta ordem (o gerador confere pelo nome):
+Arquivo interno, para a trava do gerador: `~/pesquisas/<produto>/docx_fonte/Checagens N - <ideia>.txt`, em português, sempre sobre a versão no idioma do anúncio. Não vira Word nem vai para a pasta do produto: o Thom analisa só o brief e a copy. Os títulos e rótulos são estes, nesta ordem (o gerador confere pelo nome):
 
 ```
 # Checagens: Copy N - <ideia>
@@ -215,7 +215,6 @@ Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (
 **Travas do gerador:**
 - **Brief:** confere se estão todas as perguntas do modelo, a seção de riscos de reprovação e, em saúde sexual, o "18+". Faltando algo, não gera: complete e rode de novo.
 - **Copy:** só sai com `--checagens "<checagens>.txt"` no fim do comando, nas duas versões, com o mesmo arquivo de checagens. Ele confere um hook checado para cada hook da copy, um parágrafo checado para cada parágrafo do corpo e todas as seções da **Checagens**. Faltando passo, não gera: volte ao passo que faltou, faça, e rode de novo. Nunca contorne a trava (outro nome de arquivo, outro jeito de gerar Word).
-- Gere também `Checagens N - <ideia>.docx`, só em português, na mesma pasta da copy.
 
 **O documento tem de parecer escrito por uma pessoa:**
 - parágrafos normais, títulos curtos, poucos tópicos (só onde ajudam a ler);
