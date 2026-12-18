@@ -34,4 +34,4 @@ O texto que o Thom escolheu não muda. Na entrega, em **Pendências**, uma seç�
   Versão mais segura: [texto pronto para trocar]
 ```
 
-Sem riscos, escreva "Nenhum risco alto ou médio encontrado". Nos hooks alternativos, marque o risco ao lado de cada um.
+Sem riscos, escreva "Nenhum risco alto ou médio encontrado". Hooks alternativos, quando pedidos, têm o risco de cada um listado também. Na copy, tudo isso vai no chat, nunca no Word da copy.

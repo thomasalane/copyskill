@@ -173,6 +173,9 @@ Resultado: N de 5
 
 ## O que a revisão mudou
 - antes: "<trecho>" → depois: "<trecho>"   (ou por que nada mudou)
+
+## Mapa da copy      (interno, não conferido pelo gerador)
+## Decisões          (interno, não conferido pelo gerador)
 ```
 
 Nas seções com `/`, cada nome vira uma linha `- Nome: ...`. Regras de cada linha:
@@ -222,7 +225,7 @@ Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (
 - negrito só nos títulos, e o script já faz isso. Nada de `**`, emoji, tabela ou cor: o script recusa;
 - a versão em português é tradução fiel, para leitura. Não reescreve, não melhora e não muda número. Falas do público e textos de anúncio citados ficam no original, com a tradução entre parênteses. A primeira linha avisa: "Tradução para leitura. O anúncio vai ao ar em [idioma]." Contagem de palavras e tempo de locução valem pela versão no idioma do anúncio.
 
-Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto (o H1, quantas pendências e uma linha das checagens, ex.: "6 hooks checados, H1 com 5 de 5; 11 parágrafos revisados; 4 ajustes da revisão") e os caminhos; o texto inteiro fica nos arquivos. Inclua só as peças que o brief pede.
+Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto: o H1, as pendências (veja abaixo), uma linha das checagens (ex.: "H1 com 5 de 5; 11 parágrafos revisados; 4 ajustes da revisão") e os caminhos; o texto da copy fica nos arquivos. Inclua só as peças que o brief pede.
 
 Copy de vídeo, na fonte:
 
@@ -258,14 +261,11 @@ Palavras faladas: [n]. Locução estimada: [s] s.
 
 Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mesmos títulos.
 
-Depois da copy, no mesmo arquivo, uma seção para cada item:
+**O Word da copy tem só a copy**, nada depois dela: é o que o Thom entrega. O gerador recusa seção de mapa, pendências, decisões ou riscos no arquivo. O resto fica assim:
 
-- **Hooks alternativos** (título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>" <ponte, fecho e risco>`, sem aspas duplas dentro do hook; cada um com até 2 linhas e 20 palavras, como o H1): 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
-  - Se a variável do teste no brief é o gancho: conceito, argumento, body, oferta e CTA ficam iguais. Hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
-  - Se a variável é outra: entregue os hooks como banco de alternativas, separados, e lembre que o gancho fica constante no teste.
-- **Mapa da copy**: o resumo do passo 0
-- **Pendências**: todos os `[FALTA]` e `[PROVA]`, e a seção "Riscos de reprovação" (`references/reprovacao.md`)
-- **Decisões**: o que a skill assumiu (nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido) e de onde veio cada decisão do autor (pedido, brief ou planilha)
+- **Mapa da copy** (o resumo do passo 0) e **Decisões** (o que a skill assumiu: nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido; e de onde veio cada decisão do autor): são internos. Escreva no arquivo de checagens, em `## Mapa da copy` e `## Decisões`. Não vão para o Thom.
+- **Pendências**: vão no chat, na entrega, em português e em poucas linhas: cada `[FALTA]` e `[PROVA]` que ficou no texto e os riscos de reprovação (`references/reprovacao.md`), cada um com a versão mais segura. É aqui que o aviso de reprovação aparece sempre.
+- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`, sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; o risco de reprovação de cada um vai no chat. Se a variável do teste no brief é o gancho, conceito, argumento, body, oferta e CTA ficam iguais; hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
 
 ## Manutenção
 

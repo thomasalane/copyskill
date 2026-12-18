@@ -2,7 +2,9 @@
 
 O gerar_docx.py chama este arquivo sozinho:
   - saída "Brief ..."  -> confere_brief(texto do brief)
-  - saída "Copy ..."   -> confere_copy(texto da copy, texto das checagens); exige --checagens
+  - saída "Copy ..."   -> confere_copy(texto da copy, texto das checagens); exige --checagens.
+                          O Word da copy tem só a copy (H1, corpo, CTA, peças e, se pedidos, hooks
+                          alternativos); seções de mapa, pendências, decisões ou riscos são recusadas.
 
 Também roda direto:
   python scripts/conferir.py brief brief.txt
@@ -147,6 +149,7 @@ def acha(it, rotulo):
     return None
 
 
+EXTRAS = ("mapa", "pendencias", "decisoes", "riscos", "approval risks", "checagens")
 MAX_FRASES, MAX_PALAVRAS = 2, 20
 FALANTE = re.compile(r"^[A-ZÀ-Ý0-9 ]{2,24}:\s*")
 ALT = re.compile(r"^-\s*H\d+\s*:\s*[\"“]([^\"“”]+)[\"”]")
@@ -177,11 +180,13 @@ def confere_copy(copy, checagens):
     corpo = paragrafos(sec_copy.get("corpo", []))
     if not corpo:
         erros.append("a copy não tem a seção '## Corpo'")
+    for t in sec_copy:
+        if t.startswith(EXTRAS):
+            erros.append(f"o Word da copy tem só a copy: tire a seção '## {t}' (mapa e decisões são internos; "
+                         "pendências e riscos vão no chat)")
     alt = next((l for t, l in sec_copy.items() if t.startswith("hooks alternativos")), None)
-    if alt is None:
-        erros.append("a copy não tem a seção '## Hooks alternativos'")
-        n_alt = 0
-    else:
+    n_alt = 0
+    if alt is not None:
         linhas_alt = [l.strip() for l in alt if l.strip().startswith("- ")]
         n_alt = len(linhas_alt)
         if n_alt == 0:
