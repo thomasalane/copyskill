@@ -110,6 +110,8 @@ O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief
 
 ## Processo (ordem fixa)
 
+Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1 a 6 deixa o resultado escrito no arquivo de checagens (seção **Checagens**), na hora em que é feito, não no fim. Sem as checagens completas, o gerador não cria o Word da copy.
+
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big Idea, Big Promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
    - Avatar, nível de consciência, sofisticação, formato criativo, dor ou desejo principal, mecanismo, variável do teste
@@ -125,6 +127,62 @@ O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief
    - O CTA usa o mesmo motor (dor, benefício, curiosidade) do hook e do body?
    - As peças entregues (vídeo, legenda, título, botão) apontam para o mesmo destino?
    - A contagem de palavras cabe no tempo de locução?
+
+## Checagens
+
+Fonte em `~/pesquisas/<produto>/docx_fonte/Checagens N - <ideia>.txt`, em português, sempre sobre a versão no idioma do anúncio. Os títulos e rótulos são estes, nesta ordem (o gerador confere pelo nome):
+
+```
+# Checagens: Copy N - <ideia>
+
+## Hook H1
+"<o hook>"
+- Chamar atenção: sim. "<trecho>" <por quê>
+- Segmentar: ...
+- Promessa: ...
+- Dor ou benefício: ...
+- Curiosidade: ...
+Resultado: N de 5
+
+## Hook alternativo 1     (um por hook alternativo, todos)
+
+## Corpo, parágrafo 1     (um por parágrafo do corpo, todos)
+"<começo do parágrafo>"
+- Confuso: não. <por quê>
+- Incrível demais: ...
+- Chato: ...
+- Ajuste: <o que mudou> | nenhum, porque <motivo>
+
+## Corpo inteiro
+- Continuidade / Escolha / Identificação / Sustentação / Benefício / Especificidade / Direção
+
+## CTA
+- Ação clara / Destino / Reforço / Motivo para agora / Redução de risco
+
+## Quatro pilares
+- Big Idea / Big Promise / Prova / Oferta
+
+## Auto-revisão
+- Clareza / Energia / Especificidade / Redundância / Credibilidade
+
+## Reprovação
+- <cada risco de reprovação.md, ou "Nenhum risco alto ou médio encontrado">
+
+## Coerência
+- Promessa do hook / Looping / Prova inventada / Motor do CTA / Peças e destino / Tempo de locução
+
+## O que a revisão mudou
+- antes: "<trecho>" → depois: "<trecho>"   (ou por que nada mudou)
+```
+
+Nas seções com `/`, cada nome vira uma linha `- Nome: ...`. Regras de cada linha:
+- começa com sim, não ou parcial, seguido do porquê;
+- no hook e nos parágrafos, todo "sim" cita o trecho da copy entre aspas;
+- nada de "ok", "atende" ou "cumpre" sozinho;
+- hook com menos de 3 elementos é reescrito antes de seguir, porque todo hook que escalou tem 3 ou mais (`formula-hook.md`);
+- quando a checagem achar problema, corrija a copy e registre em "O que a revisão mudou".
+
+Confira sozinho a qualquer momento: `python scripts/conferir.py copy "<copy>.txt" "<checagens>.txt"`.
 
 ## Notas de leitura da revisão
 
@@ -154,12 +212,17 @@ Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (
 
 **Como gerar:** escreva o texto em `~/pesquisas/<produto>/docx_fonte/<nome>.txt` e rode, a partir da pasta desta skill, `python scripts/gerar_docx.py "<fonte>.txt" "<pasta aberta>/<produto>/<nome>.docx"`. O formato da fonte está no topo do script: `#` título, `##` seção, `-` item, linha em branco entre parágrafos. Não use outro jeito de gerar Word.
 
+**Travas do gerador:**
+- **Brief:** confere se estão todas as perguntas do modelo, a seção de riscos de reprovação e, em saúde sexual, o "18+". Faltando algo, não gera: complete e rode de novo.
+- **Copy:** só sai com `--checagens "<checagens>.txt"` no fim do comando, nas duas versões, com o mesmo arquivo de checagens. Ele confere um hook checado para cada hook da copy, um parágrafo checado para cada parágrafo do corpo e todas as seções da **Checagens**. Faltando passo, não gera: volte ao passo que faltou, faça, e rode de novo. Nunca contorne a trava (outro nome de arquivo, outro jeito de gerar Word).
+- Gere também `Checagens N - <ideia>.docx`, só em português, na mesma pasta da copy.
+
 **O documento tem de parecer escrito por uma pessoa:**
 - parágrafos normais, títulos curtos, poucos tópicos (só onde ajudam a ler);
 - negrito só nos títulos, e o script já faz isso. Nada de `**`, emoji, tabela ou cor: o script recusa;
 - a versão em português é tradução fiel, para leitura. Não reescreve, não melhora e não muda número. Falas do público e textos de anúncio citados ficam no original, com a tradução entre parênteses. A primeira linha avisa: "Tradução para leitura. O anúncio vai ao ar em [idioma]." Contagem de palavras e tempo de locução valem pela versão no idioma do anúncio.
 
-Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto (o H1 e quantas pendências) e os caminhos; o texto inteiro fica nos arquivos. Inclua só as peças que o brief pede.
+Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto (o H1, quantas pendências e uma linha das checagens, ex.: "6 hooks checados, H1 com 5 de 5; 11 parágrafos revisados; 4 ajustes da revisão") e os caminhos; o texto inteiro fica nos arquivos. Inclua só as peças que o brief pede.
 
 Copy de vídeo, na fonte:
 
@@ -197,7 +260,7 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 
 Depois da copy, no mesmo arquivo, uma seção para cada item:
 
-- **Hooks alternativos**: 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
+- **Hooks alternativos** (título `## Hooks alternativos`, um hook por linha começando com `- `): 4 ou 5, para fechar 5–6 ganchos sobre o mesmo body (o padrão da etapa 3; se o Thom pedir outra quantidade, vale o pedido). Abordagens de fato diferentes, não troca de sinônimo: 5 distintos bastam, não force o sexto. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; marque o risco de reprovação ao lado de cada um.
   - Se a variável do teste no brief é o gancho: conceito, argumento, body, oferta e CTA ficam iguais. Hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
   - Se a variável é outra: entregue os hooks como banco de alternativas, separados, e lembre que o gancho fica constante no teste.
 - **Mapa da copy**: o resumo do passo 0
@@ -206,4 +269,4 @@ Depois da copy, no mesmo arquivo, uma seção para cada item:
 
 ## Manutenção
 
-A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`. O gerador de Word precisa do pacote `python-docx`.
+A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`. O gerador de Word precisa do pacote `python-docx` e usa `scripts/conferir.py` nas travas.

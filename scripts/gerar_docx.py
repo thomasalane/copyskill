@@ -1,6 +1,9 @@
 """Gera um .docx com cara de documento escrito à mão a partir de um texto simples.
 
-Uso: python scripts/gerar_docx.py entrada.txt saida.docx
+Uso: python scripts/gerar_docx.py entrada.txt saida.docx [--checagens checagens.txt]
+
+Trava: saída que começa com "Brief" passa por conferir.confere_brief; saída que começa com "Copy"
+exige --checagens e passa por conferir.confere_copy. Faltando passo, não gera (saída 1).
 
 Formato da entrada (UTF-8):
   # Título           -> título do documento, em negrito
@@ -21,6 +24,9 @@ from docx import Document
 from docx.enum.text import WD_LINE_SPACING
 from docx.oxml.ns import qn
 from docx.shared import Pt, RGBColor
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conferir  # noqa: E402
 
 FONTE = "Calibri"
 PRETO = RGBColor(0, 0, 0)
@@ -94,11 +100,27 @@ def gerar(texto, saida):
 
 
 def main():
-    if len(sys.argv) != 3:
+    args = sys.argv[1:]
+    checagens = None
+    if "--checagens" in args:
+        i = args.index("--checagens")
+        if i + 1 >= len(args):
+            sys.exit(__doc__)
+        checagens = Path(args[i + 1])
+        del args[i:i + 2]
+    if len(args) != 2:
         sys.exit(__doc__)
-    entrada, saida = Path(sys.argv[1]), Path(sys.argv[2])
+    entrada, saida = Path(args[0]), Path(args[1])
     texto = entrada.read_text(encoding="utf-8-sig")
     erros = problemas(texto)
+    tipo = conferir.norm(saida.name)
+    if tipo.startswith("brief"):
+        erros += conferir.confere_brief(texto)
+    elif tipo.startswith("copy"):
+        if checagens is None:
+            erros.append("copy só sai com as checagens: rode de novo com --checagens <arquivo>")
+        else:
+            erros += conferir.confere_copy(texto, checagens.read_text(encoding="utf-8-sig"))
     if erros:
         print("Não gerei. Corrija o texto e rode de novo:", *erros, sep="\n  ", file=sys.stderr)
         sys.exit(1)
