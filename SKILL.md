@@ -5,43 +5,90 @@ description: Do produto ao anúncio num fluxo só. Pesquisa o produto (Bibliotec
 
 # Pesquisa e Escrita de Copy
 
-Esta skill vai do produto ao anúncio em três etapas, na mesma conversa e a partir de qualquer pasta:
+Esta skill vai do produto ao anúncio, na mesma conversa e a partir de qualquer pasta. Um produto tem uma pesquisa, um brief geral e quantas copies o Thom quiser:
 
 | Etapa | O que sai | Roteiro |
 |---|---|---|
 | 1. Pesquisa | Planilha | `pesquisa/.claude/skills/pesquisa-produto-automatica/SKILL.md` |
-| 2. Brief | Brief em inglês | `pesquisa/.claude/skills/pesquisa-produto-automatica/references/brief.md` |
-| 3. Escrita | Anúncio | Este arquivo, a partir de **Entradas** |
+| 2. Brief geral do produto | Word, uma vez por produto | **Brief geral do produto**, abaixo |
+| 3. Cada copy | Escolhas, mini brief no chat, copy em Word e revisão do Thom | **Escolhas de cada copy** em diante |
 
-As etapas 1 e 2 são da skill de pesquisa de Oseias623 (`arquiteto-de-pesquisa`, licença MIT), incluída inteira em `pesquisa/`. Não edite nada lá dentro: as atualizações vêm do repositório original. Antes da etapa 1 ou 2, leia a seção 7 de `references/ponte-spy.md`, que diz como rodar aquele roteiro fora da pasta dele.
+A pesquisa fica em `pesquisa/`. Não edite nada lá dentro: a pasta recebe novidades quando o Thom pedir (veja **Atualização da pesquisa**). Antes da etapa 1, leia a seção 7 de `references/ponte-spy.md`, que diz como rodar aquele roteiro fora da pasta dele.
 
 Fora do escopo: VSL completa. Advertorial só pela etapa 2b da pesquisa, quando o Thom pedir.
 
-## Antes de tudo: atualizar a pesquisa
+## Atualização da pesquisa (só quando o Thom pedir)
 
-Em toda execução, antes de qualquer etapa, rode `python scripts/atualizar_pesquisa.py` desta pasta (`python3` fora do Windows). Ele busca a versão atual do repositório original, junta em `pesquisa/` o que for novo e roda a auditoria da ponte. Pela saída:
+A skill não busca novidades sozinha: o Thom trabalha sempre na versão instalada. Quando ele pedir ("vê se a pesquisa tem novidade"):
 
-- **0**: siga. Se a auditoria disser que a versão auditada pode subir, troque a linha **Versão auditada** de `references/ponte-spy.md` pelo hash indicado e faça commit.
-- **1**: a pesquisa mudou em arquivos que a ponte usa. Leia as mudanças, ajuste a ponte conforme a seção 6 de `references/ponte-spy.md`, troque a versão auditada e faça commit. Se o ajuste não couber agora, avise o Thom em uma linha e siga.
-- **2**: não deu para checar ou atualizar (sem rede, alteração pendente, conflito). Avise o Thom em uma linha, siga com a versão local e registre em **Decisões**.
+1. Rode `python scripts/auditar_spy.py --remoto` desta pasta (`python3` fora do Windows). Ele baixa o histórico do original sem mexer em `pesquisa/` e lista o que mudou desde a versão instalada, com a seção da ponte afetada.
+2. Explique ao Thom em linguagem simples, uma linha por novidade: o que muda na pesquisa e se atrapalha o nosso processo (brief geral, mini brief, regras da copy, travas). Pergunte se ele quer trazer.
+3. Se ele disser sim, rode `python scripts/atualizar_pesquisa.py`, ajuste a ponte conforme a seção 6 de `references/ponte-spy.md`, troque a **Versão auditada**, rode os testes das travas, faça commit e `git push`. Se disser não, nada muda.
 
-Se houve commit novo, faça `git push` no repositório desta skill, para o GitHub ficar igual.
+Nosso processo tem prioridade. Se uma novidade conflitar com ele, vale o nosso: a ponte se ajusta, e o processo não muda para seguir a novidade. Diga isso ao Thom quando acontecer.
 
 ## Por onde começar
 
 | O Thom trouxe | Comece por |
 |---|---|
 | Um produto, sem pesquisa | Etapa 1 |
-| Planilha pronta, sem brief aprovado | Decisões do autor, depois etapa 2 |
-| Brief aprovado por ele e planilha | Etapa 3 |
+| Planilha pronta, sem brief geral aprovado | Brief geral do produto |
+| Brief geral aprovado, nenhuma copy | Escolhas de cada copy: primeira copy |
+| Uma ou mais copies já feitas | Escolhas de cada copy: próxima copy |
+| Mini brief aprovado | Escrita (Processo) |
+| Copy entregue, sem aprovação dele | Revisão do Thom |
 | Pedido de uma etapa só | Só ela |
-| Pedido de copy, e ele não quer pesquisar agora | Etapa 3, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
+| Pedido de copy, e ele não quer pesquisar agora | Escrita, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
 
-Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta. Arquivos dentro de uma pasta `anterior/` são versões descartadas: não valem como brief, copy nem decisão.
+Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta. O que já foi decidido em cada copy está em `~/pesquisas/<produto>/copies/` (veja **Mini brief**). Arquivos dentro de uma pasta `anterior/` são versões descartadas: não valem como brief, copy nem decisão.
 
-## Decisões do autor (entre a pesquisa e o brief)
+Um brief antigo, feito para uma copy só (com ideia central, avatar, formato e teste), vale como brief geral do produto. As respostas de ideia, avatar, formato, referência e teste dele valem como mini brief da copy que saiu dele.
 
-Com a planilha pronta e sem brief aprovado, ajude o Thom a decidir. Mostre as 3 rotas da aba `0 - Comece aqui`, uma linha cada, em linguagem simples, e faça as perguntas nesta ordem:
+## Brief geral do produto
+
+Logo depois da planilha, sem esperar escolha do Thom, faça o brief geral: o que vale para qualquer copy do produto, sem inclinar para uma ideia, um formato ou um avatar. É um por produto. Siga o jeito de escrever de `brief.md` da pesquisa (fatos com link, FATO, INTERPRETAÇÃO e HIPÓTESE separados, "To be defined" quando faltar, nada inventado), mas com estas perguntas, nesta ordem (versão em inglês; na tradução, as mesmas em português):
+
+```
+Psychology →
+Who are we speaking to?
+What level of awareness and sophistication is this audience at?
+What does the market evidence show?
+What objections or beliefs must our ads address?
+Which product claims can we support, and what evidence supports them?
+Ad approval risks
+
+CTA →
+Which advertorial or landing page should the ads lead to?
+```
+
+- **Público:** quem é, o que sente e o que quer, com as falas principais e link; a contraprova e os limites da amostra.
+- **Evidências do mercado:** o que os concorrentes fazem, o que ninguém faz, o que o público rejeita. Sem escolher uma ideia.
+- **Promessas:** todas as possíveis, cada uma com a origem (tem prova, só a marca diz, sem fonte; seção 2 de `references/ponte-spy.md`) e o risco de reprovação. A principal de cada copy é escolhida depois, na decisão **Promessa**.
+- **Riscos de reprovação:** os gerais do produto (`references/reprovacao.md`), com a versão mais segura, o 18+ quando for saúde sexual e anúncio da marca já removido, quando houver.
+- **Fora do brief geral:** ideia central, avatar, formato, referência visual e teste. Vão para o mini brief de cada copy.
+
+## Brief enxuto
+
+As perguntas do brief geral, no jeito de escrever de `brief.md` da pesquisa, só mais enxuto: mire uns dois terços do tamanho que sairia sem esta regra. Não há limite de linhas por pergunta.
+
+- Frases completas, que quem não viu a pesquisa entende. Encurte escolhendo o que entra, nunca tirando palavras de dentro da frase.
+- Não repita a mesma informação em duas perguntas.
+- Deixe de fora só o que não muda nenhuma decisão de quem escreve, grava ou aprova o anúncio. Na dúvida, fica.
+- Sempre ficam: as promessas, cada uma com a origem e o risco de reprovação; os riscos de reprovação com a versão mais segura; o 18+, quando for saúde sexual; anúncio da marca já removido pela plataforma, quando houver; as falas principais do público, com link; a contraprova.
+- Sem anexo: o detalhe continua na planilha.
+- Antes de entregar, confira se cada frase encurtada diz o mesmo que a pesquisa.
+
+## Parada depois do brief geral
+
+Entregue o brief geral em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: o público em uma linha, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
+
+As escolhas da primeira copy só começam quando ele aprovar o brief geral de forma explícita ("aprovado"). Se ele pedir ajuste, refaça nas duas versões e pare de novo.
+
+## Escolhas de cada copy
+
+### Primeira copy do produto
+
+Com o brief geral aprovado e nenhuma copy feita, ajude o Thom a decidir. Mostre as 3 rotas da aba `0 - Comece aqui`, uma linha cada, em linguagem simples, e faça as perguntas nesta ordem:
 
 1. **Rota:** de qual rota parte (pode misturar rotas ou trazer uma ideia própria)
 2. **Conceito:** a ideia central, nas palavras dele
@@ -49,7 +96,7 @@ Com a planilha pronta e sem brief aprovado, ajude o Thom a decidir. Mostre as 3 
 4. **Formato:** tipo de anúncio e duração
 5. **Produção:** como é gravado e quem aparece ou fala
 
-Na **Promessa**, mostre a promessa principal que sai do conceito em três forças (forte, média e segura). Para cada uma: de onde vem (tem prova, só a marca diz, sem fonte), o risco de reprovação (`references/reprovacao.md`) e a sua opinião. Ele escolhe uma ou reescreve com as palavras dele. A escolhida é a promessa principal do brief e da copy.
+Na **Promessa**, mostre a promessa principal que sai do conceito em três forças (forte, média e segura), a partir das promessas do brief geral. Para cada uma: de onde vem (tem prova, só a marca diz, sem fonte), o risco de reprovação (`references/reprovacao.md`) e a sua opinião. Ele escolhe uma ou reescreve com as palavras dele. A escolhida é a promessa principal do mini brief e da copy.
 
 Uma pergunta por mensagem, no chat (nada de formulário), com as opções que a pesquisa sustenta explicadas em linguagem simples. Pule a que ele já respondeu.
 
@@ -63,50 +110,61 @@ A cada resposta, antes da próxima pergunta, opine e faça um brainstorm curto s
 
 Termine perguntando se ele fecha assim ou quer ajustar. Quando ele confirmar, faça a próxima pergunta na mesma mensagem. Você pode recomendar, dito como sugestão; a decisão é dele, e escolher uma rota não aprova o formato nem a produção sugeridos nela. Se ele mandar várias escolhas juntas, opine sobre uma de cada vez, nesta ordem.
 
-Com as cinco confirmadas, faça o brief.
+Com as cinco confirmadas, faça o mini brief.
 
-## Brief enxuto
+### Próxima copy do mesmo produto
 
-Mesmas perguntas, mesma ordem e mesmo jeito de escrever de `brief.md` da pesquisa, só mais enxuto: mire uns dois terços do tamanho que sairia sem esta regra. Não há limite de linhas por pergunta.
+Quando o produto já tiver copy feita, não refaça as cinco perguntas do zero e não exclua nada: rota, conceito, promessa e formato já usados continuam valendo como opção. A próxima copy pode mudar tudo ou só o hook, a edição, o ângulo ou o formato.
 
-- Frases completas, que quem não viu a pesquisa entende. Encurte escolhendo o que entra, nunca tirando palavras de dentro da frase.
-- Não repita a mesma informação em duas perguntas.
-- Deixe de fora só o que não muda nenhuma decisão de quem escreve, grava ou aprova o anúncio. Na dúvida, fica.
-- Sempre ficam: a promessa principal e as outras promessas, cada uma com a origem e o risco de reprovação; os riscos de reprovação com a versão mais segura; o 18+, quando for saúde sexual; anúncio da marca já removido pela plataforma, quando houver; as falas principais do público, com link; o que pode provar que a ideia está errada.
-- Sem anexo: o detalhe continua na planilha.
-- Antes de entregar, confira se cada frase encurtada diz o mesmo que a pesquisa.
+1. Leia os arquivos de `~/pesquisas/<produto>/copies/` e mostre um resumo de 1 linha de cada copy anterior (rota, conceito, promessa, formato, produção e hook), com o que o Thom gostou e não gostou em cada uma (**Revisão do Thom**).
+2. Pergunte só: "O que você quer mudar nesta próxima copy?" e deixe ele contar a ideia com as palavras dele.
+3. Opine sobre a ideia dele: o que a pesquisa sustenta (com número ou link), se ficou diferente o bastante da copy anterior para valer o teste ou se está parecida demais, o risco de reprovação e 2 ou 3 variações concretas.
+4. Pergunte só o que ficou em aberto, uma pergunta por vez, com opinião, como na primeira copy. O que ele não mudou fica como na copy anterior.
 
-## Parada depois do brief
+Com tudo fechado, faça o mini brief.
 
-Entregue o brief em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: a ideia, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
+## Mini brief
 
-A copy só começa quando ele aprovar o brief de forma explícita ("aprovado", "pode escrever"). Se ele pedir ajuste, refaça o brief nas duas versões e pare de novo.
+No chat, em português, de 8 a 10 linhas:
+
+- **Base:** o brief geral do produto (e a copy anterior, se houver: o que fica igual).
+- **Ideia:** a ideia central em 1 ou 2 linhas e por que vale testar, com 1 ou 2 fatos com link quando a ideia sair do que o brief geral cobre.
+- **Promessa principal:** com a origem e o risco de reprovação.
+- **Avatar e formato:** quem aparece ou fala, tipo e duração; referência visual, se houver.
+- **Teste:** o que muda em relação à copy anterior e como comparar. Na primeira copy, o que se testa e a métrica.
+- **Riscos de reprovação altos** desta ideia, com a versão mais segura.
+
+Pare e espere o Thom aprovar ("aprovado"). Se ele ajustar, refaça e pare de novo.
+
+Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.md`, com as seções `## Mini brief` (o texto aprovado), `## Escolhas` (rota, conceito, promessa, formato e produção, em uma linha cada) e `## Revisão do Thom` (preenchida depois). É por esse arquivo que uma conversa nova, ou a próxima copy, sabe o que foi decidido.
 
 ## Entradas
 
-- **Brief** (etapa 2, no idioma do anúncio, Psychology → Production → CTA): público, consciência, ideia central, evidências, objeção, claims sustentados, avatar, formato, referência visual, teste e destino.
+- **Brief geral do produto** (etapa 2, no idioma do anúncio): público, consciência e sofisticação, evidências do mercado, objeções, promessas com origem e risco, riscos de reprovação e destino.
+- **Mini brief da copy** (aprovado no chat e guardado em `~/pesquisas/<produto>/copies/`): ideia central, promessa principal, avatar, formato, referência visual, teste e riscos altos.
 - **Planilha de pesquisa** (etapa 1): produto, voz do cliente, públicos e consciência, termos do nicho, banco de ganchos, transcrições, oferta e destino.
+- **Revisões do Thom** nas copies anteriores do produto, quando houver: o que ele gostou e não gostou vale como orientação para esta.
 
-Como cada campo do brief e cada aba da planilha entram na escrita, e o que é decisão, fato ou sugestão: `references/ponte-spy.md`. Leia antes do passo 0.
+Como cada campo do brief, do mini brief e cada aba da planilha entram na escrita, e o que é decisão, fato ou sugestão: `references/ponte-spy.md`. Leia antes do passo 0.
 
-**Pré-condição:** brief aprovado pelo Thom, quando a copy vem de um brief. Conceito, formato e produção precisam ser escolha do autor, registrada no pedido atual, no brief ou na planilha. Se algum estiver pendente, ou se o anúncio tiver alguém falando e não estiver definido quem, pergunte ao Thom só o que falta. Onde procurar e o que conta como pendente: seção 1 de `references/ponte-spy.md`.
+**Pré-condição:** mini brief aprovado pelo Thom. Conceito, formato e produção precisam ser escolha do autor, registrada no pedido atual, no mini brief ou na planilha. Se algum estiver pendente, ou se o anúncio tiver alguém falando e não estiver definido quem, pergunte ao Thom só o que falta. Onde procurar e o que conta como pendente: seção 1 de `references/ponte-spy.md`.
 
 Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[PROVA: ...]` e liste na entrega. **Nunca invente** prova, número, depoimento, resultado, nome de pessoa ou especialista, prazo ou oferta. A regra completa de sustentação está em `references/estrutura-body.md`.
 
 ## Promessa e risco de reprovação
 
-A força da promessa é decisão do Thom, tomada na decisão **Promessa**, antes do brief. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
+A força da promessa é decisão do Thom, tomada na decisão **Promessa** de cada copy, antes do mini brief. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
 
 Dois cuidados ficam sempre:
 
 - **Não inventar prova** (a regra acima). Promessa forte pode; número, estudo, depoimento ou nome que não existem, não.
-- **Risco de reprovação na plataforma:** confira tudo por `references/reprovacao.md`, em cada decisão, no brief e na copy. O texto escolhido não muda; o risco e uma versão mais segura vão em Pendências.
+- **Risco de reprovação na plataforma:** confira tudo por `references/reprovacao.md`, em cada decisão, no brief geral, no mini brief e na copy. O texto escolhido não muda; o risco e uma versão mais segura vão em Pendências.
 
 ## Idioma
 
 A copy sai no idioma do anúncio: o que o Thom pedir; senão, o definido na pesquisa; na dúvida, pergunte. Mapa da copy, pendências e decisões saem em português.
 
-O brief sai no idioma do anúncio (vale como o pedido de outro idioma que `brief.md` da pesquisa prevê). Quando o anúncio não for em português, brief e copy ganham também uma tradução em português, para ele ler (veja **Entrega**).
+O brief geral sai no idioma do anúncio (vale como o pedido de outro idioma que `brief.md` da pesquisa prevê). Quando o anúncio não for em português, brief geral e copy ganham também uma tradução em português, para ele ler (veja **Entrega**). O mini brief sai em português, no chat.
 
 ## Processo (ordem fixa)
 
@@ -199,7 +257,7 @@ Ao aplicar `revisao-de-copy.md`:
 ## Prioridade em caso de conflito
 
 1. Não inventar prova, e as restrições que o próprio Thom der
-2. Escolhas do autor e fatos do brief e da planilha
+2. Escolhas do autor (mini brief e revisões dele) e fatos do brief geral e da planilha
 3. Regras da etapa (hook, body, CTA)
 4. A revisão é o filtro final de tudo
 
@@ -207,17 +265,17 @@ A escolha do autor decide o argumento e a força da promessa. Sugestões da pesq
 
 ## Entrega
 
-Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (`<produto>/`, seção 7 de `references/ponte-spy.md`):
+Brief geral e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (`<produto>/`, seção 7 de `references/ponte-spy.md`):
 
 | Idioma do anúncio | Arquivos |
 |---|---|
-| Português | `Brief N - <ideia>.docx` e `Copy N - <ideia>.docx` |
-| Outro, ex.: inglês | `Brief N - <ideia> (EN).docx` e `Brief N - <ideia em português> (PT).docx`; o mesmo para a copy |
+| Português | `Brief - <produto>.docx` (um por produto) e `Copy N - <ideia>.docx` |
+| Outro, ex.: inglês | `Brief - <produto> (EN).docx` e `Brief - <produto> (PT).docx`; `Copy N - <ideia> (EN).docx` e `Copy N - <ideia em português> (PT).docx` |
 
 **Como gerar:** escreva o texto em `~/pesquisas/<produto>/docx_fonte/<nome>.txt` e rode, a partir da pasta desta skill, `python scripts/gerar_docx.py "<fonte>.txt" "<pasta aberta>/<produto>/<nome>.docx"`. O formato da fonte está no topo do script: `#` título, `##` seção, `-` item, linha em branco entre parágrafos. Não use outro jeito de gerar Word.
 
 **Travas do gerador:**
-- **Brief:** confere se estão todas as perguntas do modelo, a seção de riscos de reprovação e, em saúde sexual, o "18+". Faltando algo, não gera: complete e rode de novo.
+- **Brief geral:** confere se estão todas as perguntas do brief geral, a seção de riscos de reprovação e, em saúde sexual, o "18+". Faltando algo, não gera: complete e rode de novo.
 - **Copy:** só sai com `--checagens "<checagens>.txt"` no fim do comando, nas duas versões, com o mesmo arquivo de checagens. Ele confere um hook checado para cada hook da copy, um parágrafo checado para cada parágrafo do corpo e todas as seções da **Checagens**. Faltando passo, não gera: volte ao passo que faltou, faça, e rode de novo. Nunca contorne a trava (outro nome de arquivo, outro jeito de gerar Word).
 
 **O documento tem de parecer escrito por uma pessoa:**
@@ -225,7 +283,7 @@ Brief e copy vão em arquivos Word, na pasta do produto dentro da pasta aberta (
 - negrito só nos títulos, e o script já faz isso. Nada de `**`, emoji, tabela ou cor: o script recusa;
 - a versão em português é tradução fiel, para leitura. Não reescreve, não melhora e não muda número. Falas do público e textos de anúncio citados ficam no original, com a tradução entre parênteses. A primeira linha avisa: "Tradução para leitura. O anúncio vai ao ar em [idioma]." Contagem de palavras e tempo de locução valem pela versão no idioma do anúncio.
 
-Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto: o H1, as pendências (veja abaixo), uma linha das checagens (ex.: "H1 com 5 de 5; 11 parágrafos revisados; 4 ajustes da revisão") e os caminhos; o texto da copy fica nos arquivos. Inclua só as peças que o brief pede.
+Todo ajuste pedido depois vale para as duas versões: refaça as duas fontes, gere de novo e diga quais arquivos mudaram. No chat, entregue só um resumo curto: o H1, as pendências (veja abaixo), uma linha das checagens (ex.: "H1 com 5 de 5; 11 parágrafos revisados; 4 ajustes da revisão") e os caminhos; o texto da copy fica nos arquivos. Inclua só as peças que o mini brief ou o Thom pedem. Termine a mensagem com a pergunta da **Revisão do Thom**.
 
 Copy de vídeo, na fonte:
 
@@ -265,8 +323,19 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 
 - **Mapa da copy** (o resumo do passo 0) e **Decisões** (o que a skill assumiu: nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido; e de onde veio cada decisão do autor): são internos. Escreva no arquivo de checagens, em `## Mapa da copy` e `## Decisões`. Não vão para o Thom.
 - **Pendências**: vão no chat, na entrega, em português e em poucas linhas: cada `[FALTA]` e `[PROVA]` que ficou no texto e os riscos de reprovação (`references/reprovacao.md`), cada um com a versão mais segura. É aqui que o aviso de reprovação aparece sempre.
-- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`, sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; o risco de reprovação de cada um vai no chat. Se a variável do teste no brief é o gancho, conceito, argumento, body, oferta e CTA ficam iguais; hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
+- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`, sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; o risco de reprovação de cada um vai no chat. Se a variável do teste no mini brief é o gancho, conceito, argumento, body, oferta e CTA ficam iguais; hook que pede outra ponte vai marcado como "teste de abertura completa", com a ponte junto.
+
+## Revisão do Thom
+
+Depois de entregar a copy, pergunte: "O que você gostou e o que não gostou?" e espere.
+
+- Ele responde do jeito dele. Mude só o que ele apontou; o resto fica como está.
+- Passe as checagens de novo nas partes mexidas (hook, parágrafos, CTA, coerência), atualize o arquivo de checagens e gere de novo as duas versões do Word com a trava.
+- No chat, em 2 ou 3 linhas, diga o que mudou, as pendências e riscos novos, se houver, e pergunte de novo.
+- Repita até ele dizer "aprovado".
+
+Em cada rodada, registre em `## Revisão do Thom` do arquivo da copy (`~/pesquisas/<produto>/copies/Copy N - <ideia>.md`) o que ele gostou e o que não gostou, com as palavras dele. Nas próximas copies do mesmo produto, leia essas revisões antes de escrever e evite de saída o que ele já reprovou.
 
 ## Manutenção
 
-A pesquisa muda com frequência; a atualização roda sozinha no começo de toda execução. Para rodar só a auditoria, sem atualizar: `python scripts/auditar_spy.py`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`. O gerador de Word precisa do pacote `python-docx` e usa `scripts/conferir.py` nas travas.
+A pesquisa só recebe novidades quando o Thom pedir (seção **Atualização da pesquisa**). Para só ver o que mudou no original, sem trazer: `python scripts/auditar_spy.py --remoto`. Detalhes na seção 6 de `references/ponte-spy.md`. No Windows, o que foi adaptado está em `windows/LEIA-ME.md`. O gerador de Word precisa do pacote `python-docx` e usa `scripts/conferir.py` nas travas.

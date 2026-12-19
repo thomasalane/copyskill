@@ -1,19 +1,21 @@
 # copyskill
 
-Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o produto; ela pesquisa o mercado, monta o brief e escreve a copy de resposta direta.
+Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o produto; ela pesquisa o mercado, monta um brief geral do produto e escreve quantas copies de resposta direta você quiser.
 
 | Etapa | O que ela faz | O que você recebe |
 |---|---|---|
 | 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
-| 2. Brief | Junta a pesquisa com as suas escolhas | Brief de um anúncio em Word |
-| 3. Copy | Escreve hook, body e CTA, e revisa | Só a copy, em Word, pronta para revisar e entregar; aberturas extras se você pedir. Pendências e riscos de reprovação vêm no chat. Cada passo da escrita é conferido por dentro antes do Word sair |
+| 2. Brief geral | Resume o que vale para qualquer anúncio do produto: público, consciência, evidências, objeções, promessas com origem e risco de reprovação, destino | Brief do produto em Word, feito uma vez |
+| 3. Cada copy | Faz as escolhas com você, resume tudo num mini brief no chat, escreve hook, body e CTA, revisa e ajusta com a sua revisão | Só a copy, em Word, pronta para entregar; aberturas extras se você pedir. Pendências e riscos de reprovação vêm no chat. Cada passo da escrita é conferido por dentro antes do Word sair |
 
-Ela para duas vezes, porque a decisão é sua:
+A decisão é sua em cada parada:
 
-- **Depois da pesquisa:** pergunta rota, conceito, promessa, formato e produção, uma coisa de cada vez. A cada resposta, opina com base na pesquisa e sugere variações.
-- **Depois do brief:** espera você ler e aprovar antes de escrever a copy.
+- **Depois do brief geral:** espera você ler e aprovar.
+- **Nas escolhas da copy:** na primeira, pergunta rota, conceito, promessa, formato e produção, uma coisa de cada vez, com opinião. Nas próximas, pergunta o que você quer mudar, opina sobre a sua ideia e não exclui nada.
+- **Depois do mini brief:** espera o seu "aprovado" para escrever.
+- **Depois da copy:** pergunta o que você gostou e o que não gostou, ajusta até você aprovar e guarda isso para as próximas copies.
 
-Brief e copy saem no idioma do anúncio. Se não for português, vem também uma tradução em português para você ler. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.
+Brief geral e copy saem no idioma do anúncio. Se não for português, vem também uma tradução em português para você ler. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.
 
 ## Usar
 
@@ -28,7 +30,7 @@ Modelo de venda: [loja própria da marca / infoproduto / afiliado]
 Entrega: só nesta pasta, não envie para o Drive
 ```
 
-Já tem a pesquisa ou o brief? Peça só a etapa que falta, por exemplo: `/copyskill A pesquisa já está pronta, vamos para as escolhas` ou `/copyskill O brief [nome] está aprovado, escreve a copy`.
+Já tem a pesquisa ou o brief geral? Peça só a etapa que falta, por exemplo: `/copyskill A pesquisa do [produto] já está pronta, faz o brief geral` ou `/copyskill Quero fazer outra copy do [produto]`.
 
 ## Instalar
 
@@ -48,7 +50,7 @@ Passo a passo: [pesquisa/README.md](pesquisa/README.md) e, no Windows, [windows/
 
 ## Atualização da pesquisa
 
-Toda vez que a skill roda, ela confere se o [repositório original da pesquisa](https://github.com/Oseias623/arquiteto-de-pesquisa) tem versão nova, junta as mudanças em `pesquisa/` e avisa se alguma afeta a escrita.
+A pesquisa não se atualiza sozinha: você trabalha sempre na versão instalada. Quando quiser, peça `/copyskill vê se a pesquisa tem novidade`. A skill mostra o que mudou em linguagem simples, diz se atrapalha o processo e só traz se você concordar.
 
 ## Seus dados
 
@@ -59,10 +61,10 @@ Tudo roda no seu computador. Vídeos, transcrições e dados coletados ficam em 
 | Pasta | Conteúdo |
 |---|---|
 | `SKILL.md`, `references/` | Roteiro, fórmulas da escrita e a ponte com a pesquisa |
-| `pesquisa/` | Skill de pesquisa, copiada do original sem alterações |
-| `scripts/` | Atualiza `pesquisa/` e avisa o que mudou |
+| `pesquisa/` | Skill de pesquisa, sem alterações |
+| `scripts/` | Gera os Word com as travas, confere as novidades da pesquisa e as traz quando você pede |
 | `windows/` | Adaptações para rodar a pesquisa no Windows |
 
 ## Créditos
 
-Tudo em `pesquisa/` é de [Oseias623](https://github.com/Oseias623/arquiteto-de-pesquisa), sob a [licença MIT](pesquisa/LICENSE).
+A pesquisa em `pesquisa/` foi baseada no trabalho de [Oseias623](https://github.com/Oseias623/arquiteto-de-pesquisa), sob a [licença MIT](pesquisa/LICENSE).

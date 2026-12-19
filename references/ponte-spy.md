@@ -1,6 +1,6 @@
 # Ponte com a skill de pesquisa (spy)
 
-> Contrato entre a skill `pesquisa-produto-automatica`, incluída em `pesquisa/` (cópia de `Oseias623/arquiteto-de-pesquisa`), e a escrita. A pesquisa entrega a planilha (etapa 1) e o brief (etapa 2); a escrita faz o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Não edite nada em `pesquisa/`: as mudanças vêm do repositório original (seção 6).
+> Contrato entre a skill `pesquisa-produto-automatica`, incluída em `pesquisa/`, e a escrita. A pesquisa entrega a planilha (etapa 1); a partir dela saem o brief geral do produto (etapa 2) e, para cada copy, o mini brief e o anúncio (etapa 3). Toda dependência da skill de pesquisa fica **só neste arquivo**: quando ela mudar, é aqui que se revisa. Não edite nada em `pesquisa/`: as novidades do original só entram quando o Thom pedir (seção 6).
 
 **Versão auditada:** `41b289c`
 
@@ -15,18 +15,18 @@
 Conceito (ideia central), formato e produção precisam ser escolhas do autor. Procure a decisão, nesta ordem, em:
 
 1. o pedido atual do Thom
-2. o brief
+2. o mini brief aprovado da copy (`~/pesquisas/<produto>/copies/`), ou um brief antigo feito para uma copy só
 3. os registros autorais da planilha: bloco `author_decisions` da aba `F - Big ideas + lacuna` (vale quando tem status `confirmed_by_author` e origem identificada) e a coluna *Sua escolha* da aba `0 - Comece aqui`
 
 Uma decisão encontrada em qualquer uma dessas fontes basta; não pergunte de novo. Campo vazio em outra fonte não é conflito. Duas escolhas diferentes para o mesmo anúncio são conflito: pergunte só sobre ele.
 
 Valem como **pendente** (não completam decisão), sem diferença entre maiúsculas e minúsculas: "To be defined", "TBD", "a definir", "pendente", "pending", "unknown", "desconhecido", "n/v", "n/a", "none", "null", vazio.
 
-Se conceito, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta, do jeito descrito em **Decisões do autor** no `SKILL.md` desta skill: uma pergunta por vez, com opinião e variações a cada resposta, sem escolher por ele.
+Se conceito, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta, do jeito descrito em **Escolhas de cada copy** no `SKILL.md` desta skill: uma pergunta por vez, com opinião e variações a cada resposta, sem escolher por ele.
 
 ### Quem aparece ou fala
 
-O brief separa **público** (para quem o anúncio fala) de **avatar de produção** (quem aparece ou fala no anúncio).
+O brief geral traz o **público** (para quem o anúncio fala); o mini brief traz o **avatar de produção** (quem aparece ou fala no anúncio).
 
 | Situação | Comportamento |
 |---|---|
@@ -44,23 +44,23 @@ O brief separa **público** (para quem o anúncio fala) de **avatar de produçã
 
 ---
 
-## 2. Brief → escrita
+## 2. Brief geral e mini brief → escrita
 
-O brief vem em inglês, no modelo Psychology → Production → CTA.
+O modelo `references/brief.md` da pesquisa é um brief por anúncio. Aqui ele se divide em dois (seções **Brief geral do produto** e **Mini brief** do `SKILL.md`): o que vale para o produto todo vai para o brief geral, em Word, no idioma do anúncio; o que é de uma copy vai para o mini brief, no chat. As regras de escrita de `brief.md` (fatos com link, FATO × INTERPRETAÇÃO × HIPÓTESE, "To be defined", nada inventado) valem para os dois.
 
-| Pergunta do brief | Vira na escrita | Usado em |
-|---|---|---|
-| Who is this ad speaking to? | Público / segmentação | Hook (segmentação), body (identificação) |
-| What level of awareness...? | Nível de consciência | Ordem dos blocos do body |
-| What is the central idea...? | Big Idea (decisão do autor) | Mapa da copy |
-| What evidence led me to this idea? | Contexto da ideia | Body (ver claims abaixo) |
-| What objection or belief must this ad address? | Objeção / crença | Quebra de crença, objeção |
-| Which product claims can we support...? | Lista fechada do que se pode afirmar sobre o produto | Hook, body, CTA |
-| What avatar will I use? | Quem aparece ou fala | Seção 1 e regras de UGC em `estrutura-body.md` |
-| What format will I use? | Formato criativo (decisão do autor) | Escolha dos blocos e duração |
-| Which visual reference...? | Ritmo, gancho visual, texto na tela | Hook visual |
-| What exactly are we testing...? | Variável do teste | Hooks alternativos (ver SKILL.md) |
-| Which advertorial or landing page...? | Destino | CTA |
+| Pergunta do modelo da pesquisa | Onde fica | Vira na escrita | Usado em |
+|---|---|---|---|
+| Who is this ad speaking to? | Brief geral ("Who are we speaking to?") | Público / segmentação | Hook (segmentação), body (identificação) |
+| What level of awareness...? | Brief geral (com a sofisticação) | Nível de consciência | Ordem dos blocos do body |
+| What evidence led me to this idea? | Brief geral (evidências do mercado) e mini brief (por que esta ideia vale testar) | Contexto | Body (ver claims abaixo) |
+| What objection or belief must this ad address? | Brief geral | Objeção / crença | Quebra de crença, objeção |
+| Which product claims can we support...? | Brief geral (todas); mini brief (a principal da copy) | Lista fechada do que se pode afirmar sobre o produto | Hook, body, CTA |
+| Which advertorial or landing page...? | Brief geral | Destino | CTA |
+| What is the central idea...? | Mini brief | Big Idea (decisão do autor) | Mapa da copy |
+| What avatar will I use? | Mini brief | Quem aparece ou fala | Seção 1 e regras de UGC em `estrutura-body.md` |
+| What format will I use? | Mini brief | Formato criativo (decisão do autor) | Escolha dos blocos e duração |
+| Which visual reference...? | Mini brief | Ritmo, gancho visual, texto na tela | Hook visual |
+| What exactly are we testing...? | Mini brief | Variável do teste | Hooks alternativos, quando pedidos (ver SKILL.md) |
 
 ### Claims (afirmações sobre o produto)
 
@@ -72,13 +72,13 @@ A força da promessa é decisão do Thom (seção **Promessa e risco de reprova�
 | Só a marca diz (página oficial, rótulo) | Pode prometer; não cite estudo ou número que não existe |
 | Sem fonte | Pode prometer se o Thom quiser; diga isso em Decisões |
 
-No brief (etapa 2), ao responder "Which product claims can we support", comece pela promessa principal que o Thom escolheu (decisão **Promessa** do `SKILL.md`) e depois as outras possíveis, cada uma com a origem e o risco de reprovação (`reprovacao.md`). Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
+No brief geral, "Which product claims can we support" lista todas as promessas possíveis, cada uma com a origem e o risco de reprovação (`reprovacao.md`), sem escolher uma. A principal de cada copy é escolhida na decisão **Promessa** e vai no mini brief. Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
 
 "FACT" pode ser fato **sobre uma declaração**. "FACT: a página afirma que conserva por 8 horas" prova que a marca disse isso, não que conserva. O mesmo vale para frases do público.
 
 ### Restrições
 
-Valem as restrições que o Thom der, no pedido ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, texto na tela e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
+Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões dele ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, texto na tela e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
 
 ---
 
@@ -118,7 +118,7 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 
 ## 5. Destino e afiliado
 
-- Destino = resposta do brief em "Which advertorial or landing page...".
+- Destino = resposta do brief geral em "Which advertorial or landing page...", a menos que o mini brief da copy defina outro.
 - Se o destino for um advertorial da etapa 2b, o CTA promete o que o advertorial entrega (mesma ideia central).
 - Se o modelo de venda for afiliado, lembre em Pendências que pode haver divulgação obrigatória (ex.: FTC nos EUA). Só inclua no texto se o Thom pedir.
 
@@ -126,13 +126,21 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 
 ## 6. Atualização e auditoria da skill de pesquisa
 
-Em toda execução, antes de qualquer etapa, rode na pasta desta skill (`python3` fora do Windows):
+Só quando o Thom pedir (seção **Atualização da pesquisa** do `SKILL.md`). Primeiro mostre o que há de novo, sem trazer nada (`python3` fora do Windows):
+
+```
+python scripts/auditar_spy.py --remoto
+```
+
+Explique em linguagem simples e, só com o OK dele, traga:
 
 ```
 python scripts/atualizar_pesquisa.py
 ```
 
-`pesquisa/` é um `git subtree` do repositório original. O script busca a versão atual dele; se houver novidade e este repositório não tiver alteração pendente, junta as mudanças em `pesquisa/` com um commit local. Com alteração pendente ou conflito, não muda nada e sai com erro. Depois chama a auditoria. Ele não faz `git push`.
+Se uma novidade conflitar com o nosso processo (brief geral, mini brief, regras da copy, travas), vale o nosso: ajuste só esta ponte.
+
+`pesquisa/` é um `git subtree` do repositório original. O `atualizar_pesquisa.py` busca a versão atual dele; se houver novidade e este repositório não tiver alteração pendente, junta as mudanças em `pesquisa/` com um commit local. Com alteração pendente ou conflito, não muda nada e sai com erro. Depois chama a auditoria. Ele não faz `git push`.
 
 A auditoria (`scripts/auditar_spy.py`, que também roda sozinha) só lê: compara a versão auditada (acima) com a que está em `pesquisa/`, lista arquivos alterados, novos, removidos e renomeados na skill de pesquisa e nos papéis dela, e aponta a seção desta ponte afetada. Não altera nada e não aprova nada.
 
@@ -174,4 +182,4 @@ O roteiro da pesquisa supõe o agente aberto dentro do repositório dela. Aqui e
 
 **Navegador.** Use o MCP `playwright-pesquisa` (ferramentas `mcp__playwright-pesquisa__*`), cujo perfil tem Facebook, Reddit e TikTok logados. Não use outro Playwright: o perfil é diferente e está sem login. O perfil abre uma vez só, então Reddit, TikTok e páginas de oferta rodam em série, no mesmo trabalhador. Ignore `overclock_browser_act`, `pane_spawn` e `handoff_submit`, que são do Overclock. Se o perfil estiver em uso ou deslogado, avise o Thom.
 
-**Entrega.** Na pasta aberta na conversa, em `<produto>/`, ficam a planilha final e os arquivos Word do brief e da copy (seção **Entrega** do `SKILL.md`). O `.md` do brief, as fontes dos Word, vídeos, áudios e prints ficam só em `~/pesquisas/<produto>/`. Drive só quando ele pedir: nesse caso, ignore a etapa de Google Doc do `brief.md` e suba os mesmos arquivos Word.
+**Entrega.** Na pasta aberta na conversa, em `<produto>/`, ficam a planilha final e os arquivos Word do brief geral e das copies (seção **Entrega** do `SKILL.md`). O `.md` do brief, as fontes dos Word, os arquivos de cada copy (`copies/`, com mini brief e revisões), vídeos, áudios e prints ficam só em `~/pesquisas/<produto>/`. Drive só quando ele pedir: nesse caso, ignore a etapa de Google Doc do `brief.md` e suba os mesmos arquivos Word.

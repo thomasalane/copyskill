@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Atualiza a skill de pesquisa incluída em pesquisa/ e roda a auditoria da ponte.
 
-Uso: python3 scripts/atualizar_pesquisa.py
+Uso: python3 scripts/atualizar_pesquisa.py   (só com o OK do Thom; para ver antes, auditar_spy.py --remoto)
 
 pesquisa/ é uma cópia (git subtree) de Oseias623/arquiteto-de-pesquisa. O script
 busca a versão atual do repositório original. Se houver novidade e este
@@ -15,10 +15,7 @@ ponte; 2 = erro (não significa "sem mudanças").
 import subprocess
 import sys
 
-from auditar_spy import PREFIXO, RAIZ, auditar, git, saida_utf8, versao_incorporada
-
-ORIGEM = "https://github.com/Oseias623/arquiteto-de-pesquisa.git"
-REF = "refs/pesquisa/main"  # guarda o histórico original, que a auditoria compara
+from auditar_spy import ORIGEM, PREFIXO, RAIZ, REF, auditar, git, saida_utf8, versao_incorporada
 
 
 def atualizar():

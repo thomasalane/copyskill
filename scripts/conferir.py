@@ -1,7 +1,7 @@
 """Confere se o brief e a copy passaram por todos os passos da skill, antes de virar Word.
 
 O gerar_docx.py chama este arquivo sozinho:
-  - saída "Brief ..."  -> confere_brief(texto do brief)
+  - saída "Brief ..."  -> confere_brief(texto do brief geral do produto)
   - saída "Copy ..."   -> confere_copy(texto da copy, texto das checagens); exige --checagens.
                           O Word da copy tem só a copy (H1, corpo, CTA, peças e, se pedidos, hooks
                           alternativos); seções de mapa, pendências, decisões ou riscos são recusadas.
@@ -58,18 +58,14 @@ def paragrafos(linhas):
 
 # ---------------------------------------------------------------- brief
 
+# Perguntas do brief geral do produto (SKILL.md, "Brief geral do produto"). Ideia, avatar, formato,
+# referência e teste ficam no mini brief de cada copy, no chat, e não são conferidos aqui.
 PERGUNTAS_BRIEF = [
-    ("público (Who is this ad speaking to?)", ["speaking to", "falando"]),
-    ("nível de consciência", ["awareness", "consciencia"]),
-    ("ideia central", ["central idea", "ideia central"]),
-    ("evidência", ["evidence", "evidencia"]),
-    ("objeção ou crença", ["objection", "objecao"]),
+    ("público (Who are we speaking to?)", ["speaking to", "falando"]),
+    ("nível de consciência e sofisticação", ["awareness", "consciencia"]),
+    ("evidências do mercado", ["evidence", "evidencia"]),
+    ("objeções ou crenças", ["objection", "objec"]),
     ("promessas do produto", ["claims", "promessas"]),
-    ("avatar", ["avatar"]),
-    ("formato", ["format"]),
-    ("referência visual", ["visual reference", "referencia visual"]),
-    ("novo teste", ["new test", "novo teste"]),
-    ("o que estamos testando", ["testing", "testando"]),
     ("riscos de reprovação", ["approval risks", "riscos de reprovacao"]),
     ("página de destino", ["advertorial", "landing page", "pagina de destino"]),
 ]

@@ -1,6 +1,6 @@
 # Pesquisa no Windows
 
-A skill de pesquisa (`Oseias623/arquiteto-de-pesquisa`, incluída em `pesquisa/`) foi escrita para Mac. Esta pasta guarda o que faz ela rodar no Windows **sem editar os arquivos dela**, para as atualizações do original entrarem sem conflito.
+A skill de pesquisa (em `pesquisa/`) foi escrita para Mac. Esta pasta guarda o que faz ela rodar no Windows **sem editar os arquivos dela**, para as novidades da pesquisa, quando você pedir, entrarem sem conflito.
 
 ## O que foi preparado (notebook do Thom, 2026-12-17)
 
