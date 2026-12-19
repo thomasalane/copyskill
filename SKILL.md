@@ -40,7 +40,7 @@ Nosso processo tem prioridade. Se uma novidade conflitar com ele, vale o nosso: 
 | Pedido de uma etapa só | Só ela |
 | Pedido de copy, e ele não quer pesquisar agora | Escrita, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
 
-Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta. O que já foi decidido em cada copy está em `~/pesquisas/<produto>/copies/` (veja **Mini brief**). Arquivos dentro de uma pasta `anterior/` são versões descartadas: não valem como brief, copy nem decisão.
+Antes de concluir que não há pesquisa, procure em `~/pesquisas/` e na pasta aberta. O que já foi decidido em cada copy está em `~/pesquisas/<produto>/copies/` (veja **Mini brief**).
 
 Um brief antigo, feito para uma copy só (com ideia central, avatar, formato e teste), vale como brief geral do produto. As respostas de ideia, avatar, formato, referência e teste dele valem como mini brief da copy que saiu dele.
 
