@@ -146,6 +146,9 @@ def acha(it, rotulo):
 
 
 EXTRAS = ("mapa", "pendencias", "decisoes", "riscos", "approval risks", "checagens")
+# A copy é entregue como do Thom: nada no Word pode mostrar bastidor (texto já sem acento).
+BASTIDOR = re.compile(r"\(decisao|\b(?:do autor|by the author|author'?s|thom|skill|claude|brief|planilha"
+                      r"|spreadsheet|checage\w*|por decisao|decisao do|decided by)\b")
 MAX_FRASES, MAX_PALAVRAS = 2, 20
 FALANTE = re.compile(r"^[A-ZÀ-Ý0-9 ]{2,24}:\s*")
 ALT = re.compile(r"^-\s*H\d+\s*:\s*[\"“]([^\"“”]+)[\"”]")
@@ -180,6 +183,11 @@ def confere_copy(copy, checagens):
         if t.startswith(EXTRAS):
             erros.append(f"o Word da copy tem só a copy: tire a seção '## {t}' (mapa e decisões são internos; "
                          "pendências e riscos vão no chat)")
+    for linha in copy.splitlines():
+        achado = BASTIDOR.search(norm(linha))
+        if achado:
+            erros.append(f"a copy é do Thom e não pode mostrar bastidor: tire '{achado.group(0)}' "
+                         f"da linha \"{linha.strip()[:80]}\"")
     alt = next((l for t, l in sec_copy.items() if t.startswith("hooks alternativos")), None)
     n_alt = 0
     if alt is not None:

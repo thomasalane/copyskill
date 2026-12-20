@@ -319,6 +319,8 @@ Palavras faladas: [n]. Locução estimada: [s] s.
 
 Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mesmos títulos.
 
+**A copy é entregue como do Thom.** Nada no Word mostra bastidor: não cite autor, Thom, skill, Claude, pesquisa, planilha, brief, mini brief nem checagens, e não justifique escolhas ("decisão do autor", "por decisão", "sem X porque..."). O que ficou de fora da copy não se menciona (nada de "sem aviso fixo"). Instrução de produção entra só como instrução direta para quem grava ou edita, por exemplo "Sem órgão genital na tela: só vasos e personagens". O gerador recusa os termos de bastidor.
+
 **O Word da copy tem só a copy**, nada depois dela: é o que o Thom entrega. O gerador recusa seção de mapa, pendências, decisões ou riscos no arquivo. O resto fica assim:
 
 - **Mapa da copy** (o resumo do passo 0) e **Decisões** (o que a skill assumiu: nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido; e de onde veio cada decisão do autor): são internos. Escreva no arquivo de checagens, em `## Mapa da copy` e `## Decisões`. Não vão para o Thom.
