@@ -149,6 +149,12 @@ EXTRAS = ("mapa", "pendencias", "decisoes", "riscos", "approval risks", "checage
 # A copy é entregue como do Thom: nada no Word pode mostrar bastidor (texto já sem acento).
 BASTIDOR = re.compile(r"\(decisao|\b(?:do autor|by the author|author'?s|thom|skill|claude|brief|planilha"
                       r"|spreadsheet|checage\w*|por decisao|decisao do|decided by)\b")
+# Títulos aceitos nos dois idiomas (já sem acento).
+HOOK_SEC, CORPO_SEC, ALT_SEC = ("h1", "hook"), ("corpo", "body"), ("hooks alternativos", "alternative hooks")
+# Na versão em outro idioma, nada de português: títulos, rótulos e instruções (texto já sem acento).
+PORTUGUES = re.compile(r"^(?:## (?:corpo|pecas|hooks alternativos)\b|legenda:|titulo:|botao:|texto na tela"
+                       r"|palavras faladas|locucao)|\b(?:cerca de|na tela|em velocidade|legendas da fala"
+                       r"|com enfase|por segundo)\b")
 MAX_FRASES, MAX_PALAVRAS = 2, 20
 FALANTE = re.compile(r"^[A-ZÀ-Ý0-9 ]{2,24}:\s*")
 ALT = re.compile(r"^-\s*H\d+\s*:\s*[\"“]([^\"“”]+)[\"”]")
@@ -167,18 +173,29 @@ def tamanho_hook(nome, texto, traducao):
     return erros
 
 
-def confere_copy(copy, checagens):
+def primeira(sec, nomes):
+    return next((sec[n] for n in nomes if n in sec), [])
+
+
+def confere_copy(copy, checagens, idioma=None):
+    """idioma: a sigla do nome do arquivo, ex. 'en' em '(EN)'; None ou 'pt' = versão em português."""
     erros = []
     traducao = "traducao para leitura" in norm(copy[:400])
     sec_copy = {norm(t): l for t, l in secoes(copy)}
-    h1 = " ".join(paragrafos(sec_copy.get("h1", [])))
+    h1 = " ".join(paragrafos(primeira(sec_copy, HOOK_SEC)))
     if not h1:
-        erros.append("a copy não tem a seção '## H1'")
+        erros.append("a copy não tem a seção do hook ('## H1', ou '## Hook' em inglês)")
     else:
         erros += tamanho_hook("H1", h1, traducao)
-    corpo = paragrafos(sec_copy.get("corpo", []))
+    corpo = paragrafos(primeira(sec_copy, CORPO_SEC))
     if not corpo:
-        erros.append("a copy não tem a seção '## Corpo'")
+        erros.append("a copy não tem a seção do corpo ('## Corpo', ou '## Body' em inglês)")
+    if idioma and idioma != "pt":
+        for linha in copy.splitlines():
+            achado = PORTUGUES.search(norm(linha))
+            if achado:
+                erros.append(f"a versão ({idioma.upper()}) fica toda nesse idioma: tire o português "
+                             f"'{achado.group(0)}' da linha \"{linha.strip()[:80]}\"")
     for t in sec_copy:
         if t.startswith(EXTRAS):
             erros.append(f"o Word da copy tem só a copy: tire a seção '## {t}' (mapa e decisões são internos; "
@@ -188,7 +205,7 @@ def confere_copy(copy, checagens):
         if achado:
             erros.append(f"a copy é do Thom e não pode mostrar bastidor: tire '{achado.group(0)}' "
                          f"da linha \"{linha.strip()[:80]}\"")
-    alt = next((l for t, l in sec_copy.items() if t.startswith("hooks alternativos")), None)
+    alt = next((l for t, l in sec_copy.items() if t.startswith(ALT_SEC)), None)
     n_alt = 0
     if alt is not None:
         linhas_alt = [l.strip() for l in alt if l.strip().startswith("- ")]

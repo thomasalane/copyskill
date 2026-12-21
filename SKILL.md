@@ -164,6 +164,8 @@ Dois cuidados ficam sempre:
 
 A copy sai no idioma do anúncio: o que o Thom pedir; senão, o definido na pesquisa; na dúvida, pergunte. Mapa da copy, pendências e decisões saem em português.
 
+Na versão no idioma do anúncio, **tudo** fica nesse idioma: títulos das seções, rótulos das peças, a linha do topo, a contagem de palavras e as instruções para quem grava ou edita. Nada de português nela (o modelo em inglês está em **Entrega**). A versão em português é a tradução, com os títulos em português.
+
 O brief geral sai no idioma do anúncio (vale como o pedido de outro idioma que `brief.md` da pesquisa prevê). Quando o anúncio não for em português, brief geral e copy ganham também uma tradução em português, para ele ler (veja **Entrega**). O mini brief sai em português, no chat.
 
 ## Processo (ordem fixa)
@@ -316,6 +318,40 @@ Botão: [se aplicável]
 
 Palavras faladas: [n]. Locução estimada: [s] s.
 ```
+
+Na versão em inglês, os mesmos blocos com títulos e rótulos em inglês (outro idioma: o equivalente nele):
+
+```
+# Copy N: [idea]
+
+[one line: format, length, language]
+
+## Hook
+
+[hook]
+
+## Body
+
+[line or block]
+
+## CTA
+
+[cta]
+
+## Ad assets
+
+Caption: [if requested]
+
+Headline: [if applicable]
+
+Button: [if applicable]
+
+On-screen text: [if applicable]
+
+Spoken words: [n]. Estimated voiceover: [s] s.
+```
+
+Hooks alternativos, quando pedidos, ficam em `## Alternative hooks`, no mesmo formato `- H2: "<hook>"`. O gerador confere: versão com `(EN)` (ou outro idioma que não PT) no nome do arquivo e título ou rótulo em português não sai.
 
 Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mesmos títulos.
 

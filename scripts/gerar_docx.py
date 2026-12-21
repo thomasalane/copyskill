@@ -120,7 +120,9 @@ def main():
         if checagens is None:
             erros.append("copy só sai com as checagens: rode de novo com --checagens <arquivo>")
         else:
-            erros += conferir.confere_copy(texto, checagens.read_text(encoding="utf-8-sig"))
+            sigla = re.search(r"\(([a-z]{2})\)\.docx$", tipo)
+            erros += conferir.confere_copy(texto, checagens.read_text(encoding="utf-8-sig"),
+                                           sigla.group(1) if sigla else None)
     if erros:
         print("Não gerei. Corrija o texto e rode de novo:", *erros, sep="\n  ", file=sys.stderr)
         sys.exit(1)
