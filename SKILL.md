@@ -37,6 +37,7 @@ Nosso processo tem prioridade. Se uma novidade conflitar com ele, vale o nosso: 
 | Uma ou mais copies já feitas | Escolhas de cada copy: próxima copy |
 | Mini brief aprovado | Escrita (Processo) |
 | Copy entregue, sem aprovação dele | Revisão do Thom |
+| Resultado de um anúncio que rodou | Resultado do anúncio |
 | Pedido de uma etapa só | Só ela |
 | Pedido de copy, e ele não quer pesquisar agora | Escrita, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
 
@@ -116,9 +117,14 @@ Com as cinco confirmadas, faça o mini brief.
 
 Quando o produto já tiver copy feita, não refaça as cinco perguntas do zero e não exclua nada: rota, conceito, promessa e formato já usados continuam valendo como opção. A próxima copy pode mudar tudo ou só o hook, a edição, o ângulo ou o formato.
 
-1. Leia os arquivos de `~/pesquisas/<produto>/copies/` e mostre um resumo de 1 linha de cada copy anterior (rota, conceito, promessa, formato, produção e hook), com o que o Thom gostou e não gostou em cada uma (**Revisão do Thom**).
-2. Pergunte só: "O que você quer mudar nesta próxima copy?" e deixe ele contar a ideia com as palavras dele.
-3. Opine sobre a ideia dele: o que a pesquisa sustenta (com número ou link), se ficou diferente o bastante da copy anterior para valer o teste ou se está parecida demais, o risco de reprovação e 2 ou 3 variações concretas.
+1. Leia os arquivos de `~/pesquisas/<produto>/copies/` e mostre um resumo de 1 linha de cada copy anterior (rota, conceito, promessa, formato, produção e hook), com o que o Thom gostou e não gostou em cada uma (**Revisão do Thom**) e o resultado, quando houver (**Resultado do anúncio**).
+2. Pergunte só: "O que você quer mudar nesta próxima copy?" e deixe ele contar a ideia com as palavras dele. Junto da pergunta, lembre os 5 níveis de mudança, do menor para o maior risco:
+   1. **Edição:** gancho visual, texto na tela, música, cores, estilo. A copy fica igual.
+   2. **Formato ou avatar:** a mesma pessoa em outro cenário, ou outra pessoa no mesmo cenário.
+   3. **Hook:** gancho novo, ou o mesmo gancho para outra fatia do público.
+   4. **Body:** mantém o gancho e troca o corpo.
+   5. **Ideia nova:** usa o que se aprendeu com a anterior.
+3. Opine sobre a ideia dele: o que a pesquisa sustenta (com número ou link), o que muda em relação à copy anterior e se dá para medir, o risco de reprovação e 2 ou 3 variações concretas. Mudança pequena vale teste: não trate como parecida demais nem empurre para mudar mais. Se ele mudar várias coisas juntas, siga, avisando que o resultado não vai dizer qual delas fez diferença. Quando a anterior foi bem, diga por que ela pode ter funcionado e como levar esse motivo para outra forma.
 4. Pergunte só o que ficou em aberto, uma pergunta por vez, com opinião, como na primeira copy. O que ele não mudou fica como na copy anterior.
 
 Com tudo fechado, faça o mini brief.
@@ -130,13 +136,14 @@ No chat, em português, de 8 a 10 linhas:
 - **Base:** o brief geral do produto (e a copy anterior, se houver: o que fica igual).
 - **Ideia:** a ideia central em 1 ou 2 linhas e por que vale testar, com 1 ou 2 fatos com link quando a ideia sair do que o brief geral cobre.
 - **Promessa principal:** com a origem e o risco de reprovação.
+- **Crença principal:** a única coisa que a pessoa precisa passar a acreditar neste anúncio (repertório em `references/estrutura-body.md`).
 - **Avatar e formato:** quem aparece ou fala, tipo e duração; referência visual, se houver.
 - **Teste:** o que muda em relação à copy anterior e como comparar. Na primeira copy, o que se testa e a métrica.
 - **Riscos de reprovação altos** desta ideia, com a versão mais segura.
 
 Pare e espere o Thom aprovar ("aprovado"). Se ele ajustar, refaça e pare de novo.
 
-Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.md`, com as seções `## Mini brief` (o texto aprovado), `## Escolhas` (rota, conceito, promessa, formato e produção, em uma linha cada) e `## Revisão do Thom` (preenchida depois). É por esse arquivo que uma conversa nova, ou a próxima copy, sabe o que foi decidido.
+Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.md`, com as seções `## Mini brief` (o texto aprovado), `## Escolhas` (rota, conceito, promessa, formato e produção, em uma linha cada), `## Revisão do Thom` e `## Resultado` (preenchidas depois). É por esse arquivo que uma conversa nova, ou a próxima copy, sabe o que foi decidido.
 
 ## Entradas
 
@@ -174,7 +181,7 @@ Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1
 
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big Idea, Big Promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
-   - Avatar, nível de consciência, sofisticação, formato criativo, dor ou desejo principal, mecanismo, variável do teste
+   - Avatar, nível de consciência, sofisticação, formato criativo, dor ou desejo principal, crença principal, mecanismo, variável do teste
 1. **Hook** → `references/formula-hook.md`
 2. **Body** → `references/estrutura-body.md`
 3. **CTA** → `references/formula-cta.md`
@@ -373,6 +380,16 @@ Depois de entregar a copy, pergunte: "O que você gostou e o que não gostou?" e
 - Repita até ele dizer "aprovado".
 
 Em cada rodada, registre em `## Revisão do Thom` do arquivo da copy (`~/pesquisas/<produto>/copies/Copy N - <ideia>.md`) o que ele gostou e o que não gostou, com as palavras dele. Nas próximas copies do mesmo produto, leia essas revisões antes de escrever e evite de saída o que ele já reprovou.
+
+## Resultado do anúncio
+
+Só quando o Thom contar como um anúncio foi. Não cobre: copy sem resultado aparece no resumo como "sem resultado ainda". Registre em `## Resultado` do arquivo da copy, com os números que ele der e nenhum inventado:
+
+- **Situação:** *validado* (há resultado suficiente de que funciona), *não validado* (rodou o suficiente e foi mal) ou *inconclusivo* (gastou pouco, ou mudaram coisas demais para saber o motivo). Na dúvida, inconclusivo. Se rodou o suficiente ou não, quem diz é o Thom.
+- **O que aprendemos:** o motivo provável, escrito como hipótese, e o que ainda não se sabe.
+- **Próximo passo:** o que vale repetir, mudar ou testar.
+
+O que falhou foi aquela combinação de hook, ideia, avatar e formato, não o formato inteiro: um depoimento que foi mal não prova que depoimento não funciona. Uma métrica sozinha também não prova o motivo.
 
 ## Manutenção
 

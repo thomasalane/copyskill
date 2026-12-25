@@ -38,6 +38,29 @@ Palavra de poder + curiosidade extrema (ou nome chiclete) + classificação com 
 
 ---
 
+## Técnicas de curiosidade
+
+Escolha **uma** por hook, a que nasce da ideia da copy. Os exemplos são de produtos fictícios: use a técnica, não a frase.
+
+| Técnica | Como funciona | Exemplo |
+|---|---|---|
+| **Fato pela metade** | Conta o que aconteceu e guarda o motivo | "Parei de estudar inglês em casa. Foi quando comecei a falar." |
+| **Contradição** | Duas coisas que não combinam, juntas | "Quanto mais eu arrumava a gaveta, menos eu achava as coisas." |
+| **Meio da cena** | Começa no conflito, sem apresentar ninguém | "Ela disse 'tudo bem', e não estava." |
+| **Erro invisível** | O problema está onde ninguém olha | "O erro não está no inglês. Está no que você faz antes de abrir a boca." |
+| **Crença que caiu** | "Eu achava que era X", sem dizer ainda o que era | "Passei anos achando que era vergonha. Não era." |
+| **Detalhe estranho** | Um detalhe exato que pede explicação | "Toda noite, às dez, eu finjo uma ligação em inglês." |
+| **Teste** | Mostra o teste e adia o resultado (só com teste real) | "Mudei uma coisa só na cozinha por 30 dias." |
+| **Confissão** | Algo que a pessoa teria vergonha de contar | "Meu chefe não sabe: eu fujo das reuniões em inglês." |
+
+- Saiba dizer qual pergunta o hook deixa aberta e onde o body responde. Se não der para dizer, não há curiosidade, só mistério vago.
+- Modelo pronto de internet ("você não vai acreditar", "o segredo de", "ninguém fala disso") serve em qualquer produto. Troque por algo que só cabe neste.
+- Curiosidade não precisa acusar ninguém: "o que os médicos escondem" costuma reprovar (`reprovacao.md`).
+
+**Frases de apoio (opcional).** Dão tom de conversa em fala de personagem ou UGC: "This sounds crazy, but...", "I didn't believe it either.", "I've never told anyone this." / "Parece loucura, mas...", "Eu também não acreditei.", "Nunca contei isso para ninguém.". Só funcionam coladas em algo específico, contam nas 20 palavras e nunca são o hook sozinhas. No máximo uma por copy.
+
+---
+
 ## Hook forte x Hook fraco
 
 ### Hook forte

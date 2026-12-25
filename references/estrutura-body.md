@@ -90,6 +90,26 @@ Os 4 pilares de `revisao-de-copy.md` precisam aparecer na copy, mas não têm bl
 
 **Nome chiclete:** opcional. Pode ser uma expressão criativa para algo **verdadeiro** (ex.: "tradução de bolso" para um hábito descrito na pesquisa). Nunca crie causa, tecnologia ou propriedade que não existe, nem dê ao nome um ar científico que ele não tem. Na entrega, sinalize que o nome é sugestão da skill.
 
+### Crenças: o que a pessoa precisa passar a acreditar
+
+Cada copy tem **uma crença principal**, definida no mini brief. O body existe para plantar essa; as outras entram só quando ajudam. Não é lista para cumprir. Copies diferentes do mesmo produto podem trabalhar crenças diferentes.
+
+| Crença | Como plantar | Costuma ser a principal quando o público é |
+|---|---|---|
+| "Isso é comigo." | Cena, comportamento ou frase que ele reconhece, pela boca do personagem | Inconsciente |
+| "Agora entendi por que isso acontece." | Causa em linguagem simples, analogia, antes e depois do processo | Consciente do problema |
+| "Por isso o que eu tentei não funcionou." | O que a outra solução resolve e o que ela deixa de fora | Consciente do problema ou da solução |
+| "Faz sentido que isso funcione." | Mecanismo passo a passo; a solução como consequência da causa | Consciente da solução |
+| "Este produto entrega isso." | Composição, dose, uso em cena, diferença para o comum | Consciente da solução ou do produto |
+| "Vai funcionar para mim." | Alguém parecido com ele, objeção respondida, "mesmo se..." | Consciente do produto |
+| "Posso confiar, não é golpe." | Cliente real, produto chegando, garantia, empresa que aparece | Consciente do produto |
+| "Vale o que custa." | Custo por dia, comparação com o que ele já gasta, o que vem incluído | Totalmente consciente |
+| "Melhor agora do que depois." | Custo de continuar como está, ou prazo real | Totalmente consciente |
+
+- Teste: tire o trecho que planta a crença principal. Se o anúncio continuar convencendo igual, ela não está sendo trabalhada.
+- **Exemplo:** "Tentei um curso que não deu certo" só conta que falhou. "O curso me ensinou a ler. Ninguém me fez abrir a boca" mostra por quê, e abre espaço para a solução.
+- Prova, garantia, preço e prazo só se existirem (regra de sustentação). Falar da idade ou da condição de quem assiste tem risco de reprovação (`reprovacao.md`): prefira o personagem.
+
 ### Estrutura alternativa: história
 
 Para UGC narrado, depoimento ou público inconsciente:
@@ -142,6 +162,8 @@ A revisão pede que cada parágrafo puxe o próximo. Esse gancho pode ser:
 - a consequência da frase anterior
 - a progressão do argumento (dor → causa → solução)
 - uma pergunta ou frase de suspense, quando servir à história
+
+**Vídeo longo (mais de 1 minuto):** não entregue a resposta do hook toda de uma vez. Responda uma parte e deixe a próxima pergunta nascer dela (por que acontece → por que o que tentei falhou → o que mudou). A curiosidade vem da ordem das informações, não de frase de suspense.
 
 Frase de suspense em todo parágrafo soa fórmula. Evite transições genéricas que caberiam em qualquer anúncio ("e foi aí que tudo mudou", "ninguém te conta isso").
 
