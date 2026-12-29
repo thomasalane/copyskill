@@ -14,12 +14,10 @@ O bom fechamento não parece venda: a pessoa chega sozinha à conclusão de que 
 
 | Parte | O que faz | Cuidado |
 |---|---|---|
-| **Reativar o problema** | Lembra como era, antes de pedir qualquer coisa. A inércia só quebra quando ficar parado incomoda mais do que agir | Pela história do personagem, não pela condição de quem assiste. Traz um detalhe que ainda não apareceu; não repete o body |
+| **Reativar o problema** | Lembra como era, antes de pedir qualquer coisa. A inércia só quebra quando ficar parado incomoda mais do que agir | Pela história do anúncio. Traz um detalhe que ainda não apareceu; não repete o body |
 | **Contraste** | Mostra como fica a vida de quem age e a de quem continua igual | Em cena, com 2 ou 3 benefícios no máximo: os que mais fazem falta |
 | **Curiosidade** | Diz o que a pessoa vai descobrir do outro lado do clique. Ela não está comprando, está indo ver | Benefício + um detalhe específico, sem entregar a resposta. Só promete o que o destino mostra |
 | **CTA sem súplica** | Diz onde clicar e o que ela vai encontrar | Tom calmo, de quem não precisa da resposta. Nada de "clique agora!" ou "não perca!" |
-
-As quatro falam pela história: nada de afirmar que quem assiste tem o problema (`reprovacao.md`).
 
 ### Quanto usar
 
@@ -59,7 +57,7 @@ Nos três casos, o pilar **Simple Offer** (ver `revisao-de-copy.md`) significa: 
 ## Urgência e escassez
 
 - Use só a urgência que o brief confirma: prazo, estoque, vagas, vídeo que sai do ar.
-- Urgência inventada é **Unbelievable** (método CUB) e pode violar a política da plataforma. Urgência médica ("antes que seja tarde") tem risco alto de reprovação.
+- Urgência inventada é **Unbelievable** (método CUB).
 - Sem urgência real, o contraste já dá o motivo para agir agora: o custo de continuar como está.
 
 ---

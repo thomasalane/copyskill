@@ -120,7 +120,7 @@ Cada copy tem **uma crença principal**, definida no mini brief. O body existe p
 
 - Teste: tire o trecho que planta a crença principal. Se o anúncio continuar convencendo igual, ela não está sendo trabalhada.
 - Contar que uma tentativa falhou não planta crença. Mostrar **por que** ela falhou planta, e abre espaço para a solução.
-- Prova, garantia, preço e prazo só se existirem (regra de sustentação). Falar da idade ou da condição de quem assiste tem risco de reprovação (`reprovacao.md`): prefira o personagem.
+- Prova, garantia, preço e prazo só se existirem (regra de sustentação).
 
 ### Estrutura alternativa: história
 
@@ -195,7 +195,7 @@ Frase de suspense em todo parágrafo soa fórmula. Evite transições genéricas
 - uma ideia só, do começo ao fim
 - cenas concretas (momento do dia, situação, frase que o avatar fala)
 - prova que combina com a afirmação
-- fala com uma pessoa só; o que é condição dela (saúde, idade, corpo) vem pelo personagem
+- fala com uma pessoa só
 - frases claras, de tamanhos variados, com verbos ativos
 - cada parágrafo traz algo novo
 - termina apontando para a ação

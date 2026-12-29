@@ -67,10 +67,8 @@ PERGUNTAS_BRIEF = [
     ("evidências do mercado", ["evidence", "evidencia"]),
     ("objeções ou crenças", ["objection", "objec"]),
     ("promessas do produto", ["claims", "promessas"]),
-    ("riscos de reprovação", ["approval risks", "riscos de reprovacao"]),
     ("página de destino", ["advertorial", "landing page", "pagina de destino"]),
 ]
-SAUDE_SEXUAL = re.compile(r"\b(erect|erec|erea|sexual|libido|disfun|impot)", re.I)
 
 
 def confere_brief(texto):
@@ -79,12 +77,6 @@ def confere_brief(texto):
     for nome, chaves in PERGUNTAS_BRIEF:
         if not any(any(c in t for c in chaves) for t in titulos):
             erros.append(f"falta a pergunta do brief: {nome}")
-    for titulo, linhas in secoes(texto):
-        t = norm(titulo)
-        if ("approval risks" in t or "riscos de reprovacao" in t) and not paragrafos(linhas):
-            erros.append("a seção de riscos de reprovação está vazia")
-    if SAUDE_SEXUAL.search(norm(texto)) and "18+" not in texto:
-        erros.append("é saúde sexual: o brief precisa lembrar que a campanha é 18+ (escreva '18+')")
     return erros
 
 
@@ -110,7 +102,7 @@ FECHAMENTO = ["reativar o problema", "contraste", "curiosidade"]
 PALAVRAS_VIDEO_LONGO = 150  # mais que isso passa de 1 minuto de locução
 SUSTENTA = "fala se sustenta"
 SO_VIDEO = {("coerencia", "briefing e fala")}
-LIVRES = ["reprovacao", "o que a revisao mudou"]
+LIVRES = ["o que a revisao mudou"]
 GENERICO = {"ok", "atende", "cumpre", "certo", "tudo certo", "sim", "nao", "n/a", "-", "feito", "confere"}
 ASPAS = re.compile(r"[\"“”]")
 ITEM = re.compile(r"^-\s*([^:]+):\s*(.*)$")
@@ -230,7 +222,7 @@ def confere_copy(copy, checagens, idioma=None):
     for t in sec_copy:
         if t.startswith(EXTRAS):
             erros.append(f"o Word da copy tem só a copy e o briefing de edição: tire a seção '## {t}' (mapa e decisões são internos; "
-                         "pendências e riscos vão no chat)")
+                         "pendências vão no chat)")
     for linha in copy.splitlines():
         achado = BASTIDOR.search(norm(linha))
         if achado:

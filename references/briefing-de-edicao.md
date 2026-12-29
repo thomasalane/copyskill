@@ -49,7 +49,7 @@ Vai no mesmo Word da copy, depois do CTA. É instrução direta para quem edita:
 
 - Item sem nada a dizer não entra, menos o gancho visual.
 - Nada do briefing conta como palavra falada. Cena sem voz soma no tempo do vídeo.
-- Texto na tela, cenas e gancho visual passam pela checagem de `reprovacao.md`, e fato na tela segue a regra de sustentação de `estrutura-body.md`.
+- Fato na tela segue a regra de sustentação de `estrutura-body.md`.
 - No roteiro ficam só as falas. Ação entre parênteses, só quando a fala não se entende sem ela.
 
 ---

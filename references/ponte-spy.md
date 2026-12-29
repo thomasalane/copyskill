@@ -64,7 +64,7 @@ O modelo `references/brief.md` da pesquisa é um brief por anúncio. Aqui ele se
 
 ### Claims (afirmações sobre o produto)
 
-A força da promessa é decisão do Thom (seção **Promessa e risco de reprovação** do `SKILL.md`). Os estados que a pesquisa dá aos claims ("blocked", "pending", "gate") viram só informação de origem:
+A força da promessa é decisão do Thom (seção **Promessa** do `SKILL.md`). Os estados que a pesquisa dá aos claims ("blocked", "pending", "gate") viram só informação de origem:
 
 | Origem | Na escrita |
 |---|---|
@@ -72,13 +72,13 @@ A força da promessa é decisão do Thom (seção **Promessa e risco de reprova�
 | Só a marca diz (página oficial, rótulo) | Pode prometer; não cite estudo ou número que não existe |
 | Sem fonte | Pode prometer se o Thom quiser; diga isso em Decisões |
 
-No brief geral, "Which product claims can we support" lista todas as promessas possíveis, cada uma com a origem e o risco de reprovação (`reprovacao.md`), sem escolher uma. A principal de cada copy é escolhida na decisão **Promessa** e vai no mini brief. Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado vai como risco, com a versão mais segura.
+No brief geral, "Which product claims can we support" lista todas as promessas possíveis, cada uma com a origem, sem escolher uma. A principal de cada copy é escolhida na decisão **Promessa** e vai no mini brief. Não use "blocked" nem crie "Do not say" por conta própria: recomendação de cuidado da pesquisa fica na planilha.
 
 "FACT" pode ser fato **sobre uma declaração**. "FACT: a página afirma que conserva por 8 horas" prova que a marca disse isso, não que conserva. O mesmo vale para frases do público.
 
 ### Restrições
 
-Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões dele ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, briefing de edição e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
+Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões dele ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, briefing de edição e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação, não proibição: ficam na planilha.
 
 ---
 

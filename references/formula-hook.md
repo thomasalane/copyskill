@@ -53,7 +53,6 @@ Escolha **uma** por hook, a que nasce da ideia da copy. A frase sai da história
 
 - Saiba dizer qual dúvida o hook deixa aberta e onde o body responde. Se não der para dizer, não há curiosidade, só mistério vago.
 - Modelo pronto de internet ("você não vai acreditar", "o segredo de", "ninguém fala disso") serve em qualquer produto. Troque por algo que só cabe neste.
-- Curiosidade não precisa acusar ninguém: "o que os médicos escondem" costuma reprovar (`reprovacao.md`).
 
 ---
 

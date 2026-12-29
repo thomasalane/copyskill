@@ -38,6 +38,7 @@ Nosso processo tem prioridade. Se uma novidade conflitar com ele, vale o nosso: 
 | Mini brief aprovado | Escrita (Processo) |
 | Copy entregue, sem aprovação dele | Revisão do Thom |
 | Resultado de um anúncio que rodou | Resultado do anúncio |
+| "Confere a reprovação da Copy N" | Conferência de reprovação |
 | Pedido de uma etapa só | Só ela |
 | Pedido de copy, e ele não quer pesquisar agora | Escolhas de cada copy, sem a pesquisa: big idea, mini brief e escrita, com `[FALTA: ...]` e `[PROVA: ...]` onde faltar |
 
@@ -56,7 +57,6 @@ What level of awareness and sophistication is this audience at?
 What does the market evidence show?
 What objections or beliefs must our ads address?
 Which product claims can we support, and what evidence supports them?
-Ad approval risks
 
 CTA →
 Which advertorial or landing page should the ads lead to?
@@ -64,8 +64,7 @@ Which advertorial or landing page should the ads lead to?
 
 - **Público:** quem é, o que sente e o que quer, com as falas principais e link; a contraprova e os limites da amostra.
 - **Evidências do mercado:** o que os concorrentes fazem, o que ninguém faz, o que o público rejeita. Sem escolher uma ideia.
-- **Promessas:** todas as possíveis, cada uma com a origem (tem prova, só a marca diz, sem fonte; seção 2 de `references/ponte-spy.md`) e o risco de reprovação. A principal de cada copy é escolhida depois, na decisão **Promessa**.
-- **Riscos de reprovação:** os gerais do produto (`references/reprovacao.md`), com a versão mais segura, o 18+ quando for saúde sexual e anúncio da marca já removido, quando houver.
+- **Promessas:** todas as possíveis, cada uma com a origem (tem prova, só a marca diz, sem fonte; seção 2 de `references/ponte-spy.md`). A principal de cada copy é escolhida depois, na decisão **Promessa**.
 - **Fora do brief geral:** big idea, avatar, formato, referência visual e teste. Vão para o mini brief de cada copy.
 
 ## Brief enxuto
@@ -75,13 +74,13 @@ As perguntas do brief geral, no jeito de escrever de `brief.md` da pesquisa, só
 - Frases completas, que quem não viu a pesquisa entende. Encurte escolhendo o que entra, nunca tirando palavras de dentro da frase.
 - Não repita a mesma informação em duas perguntas.
 - Deixe de fora só o que não muda nenhuma decisão de quem escreve, grava ou aprova o anúncio. Na dúvida, fica.
-- Sempre ficam: as promessas, cada uma com a origem e o risco de reprovação; os riscos de reprovação com a versão mais segura; o 18+, quando for saúde sexual; anúncio da marca já removido pela plataforma, quando houver; as falas principais do público, com link; a contraprova.
+- Sempre ficam: as promessas, cada uma com a origem; as falas principais do público, com link; a contraprova.
 - Sem anexo: o detalhe continua na planilha.
 - Antes de entregar, confira se cada frase encurtada diz o mesmo que a pesquisa.
 
 ## Parada depois do brief geral
 
-Entregue o brief geral em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: o público em uma linha, o que ficou "To be defined", as promessas e de onde vem cada uma, os riscos de reprovação e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
+Entregue o brief geral em Word (veja **Entrega**) e pare. No chat, até 6 linhas em português: o público em uma linha, o que ficou "To be defined", as promessas e de onde vem cada uma e os caminhos dos arquivos. Não suba nada no Drive, a menos que ele peça.
 
 As escolhas da primeira copy só começam quando ele aprovar o brief geral de forma explícita ("aprovado"). Se ele pedir ajuste, refaça nas duas versões e pare de novo.
 
@@ -97,7 +96,7 @@ Com o brief geral aprovado e nenhuma copy feita, ajude o Thom a decidir. Mostre 
 4. **Formato:** tipo de anúncio e duração
 5. **Produção:** como é gravado e quem aparece ou fala
 
-Na **Promessa**, mostre a promessa principal que sai da big idea em três forças (forte, média e segura), a partir das promessas do brief geral. Para cada uma: de onde vem (tem prova, só a marca diz, sem fonte), o risco de reprovação (`references/reprovacao.md`) e a sua opinião. Ele escolhe uma ou reescreve com as palavras dele. A escolhida é a promessa principal do mini brief e da copy.
+Na **Promessa**, mostre a promessa principal que sai da big idea em três forças (forte, média e leve), a partir das promessas do brief geral. Para cada uma: de onde vem (tem prova, só a marca diz, sem fonte) e a sua opinião. Ele escolhe uma ou reescreve com as palavras dele. A escolhida é a promessa principal do mini brief e da copy.
 
 Uma pergunta por mensagem, no chat (nada de formulário), com as opções que a pesquisa sustenta explicadas em linguagem simples. Pule a que ele já respondeu.
 
@@ -105,7 +104,7 @@ A cada resposta, antes da próxima pergunta, opine e faça um brainstorm curto s
 
 - o que a pesquisa sustenta nela (com número ou link da planilha);
 - o que pode dar errado ou derrubar a ideia;
-- o risco de essa escolha ser reprovada na plataforma (`references/reprovacao.md`) e o que depende de prova real;
+- o que depende de prova real;
 - se combina com as decisões já tomadas;
 - 2 ou 3 variações ou ajustes concretos.
 
@@ -124,7 +123,7 @@ Quando o produto já tiver copy feita, não refaça as cinco perguntas do zero e
    3. **Hook:** gancho novo, ou o mesmo gancho para outra fatia do público.
    4. **Body:** mantém o gancho e troca o corpo.
    5. **Big idea nova:** usa o que se aprendeu com a anterior.
-3. Opine sobre a ideia dele: o que a pesquisa sustenta (com número ou link), o que muda em relação à copy anterior e se dá para medir, o risco de reprovação e 2 ou 3 variações concretas. Mudança pequena vale teste: não trate como parecida demais nem empurre para mudar mais. Se ele mudar várias coisas juntas, siga, avisando que o resultado não vai dizer qual delas fez diferença. Quando a anterior foi bem, diga por que ela pode ter funcionado e como levar esse motivo para outra forma.
+3. Opine sobre a ideia dele: o que a pesquisa sustenta (com número ou link), o que muda em relação à copy anterior e se dá para medir, e 2 ou 3 variações concretas. Mudança pequena vale teste: não trate como parecida demais nem empurre para mudar mais. Se ele mudar várias coisas juntas, siga, avisando que o resultado não vai dizer qual delas fez diferença. Quando a anterior foi bem, diga por que ela pode ter funcionado e como levar esse motivo para outra forma.
 4. Pergunte só o que ficou em aberto, uma pergunta por vez, com opinião, como na primeira copy. O que ele não mudou fica como na copy anterior.
 
 Com tudo fechado, faça o mini brief.
@@ -145,15 +144,14 @@ Se alguma resposta for não, diga qual ao Thom e acerte com ele antes do mini br
 
 ## Mini brief
 
-No chat, em português, de 8 a 10 linhas:
+No chat, em português, de 7 a 9 linhas:
 
 - **Base:** o brief geral do produto (e a copy anterior, se houver: o que fica igual).
 - **Big idea:** em uma frase, já passada no teste (seção **Big idea**), e por que vale testar, com 1 ou 2 fatos com link quando ela sair do que o brief geral cobre.
-- **Promessa principal:** com a origem e o risco de reprovação.
+- **Promessa principal:** com a origem.
 - **Crença principal:** a única coisa que a pessoa precisa passar a acreditar neste anúncio (repertório em `references/estrutura-body.md`).
 - **Avatar e formato:** quem aparece ou fala, tipo e duração; referência visual, se houver.
 - **Teste:** o que muda em relação à copy anterior e como comparar. Na primeira copy, o que se testa e a métrica.
-- **Riscos de reprovação altos** desta ideia, com a versão mais segura.
 
 Pare e espere o Thom aprovar ("aprovado"). Se ele ajustar, refaça e pare de novo. Sem a big idea aprovada, a copy não começa.
 
@@ -161,8 +159,8 @@ Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.m
 
 ## Entradas
 
-- **Brief geral do produto** (etapa 2, no idioma do anúncio): público, consciência e sofisticação, evidências do mercado, objeções, promessas com origem e risco, riscos de reprovação e destino.
-- **Mini brief da copy** (aprovado no chat e guardado em `~/pesquisas/<produto>/copies/`): big idea, promessa principal, crença principal, avatar, formato, referência visual, teste e riscos altos.
+- **Brief geral do produto** (etapa 2, no idioma do anúncio): público, consciência e sofisticação, evidências do mercado, objeções, promessas com origem e destino.
+- **Mini brief da copy** (aprovado no chat e guardado em `~/pesquisas/<produto>/copies/`): big idea, promessa principal, crença principal, avatar, formato, referência visual e teste.
 - **Planilha de pesquisa** (etapa 1): produto, voz do cliente, públicos e consciência, termos do nicho, banco de ganchos, transcrições, oferta e destino.
 - **Revisões do Thom** nas copies anteriores do produto, quando houver: o que ele gostou e não gostou vale como orientação para esta.
 
@@ -172,14 +170,17 @@ Como cada campo do brief, do mini brief e cada aba da planilha entram na escrita
 
 Se faltar outra coisa, escreva mesmo assim, marque no texto `[FALTA: ...]` ou `[PROVA: ...]` e liste na entrega. **Nunca invente** prova, número, depoimento, resultado, nome de pessoa ou especialista, prazo ou oferta. A regra completa de sustentação está em `references/estrutura-body.md`.
 
-## Promessa e risco de reprovação
+## Promessa
 
 A força da promessa é decisão do Thom, tomada na decisão **Promessa** de cada copy, antes do mini brief. Escreva a promessa que ele escolher, sem amaciar: nada de "pode", "ajuda a" ou "talvez" para diluir, e nenhum aviso do tipo "results may vary", a menos que ele peça. Promessa da marca sem documento não fica bloqueada: diga de onde ela vem ("tem prova", "só a marca diz", "sem fonte") e siga.
 
-Dois cuidados ficam sempre:
+O cuidado que fica sempre é **não inventar prova** (a regra acima). Promessa forte pode; número, estudo, depoimento ou nome que não existem, não.
 
-- **Não inventar prova** (a regra acima). Promessa forte pode; número, estudo, depoimento ou nome que não existem, não.
-- **Risco de reprovação na plataforma:** confira tudo por `references/reprovacao.md`, em cada decisão, no brief geral, no mini brief e na copy. O texto escolhido não muda; o risco e uma versão mais segura vão em Pendências.
+## Conferência de reprovação (só quando o Thom pedir)
+
+Não fale de risco de reprovação na plataforma em nenhuma etapa: nem nas escolhas, nem no brief geral, no mini brief, na entrega ou nas revisões. Também não mude, enfraqueça nem evite nada na copy por causa disso. Avisos assim que vierem da pesquisa ou de um brief antigo ficam lá.
+
+Quando ele pedir ("confere a reprovação da Copy 5"), confira só aquela copy por `references/reprovacao.md` e responda no chat. O texto não muda sem ele mandar.
 
 ## Idioma
 
@@ -191,7 +192,7 @@ O brief geral sai no idioma do anúncio (vale como o pedido de outro idioma que 
 
 ## Processo (ordem fixa)
 
-Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1 a 7 deixa o resultado escrito no arquivo de checagens (seção **Checagens**), na hora em que é feito, não no fim. Sem as checagens completas, o gerador não cria o Word da copy.
+Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1 a 6 deixa o resultado escrito no arquivo de checagens (seção **Checagens**), na hora em que é feito, não no fim. Sem as checagens completas, o gerador não cria o Word da copy.
 
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big idea (a frase aprovada no mini brief), big promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
@@ -201,8 +202,7 @@ Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1
 3. **CTA**, o fechamento inteiro → `references/formula-cta.md`
 4. **Revisão** → `references/revisao-de-copy.md`, na ordem de lá, com as notas de leitura abaixo
 5. **Briefing de edição**, com a fala já revisada → `references/briefing-de-edicao.md`
-6. **Checagem de reprovação** da fala, das peças e do briefing de edição → `references/reprovacao.md`
-7. **Checagem de coerência**:
+6. **Checagem de coerência**:
    - O body cumpre a promessa do hook?
    - O looping aberto no hook fecha no body, ou o destino confirma que entrega a resposta?
    - Algum número, estudo, depoimento, nome, prazo ou urgência foi inventado? Alguma hipótese da pesquisa virou dado?
@@ -254,9 +254,6 @@ Resultado: N de 5      (conta só os cinco primeiros)
 - Perguntas: não. <nenhuma pergunta no texto> | sim. "<cada uma>" <por que em afirmação ficaria mais fraca>
 - Fala natural: sim. <o que a leitura em voz alta mudou, ou por que nada mudou>
 
-## Reprovação
-- <cada risco de reprovação.md, ou "Nenhum risco alto ou médio encontrado">
-
 ## Coerência
 - Promessa do hook / Looping / Prova inventada / Motor do CTA / Peças e destino / Briefing e fala / Tempo de locução
 
@@ -299,7 +296,7 @@ Ao aplicar `revisao-de-copy.md`:
 3. Regras da etapa (hook, body, CTA)
 4. A revisão é o filtro final de tudo
 
-A escolha do autor decide o argumento e a força da promessa. Sugestões da pesquisa (interpretações, hipóteses, rotas) orientam, mas não passam por cima dos itens 1 e 2. O risco de reprovação se aponta sempre e nunca troca o texto sozinho.
+A escolha do autor decide o argumento e a força da promessa. Sugestões da pesquisa (interpretações, hipóteses, rotas) orientam, mas não passam por cima dos itens 1 e 2.
 
 ## Entrega
 
@@ -313,7 +310,7 @@ Brief geral e copy vão em arquivos Word, na pasta do produto dentro da pasta ab
 **Como gerar:** escreva o texto em `~/pesquisas/<produto>/docx_fonte/<nome>.txt` e rode, a partir da pasta desta skill, `python scripts/gerar_docx.py "<fonte>.txt" "<pasta aberta>/<produto>/<nome>.docx"`. O formato da fonte está no topo do script: `#` título, `##` seção, `-` item, linha em branco entre parágrafos. Não use outro jeito de gerar Word.
 
 **Travas do gerador:**
-- **Brief geral:** confere se estão todas as perguntas do brief geral, a seção de riscos de reprovação e, em saúde sexual, o "18+". Faltando algo, não gera: complete e rode de novo.
+- **Brief geral:** confere se estão todas as perguntas do brief geral. Faltando algo, não gera: complete e rode de novo.
 - **Copy:** só sai com `--checagens "<checagens>.txt"` no fim do comando, nas duas versões, com o mesmo arquivo de checagens. Ele confere um hook checado para cada hook da copy, um parágrafo checado para cada parágrafo do corpo, a frase de aterrissagem, o fechamento, o briefing de edição e todas as seções da **Checagens**. Faltando passo, não gera: volte ao passo que faltou, faça, e rode de novo. Nunca contorne a trava (outro nome de arquivo, outro jeito de gerar Word).
 
 **O documento tem de parecer escrito por uma pessoa:**
@@ -426,8 +423,8 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 **O Word da copy tem só a copy**, com o briefing de edição e as peças: é o que o Thom entrega. O gerador recusa seção de mapa, pendências, decisões ou riscos no arquivo. O resto fica assim:
 
 - **Mapa da copy** (o resumo do passo 0) e **Decisões** (o que a skill assumiu: nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido; e de onde veio cada decisão do autor): são internos. Escreva no arquivo de checagens, em `## Mapa da copy` e `## Decisões`. Não vão para o Thom.
-- **Pendências**: vão no chat, na entrega, em português e em poucas linhas: cada `[FALTA]` e `[PROVA]` que ficou no texto e os riscos de reprovação (`references/reprovacao.md`), cada um com a versão mais segura. É aqui que o aviso de reprovação aparece sempre.
-- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`; o gancho visual de cada um entra no briefing de edição quando for diferente do H1. Sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova; o risco de reprovação de cada um vai no chat. Quando o mini brief diz que o teste é só do gancho, ficam iguais a big idea, o argumento, o body, a oferta e o CTA; hook que pede outra frase de aterrissagem vai com ela logo abaixo, em uma linha própria ("Aterrissagem: ..."; em inglês, "Landing line: ...").
+- **Pendências**: vão no chat, na entrega, em português e em poucas linhas: cada `[FALTA]` e `[PROVA]` que ficou no texto. Sem nenhum, diga só que não há pendência.
+- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`; o gancho visual de cada um entra no briefing de edição quando for diferente do H1. Sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova. Quando o mini brief diz que o teste é só do gancho, ficam iguais a big idea, o argumento, o body, a oferta e o CTA; hook que pede outra frase de aterrissagem vai com ela logo abaixo, em uma linha própria ("Aterrissagem: ..."; em inglês, "Landing line: ...").
 
 ## Revisão do Thom
 
@@ -435,7 +432,7 @@ Depois de entregar a copy, pergunte: "O que você gostou e o que não gostou?" e
 
 - Ele responde do jeito dele. Mude só o que ele apontou; o resto fica como está.
 - Passe as checagens de novo nas partes mexidas (hook, parágrafos, CTA, briefing de edição, coerência), atualize o arquivo de checagens e gere de novo as duas versões do Word com a trava.
-- No chat, em 2 ou 3 linhas, diga o que mudou, as pendências e riscos novos, se houver, e pergunte de novo.
+- No chat, em 2 ou 3 linhas, diga o que mudou, as pendências novas, se houver, e pergunte de novo.
 - Repita até ele dizer "aprovado".
 - Copy aprovada não se refaz porque uma regra desta skill mudou. Se ele pedir ajuste numa copy antiga e o gerador cobrar algo que não existia (gancho visual, frase de aterrissagem, fechamento, briefing de edição), diga o que falta e pergunte antes de mexer além do que ele apontou.
 

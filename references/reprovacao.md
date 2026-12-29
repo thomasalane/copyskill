@@ -1,15 +1,14 @@
-# Risco de reprovação na plataforma
+# Conferência de reprovação na plataforma
+
+> Só para quando o Thom pedir ("confere a reprovação da Copy 5"). Fora desse pedido, este arquivo não entra em nenhuma etapa.
 
 Objetivo: o anúncio passar na revisão da Meta (ou do TikTok, que costuma ser mais rígido) sem a copy perder força. A skill **não amacia a promessa por conta própria**: aponta o risco, entrega uma versão mais segura pronta para trocar, e o Thom decide. Se ele disser que quer correr o risco, respeite e não insista.
 
 As políticas mudam. Isto é o que mais reprova hoje; na dúvida, vale a página atual dos Padrões de Publicidade da Meta.
 
-## Quando checar
+## O que conferir
 
-- **Em cada decisão** (rota, big idea, promessa, formato, produção): uma linha sobre o risco daquela escolha, junto da opinião.
-- **No brief geral**: uma seção "Riscos de reprovação" ("Ad approval risks" na versão em inglês), com os riscos gerais do produto.
-- **No mini brief**: os riscos altos da ideia daquela copy, com a versão mais segura.
-- **Na copy**: H1, corpo, CTA, hooks alternativos, legenda, título, botão e o briefing de edição (gancho visual, cenas e texto na tela). A revisão olha o vídeo e a imagem também, não só o texto.
+Só a copy que ele indicou, inteira: H1, corpo, CTA, hooks alternativos, legenda, título, botão e o briefing de edição (gancho visual, cenas e texto na tela). A plataforma olha o vídeo e a imagem também, não só o texto.
 
 ## O que mais reprova
 
@@ -23,11 +22,11 @@ As políticas mudam. Isto é o que mais reprova hoje; na dúvida, vale a página
 | **Linguagem sensacionalista ou de choque** | "O segredo que os médicos escondem", "Proibido pela indústria" | Curiosidade sem acusar ninguém |
 | **Anúncio e página não batem** | O anúncio promete algo que a página não menciona | CTA e página contam a mesma história |
 
-Produtos de saúde sexual só podem ser anunciados para maiores de 18 anos: lembre isso em Pendências.
+Produtos de saúde sexual só podem ser anunciados para maiores de 18 anos: lembre isso na resposta.
 
-## Como marcar
+## Como responder
 
-O texto que o Thom escolheu não muda. Na entrega, em **Pendências**, uma seção "Riscos de reprovação", com os riscos altos primeiro:
+No chat, nunca no Word, com os riscos altos primeiro. O texto da copy não muda; ele decide o que trocar:
 
 ```
 - [trecho exato] | Alto (costuma reprovar) ou Médio (depende do revisor e do histórico da conta)
@@ -35,4 +34,4 @@ O texto que o Thom escolheu não muda. Na entrega, em **Pendências**, uma seç�
   Versão mais segura: [texto pronto para trocar]
 ```
 
-Sem riscos, escreva "Nenhum risco alto ou médio encontrado". Hooks alternativos, quando pedidos, têm o risco de cada um listado também. Na copy, tudo isso vai no chat, nunca no Word da copy.
+Sem riscos, escreva "Nenhum risco alto ou médio encontrado".

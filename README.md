@@ -5,8 +5,8 @@ Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o
 | Etapa | O que ela faz | O que você recebe |
 |---|---|---|
 | 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
-| 2. Brief geral | Resume o que vale para qualquer anúncio do produto: público, consciência, evidências, objeções, promessas com origem e risco de reprovação, destino | Brief do produto em Word, feito uma vez |
-| 3. Cada copy | Faz as escolhas com você, resume tudo num mini brief no chat, escreve hook, body, CTA e briefing de edição, revisa e ajusta com a sua revisão | A copy com o briefing de edição, em Word, pronta para entregar; aberturas extras se você pedir. Pendências e riscos de reprovação vêm no chat. Cada passo da escrita é conferido por dentro antes do Word sair |
+| 2. Brief geral | Resume o que vale para qualquer anúncio do produto: público, consciência, evidências, objeções, promessas com origem, destino | Brief do produto em Word, feito uma vez |
+| 3. Cada copy | Faz as escolhas com você, resume tudo num mini brief no chat, escreve hook, body, CTA e briefing de edição, revisa e ajusta com a sua revisão | A copy com o briefing de edição, em Word, pronta para entregar; aberturas extras se você pedir. Pendências vêm no chat. Quer saber se o anúncio pode ser reprovado na plataforma? Peça `/copyskill Confere a reprovação da Copy [número]`. Cada passo da escrita é conferido por dentro antes do Word sair |
 
 A decisão é sua em cada parada:
 
