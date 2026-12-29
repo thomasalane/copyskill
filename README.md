@@ -6,12 +6,12 @@ Skill para o Claude Code que vai do produto ao anúncio escrito. Você informa o
 |---|---|---|
 | 1. Pesquisa | Lê a Biblioteca de Anúncios da Meta, os concorrentes e a voz do cliente no YouTube, TikTok e Reddit. Transcreve os anúncios de referência | Planilha do Excel com 3 rotas sugeridas |
 | 2. Brief geral | Resume o que vale para qualquer anúncio do produto: público, consciência, evidências, objeções, promessas com origem e risco de reprovação, destino | Brief do produto em Word, feito uma vez |
-| 3. Cada copy | Faz as escolhas com você, resume tudo num mini brief no chat, escreve hook, body e CTA, revisa e ajusta com a sua revisão | Só a copy, em Word, pronta para entregar; aberturas extras se você pedir. Pendências e riscos de reprovação vêm no chat. Cada passo da escrita é conferido por dentro antes do Word sair |
+| 3. Cada copy | Faz as escolhas com você, resume tudo num mini brief no chat, escreve hook, body, CTA e briefing de edição, revisa e ajusta com a sua revisão | A copy com o briefing de edição, em Word, pronta para entregar; aberturas extras se você pedir. Pendências e riscos de reprovação vêm no chat. Cada passo da escrita é conferido por dentro antes do Word sair |
 
 A decisão é sua em cada parada:
 
 - **Depois do brief geral:** espera você ler e aprovar.
-- **Nas escolhas da copy:** na primeira, pergunta rota, conceito, promessa, formato e produção, uma coisa de cada vez, com opinião. Nas próximas, pergunta o que você quer mudar, opina sobre a sua ideia e não exclui nada.
+- **Nas escolhas da copy:** na primeira, pergunta rota, big idea, promessa, formato e produção, uma coisa de cada vez, com opinião. Nas próximas, pergunta o que você quer mudar, opina sobre a sua ideia e não exclui nada.
 - **Depois do mini brief:** espera o seu "aprovado" para escrever.
 - **Depois da copy:** pergunta o que você gostou e o que não gostou, ajusta até você aprovar e guarda isso para as próximas copies.
 

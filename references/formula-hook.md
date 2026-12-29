@@ -12,7 +12,9 @@
 
 **Regra:** todo hook que escalou tem 3 ou todos esses elementos.
 
-**Obrigatório em todo hook:** **chamar atenção** e **curiosidade**. O hook prende rápido, já na primeira linha, e deixa uma pergunta aberta que só o resto do anúncio responde.
+**Obrigatório em todo hook:** **chamar atenção** e **curiosidade**. O hook prende rápido, já na primeira linha, e deixa uma dúvida na cabeça de quem vê, que só o resto do anúncio responde. Dúvida não é frase com ponto de interrogação: a afirmação costuma ser mais forte (`revisao-de-copy.md`, Perguntas).
+
+**Em vídeo, o hook tem duas partes:** a fala e o **gancho visual**, o que aparece nos primeiros segundos e faz a pessoa parar, mesmo sem som. Os dois são obrigatórios. Quanto menos forte a fala, mais forte tem que ser o visual (`briefing-de-edicao.md`).
 
 ## Tamanho: no máximo 2 linhas
 
@@ -20,11 +22,7 @@ O hook tem no máximo **2 linhas de texto**: até 2 frases curtas e até 20 pala
 
 - A primeira linha prende: começa no conflito, na cena ou na frase estranha, sem apresentação nem contexto.
 - A segunda, se existir, abre o looping.
-- O que passar disso é ponte e vai para o começo do corpo, não para o hook.
-
-| Fraco (longo demais) | Forte (2 linhas) |
-|---|---|
-| "Tenho 57 anos, sou casado há 31, e tem uma noite que eu ainda repasso. Ela disse 'tudo bem'. Eu ouvi que não estava." | "Tem uma noite que eu ainda repasso. Ela disse 'tudo bem', e não estava." |
+- O que passar disso vai para o corpo, que começa pela frase de aterrissagem (`estrutura-body.md`).
 
 ---
 
@@ -40,24 +38,22 @@ Palavra de poder + curiosidade extrema (ou nome chiclete) + classificação com 
 
 ## Técnicas de curiosidade
 
-Escolha **uma** por hook, a que nasce da ideia da copy. Os exemplos são de produtos fictícios: use a técnica, não a frase.
+Escolha **uma** por hook, a que nasce da ideia da copy. A frase sai da história e do público deste anúncio, nunca de um modelo.
 
-| Técnica | Como funciona | Exemplo |
-|---|---|---|
-| **Fato pela metade** | Conta o que aconteceu e guarda o motivo | "Parei de estudar inglês em casa. Foi quando comecei a falar." |
-| **Contradição** | Duas coisas que não combinam, juntas | "Quanto mais eu arrumava a gaveta, menos eu achava as coisas." |
-| **Meio da cena** | Começa no conflito, sem apresentar ninguém | "Ela disse 'tudo bem', e não estava." |
-| **Erro invisível** | O problema está onde ninguém olha | "O erro não está no inglês. Está no que você faz antes de abrir a boca." |
-| **Crença que caiu** | "Eu achava que era X", sem dizer ainda o que era | "Passei anos achando que era vergonha. Não era." |
-| **Detalhe estranho** | Um detalhe exato que pede explicação | "Toda noite, às dez, eu finjo uma ligação em inglês." |
-| **Teste** | Mostra o teste e adia o resultado (só com teste real) | "Mudei uma coisa só na cozinha por 30 dias." |
-| **Confissão** | Algo que a pessoa teria vergonha de contar | "Meu chefe não sabe: eu fujo das reuniões em inglês." |
+| Técnica | Como funciona |
+|---|---|
+| **Fato pela metade** | Conta o que aconteceu e guarda o motivo |
+| **Contradição** | Junta duas coisas que não combinam |
+| **Meio da cena** | Começa no conflito, sem apresentar ninguém |
+| **Erro invisível** | Mostra que o problema está onde ninguém olha, sem dizer ainda qual é |
+| **Crença que caiu** | O personagem acreditava numa explicação e descobriu que estava errada; o hook não diz qual é a certa |
+| **Detalhe estranho** | Traz um detalhe exato que pede explicação |
+| **Teste** | Mostra o teste e adia o resultado (só com teste real) |
+| **Confissão** | Conta algo que a pessoa teria vergonha de contar |
 
-- Saiba dizer qual pergunta o hook deixa aberta e onde o body responde. Se não der para dizer, não há curiosidade, só mistério vago.
+- Saiba dizer qual dúvida o hook deixa aberta e onde o body responde. Se não der para dizer, não há curiosidade, só mistério vago.
 - Modelo pronto de internet ("você não vai acreditar", "o segredo de", "ninguém fala disso") serve em qualquer produto. Troque por algo que só cabe neste.
 - Curiosidade não precisa acusar ninguém: "o que os médicos escondem" costuma reprovar (`reprovacao.md`).
-
-**Frases de apoio (opcional).** Dão tom de conversa em fala de personagem ou UGC: "This sounds crazy, but...", "I didn't believe it either.", "I've never told anyone this." / "Parece loucura, mas...", "Eu também não acreditei.", "Nunca contei isso para ninguém.". Só funcionam coladas em algo específico, contam nas 20 palavras e nunca são o hook sozinhas. No máximo uma por copy.
 
 ---
 
@@ -94,5 +90,6 @@ Combina:
 | Promessa | Existe promessa, direta ou indireta? |
 | Dor / Benefício | A dor ou o benefício está explícito? |
 | Curiosidade | Há looping aberto ou nome chiclete? (obrigatório) |
+| Gancho visual | O que aparece faz parar, mesmo sem som? (obrigatório em vídeo) |
 | Tamanho | Cabe em 2 linhas, até 20 palavras? |
 | Força | Tem especificidade, credibilidade e emoção, ou está genérico? |

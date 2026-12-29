@@ -12,7 +12,7 @@
 
 ### Pré-condição para escrever
 
-Conceito (ideia central), formato e produção precisam ser escolhas do autor. Procure a decisão, nesta ordem, em:
+Big idea, formato e produção precisam ser escolhas do autor. (Na planilha e em arquivos antigos, a big idea pode aparecer como "conceito" ou "ideia central".) Procure a decisão, nesta ordem, em:
 
 1. o pedido atual do Thom
 2. o mini brief aprovado da copy (`~/pesquisas/<produto>/copies/`), ou um brief antigo feito para uma copy só
@@ -22,7 +22,7 @@ Uma decisão encontrada em qualquer uma dessas fontes basta; não pergunte de no
 
 Valem como **pendente** (não completam decisão), sem diferença entre maiúsculas e minúsculas: "To be defined", "TBD", "a definir", "pendente", "pending", "unknown", "desconhecido", "n/v", "n/a", "none", "null", vazio.
 
-Se conceito, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta, do jeito descrito em **Escolhas de cada copy** no `SKILL.md` desta skill: uma pergunta por vez, com opinião e variações a cada resposta, sem escolher por ele.
+Se big idea, formato ou produção estiverem pendentes, pergunte ao Thom só o que falta, do jeito descrito em **Escolhas de cada copy** no `SKILL.md` desta skill: uma pergunta por vez, com opinião e variações a cada resposta, sem escolher por ele.
 
 ### Quem aparece ou fala
 
@@ -56,10 +56,10 @@ O modelo `references/brief.md` da pesquisa é um brief por anúncio. Aqui ele se
 | What objection or belief must this ad address? | Brief geral | Objeção / crença | Quebra de crença, objeção |
 | Which product claims can we support...? | Brief geral (todas); mini brief (a principal da copy) | Lista fechada do que se pode afirmar sobre o produto | Hook, body, CTA |
 | Which advertorial or landing page...? | Brief geral | Destino | CTA |
-| What is the central idea...? | Mini brief | Big Idea (decisão do autor) | Mapa da copy |
+| What is the central idea...? | Mini brief | Big idea (decisão do autor; definição e teste no `SKILL.md`) | Mapa da copy |
 | What avatar will I use? | Mini brief | Quem aparece ou fala | Seção 1 e regras de UGC em `estrutura-body.md` |
 | What format will I use? | Mini brief | Formato criativo (decisão do autor) | Escolha dos blocos e duração |
-| Which visual reference...? | Mini brief | Ritmo, gancho visual, texto na tela | Hook visual |
+| Which visual reference...? | Mini brief | Ritmo, gancho visual, texto na tela | Briefing de edição (`briefing-de-edicao.md`) |
 | What exactly are we testing...? | Mini brief | Variável do teste | Hooks alternativos, quando pedidos (ver SKILL.md) |
 
 ### Claims (afirmações sobre o produto)
@@ -78,7 +78,7 @@ No brief geral, "Which product claims can we support" lista todas as promessas p
 
 ### Restrições
 
-Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões dele ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, texto na tela e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
+Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões dele ou escritas por ele no brief e na planilha. Elas valem para a peça inteira: hooks alternativos, título, legenda, briefing de edição e CTA, sem contorno por sinônimo, pergunta retórica ou insinuação. Restrições que a pesquisa sugeriu sozinha são recomendação: viram risco em Pendências, não proibição.
 
 ---
 
@@ -94,13 +94,13 @@ Valem as restrições que o Thom der, no pedido, no mini brief, nas revisões de
 | `Oferta e destino` | Oferta, preço, garantia e destino **do produto anunciado** (a linha 1); as linhas dos concorrentes são só referência |
 | `IA e o que travou` | Limites: se a página do produto não foi lida, avise que as promessas sobre o produto ficam sem fonte da marca |
 | `Fora do nicho e países` | Só se o autor escolheu usar. Transporta estrutura de demonstração, jeito de apresentar prova ou ideia visual; a evidência de outro produto não vale para o produto anunciado |
-| `F - Big ideas + lacuna` | Ler por bloco (seção 1): `author_decisions`, `hypotheses` e `decisoes` têm pesos diferentes |
+| `F - Big ideas + lacuna` | Ler por bloco (seção 1): `author_decisions`, `hypotheses` e `decisoes` têm pesos diferentes. As ideias da aba são ponto de partida; a big idea do anúncio segue a definição do `SKILL.md` |
 
 **Gancho falado, gancho visual e legenda são coisas diferentes.** Nas referências, o H1 é a primeira frase falada; o texto na tela e a primeira linha da legenda são outras peças. Legenda repetida em vários anúncios não mostra que o gancho falado se repete.
 
 **Sofisticação do mercado:** alta = o público já ouviu as promessas comuns, então o body se apoia no mecanismo ou no diferencial; baixa = a promessa direta funciona.
 
-Se uma aba não existir ou mudar de nome, mapeie pelo sentido e registre em **Decisões** na entrega.
+Se uma aba não existir ou mudar de nome, mapeie pelo sentido e registre em **Decisões**, no arquivo de checagens.
 
 ---
 
@@ -119,7 +119,7 @@ O idioma do brief (em geral inglês) e o país, sozinhos, não definem o idioma 
 ## 5. Destino e afiliado
 
 - Destino = resposta do brief geral em "Which advertorial or landing page...", a menos que o mini brief da copy defina outro.
-- Se o destino for um advertorial da etapa 2b, o CTA promete o que o advertorial entrega (mesma ideia central).
+- Se o destino for um advertorial da etapa 2b, o CTA promete o que o advertorial entrega (mesma big idea).
 - Se o modelo de venda for afiliado, lembre em Pendências que pode haver divulgação obrigatória (ex.: FTC nos EUA). Só inclua no texto se o Thom pedir.
 
 ---

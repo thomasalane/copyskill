@@ -6,16 +6,16 @@ As políticas mudam. Isto é o que mais reprova hoje; na dúvida, vale a página
 
 ## Quando checar
 
-- **Em cada decisão** (rota, conceito, formato, produção): uma linha sobre o risco daquela escolha, junto da opinião.
+- **Em cada decisão** (rota, big idea, promessa, formato, produção): uma linha sobre o risco daquela escolha, junto da opinião.
 - **No brief geral**: uma seção "Riscos de reprovação" ("Ad approval risks" na versão em inglês), com os riscos gerais do produto.
 - **No mini brief**: os riscos altos da ideia daquela copy, com a versão mais segura.
-- **Na copy**: H1, corpo, CTA, hooks alternativos, legenda, título, botão, texto na tela e as cenas descritas. A revisão olha o vídeo e a imagem também, não só o texto.
+- **Na copy**: H1, corpo, CTA, hooks alternativos, legenda, título, botão e o briefing de edição (gancho visual, cenas e texto na tela). A revisão olha o vídeo e a imagem também, não só o texto.
 
 ## O que mais reprova
 
 | Risco | Exemplo que costuma reprovar | Caminho mais seguro |
 |---|---|---|
-| **Atributo pessoal:** o texto afirma ou insinua que quem lê tem uma condição (saúde, peso, vida sexual, dinheiro, idade) | "Você sofre de disfunção erétil?", "Cansado de falhar na cama?", "Você está acima do peso?" | Falar pelo personagem ou de forma geral: "Durante um ano, eu fingi que estava dormindo", "Muitos homens passam por isso depois dos 50" |
+| **Atributo pessoal:** o texto afirma ou insinua que quem lê tem uma condição (saúde, peso, vida sexual, dinheiro, idade) | "Você sofre de disfunção erétil?", "Cansado de falhar na cama?", "Você está acima do peso?" | Falar pelo personagem, que conta o que ele mesmo viveu, ou de forma geral, sem se dirigir a quem assiste |
 | **Promessa médica:** curar, tratar ou prevenir doença, substituir remédio, comparar com remédio | "Cura a impotência", "Melhor que Viagra", "Jogue fora seus remédios" | Benefício sem nome de doença e sem comparação com remédio: confiança, disposição, rotina |
 | **Resultado garantido, irreal ou com prazo milagroso** | "Resultado garantido em 24 horas", "Funciona em 100% dos homens" | Resultado como experiência de alguém, com prazo plausível |
 | **Conteúdo sexual:** foco em prazer ou desempenho sexual, linguagem ou cena sugestiva | "Dure horas na cama", casal seminu na cama | Foco em confiança, relacionamento e bem-estar; cena sem nudez nem insinuação |
