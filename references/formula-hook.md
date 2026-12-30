@@ -10,7 +10,7 @@
 4. **Promover a dor ou um benefício**
 5. **Curiosidade** — abrindo um looping ou com um nome chiclete
 
-**Regra:** todo hook que escalou tem 3 ou todos esses elementos.
+**Regra:** todo hook que escalou tem 3 ou todos esses elementos. Mas ter os elementos não faz um hook forte: eles dizem que nada falta. A força se mede no **Teste de força** e na **Disputa**.
 
 **Obrigatório em todo hook:** **chamar atenção** e **curiosidade**. O hook prende rápido, já na primeira linha, e deixa uma dúvida na cabeça de quem vê, que só o resto do anúncio responde. Dúvida não é frase com ponto de interrogação: a afirmação costuma ser mais forte (`revisao-de-copy.md`, Perguntas).
 
@@ -38,7 +38,7 @@ Palavra de poder + curiosidade extrema (ou nome chiclete) + classificação com 
 
 ## Técnicas de curiosidade
 
-Escolha **uma** por hook, a que nasce da ideia da copy. A frase sai da história e do público deste anúncio, nunca de um modelo.
+Use **uma** por hook, a que nasce da big idea. Na disputa, varie a técnica de um candidato para outro. A frase sai da história e do público deste anúncio, nunca de um modelo.
 
 | Técnica | Como funciona |
 |---|---|
@@ -53,6 +53,33 @@ Escolha **uma** por hook, a que nasce da ideia da copy. A frase sai da história
 
 - Saiba dizer qual dúvida o hook deixa aberta e onde o body responde. Se não der para dizer, não há curiosidade, só mistério vago.
 - Modelo pronto de internet ("você não vai acreditar", "o segredo de", "ninguém fala disso") serve em qualquer produto. Troque por algo que só cabe neste.
+
+---
+
+## Teste de força
+
+Hook fraco conta a história. Hook forte faz sentir. Passe cada candidato por estas quatro perguntas; um "não" em qualquer uma e ele sai ou é reescrito:
+
+1. **Um sentimento só, no extremo?** Tem algo grande em jogo para quem fala, e dá para sentir na primeira frase.
+2. **Cru?** O desejo ou a dor está dito como a pessoa falaria, com a palavra dela, sem enfeite nem rodeio.
+3. **Um golpe de cada vez?** O hook dá um golpe. O segundo fica para a frase de aterrissagem. Dois ou três juntos se anulam.
+4. **Prende, em vez de resumir?** Contar o que aconteceu do começo ao fim ("passei tanto tempo assim, até que mudou") é resumo, não hook.
+
+A big idea aparece no hook, sem ser explicada. E leia em voz alta: se ninguém falaria assim, não é forte.
+
+---
+
+## Disputa
+
+Nunca escreva um hook só e justifique depois.
+
+1. Escreva pelo menos **10 candidatos** de fato diferentes: outra técnica, outro sentimento, outra coisa em jogo. Trocar sinônimo não conta.
+2. Corte os que não passam nos elementos, no tamanho ou no teste de força.
+3. Compare os que sobraram, dois a dois: **"Qual dos dois faria parar de rolar?"** Fica o vencedor.
+4. Compare os finalistas com a **régua do Thom**, `~/pesquisas/hooks-do-thom.md`: "É tão forte quanto os fortes de lá?" Se nenhum chegar perto, escreva outra rodada antes de mostrar. Use o motor daqueles hooks, nunca a frase nem a situação.
+5. Leve os **3 melhores** ao mini brief, cada um com o gancho visual. Quem escolhe é o Thom.
+
+Se a régua ainda não existir, crie o arquivo com as seções `## Fortes` e `## Recusados` quando ele aprovar ou recusar o primeiro hook.
 
 ---
 
@@ -77,6 +104,8 @@ Combina:
 - palavras generalistas
 - muito simples
 - falta de especificidade
+- resumo da história
+- vários golpes na mesma frase
 
 ---
 
@@ -91,4 +120,4 @@ Combina:
 | Curiosidade | Há looping aberto ou nome chiclete? (obrigatório) |
 | Gancho visual | O que aparece faz parar, mesmo sem som? (obrigatório em vídeo) |
 | Tamanho | Cabe em 2 linhas, até 20 palavras? |
-| Força | Tem especificidade, credibilidade e emoção, ou está genérico? |
+| Força | Passou nas quatro perguntas do teste e ganhou a disputa? |

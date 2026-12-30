@@ -103,6 +103,8 @@ PALAVRAS_VIDEO_LONGO = 150  # mais que isso passa de 1 minuto de locução
 SUSTENTA = "fala se sustenta"
 SO_VIDEO = {("coerencia", "briefing e fala")}
 LIVRES = ["o que a revisao mudou"]
+MIN_DISPUTA = 10  # candidatos escritos antes de escolher o hook
+DECIDIDO = re.compile(r"hook ja decidido:\s*\S+")
 GENERICO = {"ok", "atende", "cumpre", "certo", "tudo certo", "sim", "nao", "n/a", "-", "feito", "confere"}
 ASPAS = re.compile(r"[\"“”]")
 ITEM = re.compile(r"^-\s*([^:]+):\s*(.*)$")
@@ -256,6 +258,12 @@ def confere_copy(copy, checagens, idioma=None):
         return erros + ["o arquivo de checagens está vazio"]
     por_titulo = {norm(t): l for t, l in chk}
 
+    disputa = por_titulo.get("disputa do hook", [])
+    candidatos = [l for l in disputa if l.strip().startswith("- ") and ASPAS.search(l)]
+    if len(candidatos) < MIN_DISPUTA and not DECIDIDO.search(norm("\n".join(disputa))):
+        erros.append(f"disputa do hook: {len(candidatos)} candidato(s); escreva pelo menos {MIN_DISPUTA}, ou a linha "
+                     "'hook já decidido: <por quem e quando>'")
+
     hooks = [(t, l) for t, l in chk if norm(t).startswith("hook")]
     esperado = 1 + n_alt
     if len(hooks) != esperado:
@@ -271,6 +279,10 @@ def confere_copy(copy, checagens, idioma=None):
             elif r in ("chamar atencao", "curiosidade") and valor is not None:
                 erros.append(f"{titulo}: '{r}' tem de ser sim; todo hook prende rápido e abre curiosidade. "
                              "Reescreva o hook")
+        valor = acha(it, "forca")
+        erros += confere_item(titulo, "força", valor, exige_aspas=False)
+        if valor is not None and veredito(valor)[0] != "sim":
+            erros.append(f"{titulo}: 'força' tem de ser sim. Volte à disputa do hook")
         if video:
             valor = acha(it, "gancho visual")
             erros += confere_item(titulo, "gancho visual", valor, exige_aspas=False)

@@ -22,7 +22,7 @@ O hook promete e abre um looping. O body:
 É a primeira frase depois do hook, a primeira do corpo. O hook faz a pessoa parar; nos segundos seguintes ela decide se fica. A frase de aterrissagem:
 
 1. **Aterrissa:** mostra do que se trata, para quem parou não ficar perdido.
-2. **Prende de novo:** dá um segundo motivo para continuar.
+2. **Prende de novo:** dá um segundo motivo para continuar. O golpe que não coube no hook costuma morar aqui.
 
 Ela não repete o hook com outras palavras nem responde a dúvida que ele abriu. Fica fora do limite de 2 linhas do hook.
 

@@ -144,7 +144,7 @@ Se alguma resposta for não, diga qual ao Thom e acerte com ele antes do mini br
 
 ## Mini brief
 
-No chat, em português, de 7 a 9 linhas:
+No chat, em português, de 7 a 9 linhas mais os hooks:
 
 - **Base:** o brief geral do produto (e a copy anterior, se houver: o que fica igual).
 - **Big idea:** em uma frase, já passada no teste (seção **Big idea**), e por que vale testar, com 1 ou 2 fatos com link quando ela sair do que o brief geral cobre.
@@ -152,17 +152,19 @@ No chat, em português, de 7 a 9 linhas:
 - **Crença principal:** a única coisa que a pessoa precisa passar a acreditar neste anúncio (repertório em `references/estrutura-body.md`).
 - **Avatar e formato:** quem aparece ou fala, tipo e duração; referência visual, se houver.
 - **Teste:** o que muda em relação à copy anterior e como comparar. Na primeira copy, o que se testa e a métrica.
+- **Hooks:** os 3 finalistas da **Disputa** (`references/formula-hook.md`), no idioma do anúncio com a tradução, cada um com o gancho visual em uma linha. Diga qual você escolheria e por quê, em uma frase, e pergunte qual ele quer. Se o hook já estiver decidido (o Thom trouxe o dele, ou a copy mantém o da anterior), ponha só esse.
 
-Pare e espere o Thom aprovar ("aprovado"). Se ele ajustar, refaça e pare de novo. Sem a big idea aprovada, a copy não começa.
+Pare e espere o Thom aprovar ("aprovado"). Se ele ajustar, refaça e pare de novo. Sem a big idea aprovada e o hook escolhido, a copy não começa. Se ele não gostar de nenhum hook, pergunte o que faltou e faça outra disputa: não remende os três.
 
-Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.md`, com as seções `## Mini brief` (o texto aprovado), `## Escolhas` (rota, big idea, promessa, formato e produção, em uma linha cada), `## Revisão do Thom` e `## Resultado` (preenchidas depois). É por esse arquivo que uma conversa nova, ou a próxima copy, sabe o que foi decidido.
+Guarde o mini brief aprovado em `~/pesquisas/<produto>/copies/Copy N - <ideia>.md`, com as seções `## Mini brief` (o texto aprovado, com o hook escolhido), `## Escolhas` (rota, big idea, promessa, formato e produção, em uma linha cada), `## Revisão do Thom` e `## Resultado` (preenchidas depois). É por esse arquivo que uma conversa nova, ou a próxima copy, sabe o que foi decidido.
 
 ## Entradas
 
 - **Brief geral do produto** (etapa 2, no idioma do anúncio): público, consciência e sofisticação, evidências do mercado, objeções, promessas com origem e destino.
-- **Mini brief da copy** (aprovado no chat e guardado em `~/pesquisas/<produto>/copies/`): big idea, promessa principal, crença principal, avatar, formato, referência visual e teste.
+- **Mini brief da copy** (aprovado no chat e guardado em `~/pesquisas/<produto>/copies/`): big idea, promessa principal, crença principal, avatar, formato, referência visual, teste e hook escolhido, com o gancho visual.
 - **Planilha de pesquisa** (etapa 1): produto, voz do cliente, públicos e consciência, termos do nicho, banco de ganchos, transcrições, oferta e destino.
 - **Revisões do Thom** nas copies anteriores do produto, quando houver: o que ele gostou e não gostou vale como orientação para esta.
+- **Régua de hooks** (`~/pesquisas/hooks-do-thom.md`): os hooks que ele achou fortes e os que recusou, com o motivo. Vale para todos os produtos.
 
 Como cada campo do brief, do mini brief e cada aba da planilha entram na escrita, e o que é decisão, fato ou sugestão: `references/ponte-spy.md`. Leia antes do passo 0.
 
@@ -197,7 +199,7 @@ Nenhum passo pode ser pulado. Ler a referência não é aplicar: cada passo de 1
 0. **Mapa da copy** — antes de escrever, preencha em poucas linhas:
    - Big idea (a frase aprovada no mini brief), big promise, provas disponíveis, destino/oferta (os 4 pilares de `references/revisao-de-copy.md`)
    - Avatar, nível de consciência, sofisticação, formato criativo, dor ou desejo principal, crença principal, mecanismo, variável do teste
-1. **Hook**, fala e gancho visual → `references/formula-hook.md` e `references/briefing-de-edicao.md`
+1. **Hook**, fala e gancho visual → `references/formula-hook.md` e `references/briefing-de-edicao.md`. A disputa acontece antes do mini brief; aqui entra o hook que o Thom escolheu, sem mudar nada nele. Se ele não passar em alguma checagem (tamanho, por exemplo), mostre qual e pergunte
 2. **Body**, começando pela frase de aterrissagem → `references/estrutura-body.md`
 3. **CTA**, o fechamento inteiro → `references/formula-cta.md`
 4. **Revisão** → `references/revisao-de-copy.md`, na ordem de lá, com as notas de leitura abaixo
@@ -225,8 +227,12 @@ Arquivo interno, para a trava do gerador: `~/pesquisas/<produto>/docx_fonte/Chec
 - Promessa: ...
 - Dor ou benefício: ...
 - Curiosidade: ...
+- Força: sim. <o sentimento, o que está em jogo e por que prende em vez de resumir>
 - Gancho visual: sim. <o que aparece e por que faz parar, mesmo sem som>
 Resultado: N de 5      (conta só os cinco primeiros)
+
+## Disputa do hook
+- "<candidato>": <venceu, ou por que caiu>     (pelo menos 10; se o hook já estava decidido, só a linha "hook já decidido: <por quem e quando>")
 
 ## Hook alternativo 1     (um por hook alternativo, todos)
 
@@ -270,7 +276,7 @@ Nas seções com `/`, cada nome vira uma linha `- Nome: ...`. Regras de cada lin
 - nada de "ok", "atende" ou "cumpre" sozinho;
 - hook com menos de 3 elementos é reescrito antes de seguir, porque todo hook que escalou tem 3 ou mais (`formula-hook.md`);
 - "Chamar atenção" e "Curiosidade" têm de ser "sim" em todo hook, e todo hook cabe em 2 linhas (até 2 frases e 20 palavras). Se não couber, reescreva: o gerador recusa;
-- "Gancho visual", "Aterrissagem", "Ação clara", "Destino", "Sem súplica", "Big Idea" e "Fala natural" também têm de ser "sim";
+- "Força", "Gancho visual", "Aterrissagem", "Ação clara", "Destino", "Sem súplica", "Big Idea" e "Fala natural" também têm de ser "sim";
 - dois parágrafos com o mesmo "Novo" são repetição: junte ou corte um;
 - vídeo com mais de 150 palavras faladas precisa de "sim" em Reativar o problema, Contraste e Curiosidade; nos outros anúncios, em pelo menos uma das três;
 - parágrafo ou CTA com "não" em "Fala se sustenta sozinha" pede a linha "Visuais" no briefing de edição;
@@ -424,7 +430,7 @@ Copy de texto: hook, corpo, CTA, título e botão quando aplicáveis, com os mes
 
 - **Mapa da copy** (o resumo do passo 0) e **Decisões** (o que a skill assumiu: nível de consciência inferido, nome chiclete sugerido, exceções de oralidade usadas, aba mapeada pelo sentido; e de onde veio cada decisão do autor): são internos. Escreva no arquivo de checagens, em `## Mapa da copy` e `## Decisões`. Não vão para o Thom.
 - **Pendências**: vão no chat, na entrega, em português e em poucas linhas: cada `[FALTA]` e `[PROVA]` que ficou no texto. Sem nenhum, diga só que não há pendência.
-- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`; o gancho visual de cada um entra no briefing de edição quando for diferente do H1. Sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, com abordagens de fato diferentes, não troca de sinônimo. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova. Quando o mini brief diz que o teste é só do gancho, ficam iguais a big idea, o argumento, o body, a oferta e o CTA; hook que pede outra frase de aterrissagem vai com ela logo abaixo, em uma linha própria ("Aterrissagem: ..."; em inglês, "Landing line: ...").
+- **Hooks alternativos**: só quando o Thom pedir. Aí vão no mesmo Word, depois da copy, com o título `## Hooks alternativos`, um por linha no formato `- H2: "<hook>"`; o gancho visual de cada um entra no briefing de edição quando for diferente do H1. Sem aspas duplas dentro do hook, cada um com até 2 linhas e 20 palavras, como o H1. Se ele não disser quantos, faça 4 ou 5, tirados da disputa, com abordagens de fato diferentes. Cada um cabe na duração, respeita as restrições do Thom e não inventa prova. Quando o mini brief diz que o teste é só do gancho, ficam iguais a big idea, o argumento, o body, a oferta e o CTA; hook que pede outra frase de aterrissagem vai com ela logo abaixo, em uma linha própria ("Aterrissagem: ..."; em inglês, "Landing line: ...").
 
 ## Revisão do Thom
 
@@ -434,9 +440,11 @@ Depois de entregar a copy, pergunte: "O que você gostou e o que não gostou?" e
 - Passe as checagens de novo nas partes mexidas (hook, parágrafos, CTA, briefing de edição, coerência), atualize o arquivo de checagens e gere de novo as duas versões do Word com a trava.
 - No chat, em 2 ou 3 linhas, diga o que mudou, as pendências novas, se houver, e pergunte de novo.
 - Repita até ele dizer "aprovado".
-- Copy aprovada não se refaz porque uma regra desta skill mudou. Se ele pedir ajuste numa copy antiga e o gerador cobrar algo que não existia (gancho visual, frase de aterrissagem, fechamento, briefing de edição), diga o que falta e pergunte antes de mexer além do que ele apontou.
+- Copy aprovada não se refaz porque uma regra desta skill mudou. Se ele pedir ajuste numa copy antiga e o gerador cobrar algo que não existia (disputa do hook, gancho visual, frase de aterrissagem, fechamento, briefing de edição), diga o que falta e pergunte antes de mexer além do que ele apontou.
 
 Em cada rodada, registre em `## Revisão do Thom` do arquivo da copy (`~/pesquisas/<produto>/copies/Copy N - <ideia>.md`) o que ele gostou e o que não gostou, com as palavras dele. Nas próximas copies do mesmo produto, leia essas revisões antes de escrever e evite de saída o que ele já reprovou.
+
+Quando ele aprovar ou recusar um hook, no mini brief ou na copy, registre também na régua (`~/pesquisas/hooks-do-thom.md`): o hook, a copy, as palavras dele e o motivo. Aprovar a copy inteira não quer dizer que o hook é forte: só entra em `## Fortes` o hook que ele elogiou.
 
 ## Resultado do anúncio
 

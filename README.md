@@ -12,7 +12,7 @@ A decisão é sua em cada parada:
 
 - **Depois do brief geral:** espera você ler e aprovar.
 - **Nas escolhas da copy:** na primeira, pergunta rota, big idea, promessa, formato e produção, uma coisa de cada vez, com opinião. Nas próximas, pergunta o que você quer mudar, opina sobre a sua ideia e não exclui nada.
-- **Depois do mini brief:** espera o seu "aprovado" para escrever.
+- **Depois do mini brief:** mostra as 3 melhores aberturas para você escolher e espera o seu "aprovado" para escrever.
 - **Depois da copy:** pergunta o que você gostou e o que não gostou, ajusta até você aprovar e guarda isso para as próximas copies.
 
 Brief geral e copy saem no idioma do anúncio. Se não for português, vem também uma tradução em português para você ler. Ela não inventa prova, número nem depoimento. O que falta sai marcado como `[FALTA: ...]` ou `[PROVA: ...]`.

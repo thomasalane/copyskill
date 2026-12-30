@@ -1,6 +1,6 @@
 # Revisão de Copy
 
-> Referência para revisar e auto-revisar copy. Aplique as sete partes nesta ordem, antes de entregar qualquer texto: a primeira corta o que sobra e a última é sempre a leitura em voz alta. A revisão melhora o jeito de dizer; não muda a big idea, a promessa nem o que o Thom escolheu.
+> Referência para revisar e auto-revisar copy. Aplique as sete partes nesta ordem, antes de entregar qualquer texto: a primeira corta o que sobra e a última é sempre a leitura em voz alta. A revisão melhora o jeito de dizer; não muda a big idea, a promessa, o hook que ele escolheu nem o resto do que o Thom decidiu.
 
 ---
 
